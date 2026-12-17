@@ -1391,7 +1391,8 @@
     "https://giaoducthoidai.vn/tang-toc-hoan-thien-du-lieu-hoc-ba-so-cho-hoc-sinh-cuoi-cap-post803232.html": 1797486356.1377337,
     "https://dantri.com.vn/giao-duc/xon-xao-video-thay-giao-tat-hoc-sinh-trong-gio-hoc-o-ha-noi-20261217115414778.htm": 1797487308.5018406,
     "https://tienphong.vn/sua-chuong-trinh-giao-duc-pho-thong-tach-mon-tich-hop-giam-tai-12-mon-hoc-post1903770.tpo": 1797487308.5018406,
-    "https://giaoducthoidai.vn/dai-hoc-can-tho-tiep-tuc-phat-huy-tri-tue-dong-gop-phat-trien-dbscl-va-ca-nuoc-post803264.html": 1797487308.5018406
+    "https://giaoducthoidai.vn/dai-hoc-can-tho-tiep-tuc-phat-huy-tri-tue-dong-gop-phat-trien-dbscl-va-ca-nuoc-post803264.html": 1797487308.5018406,
+    "https://vietnamnet.vn/bo-truong-giao-3-nhiem-vu-cho-tan-giam-doc-dai-hoc-can-tho-2586068.html": 1797489094.4031148
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1413,25 +1414,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419616949725234\"",
+      "etag": "W/\"134419626356866900\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"70916164eb8ddd1:0\"",
-      "modified": "Thu, 17 Dec 2026 05:56:43 GMT",
+      "etag": "\"75440a5ec8ddd1:0\"",
+      "modified": "Thu, 17 Dec 2026 06:05:41 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "59eeeddb44a6c985069bdac86cb4d442",
+      "etag": "66256413fddbcacc52129034964d5f5f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "aa9e9be1ff2e6ab168cc7229aa1f888c",
+      "etag": "c62223e0e9df9a2d3f9162ff6dd6739f",
       "modified": "",
       "errors": 0,
       "alerted": false
