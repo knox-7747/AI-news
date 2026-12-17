@@ -1367,7 +1367,8 @@
     "https://dantri.com.vn/giao-duc/tap-doan-nam-long-trao-76-suat-hoc-bong-swing-for-dreams-2026-cho-sinh-vien-20261217102206240.htm": 1797480091.0612261,
     "https://dantri.com.vn/giao-duc/nam-sinh-khiem-thi-gianh-2-huy-chuong-bac-am-nhac-tung-do-6-truong-dai-hoc-20261217100112011.htm": 1797480091.0612261,
     "https://dantri.com.vn/giao-duc/de-xuat-tach-lich-su-dia-ly-thanh-cac-mon-rieng-va-them-2-mon-bat-buoc-20261217102038336.htm": 1797480091.0612261,
-    "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-2018-giam-tai-thuc-chat-khong-tang-ap-luc-hoc-tap-post803190.html": 1797480091.0612261
+    "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-2018-giam-tai-thuc-chat-khong-tang-ap-luc-hoc-tap-post803190.html": 1797480091.0612261,
+    "https://dantri.com.vn/giao-duc/kien-nghi-xem-xet-tach-khoa-hoc-tu-nhien-thanh-3-mon-vat-ly-hoa-sinh-20261217094218604.htm": 1797480955.600783
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1385,29 +1386,29 @@
     "https://thanhnien.vn/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419536019201386\"",
+      "etag": "W/\"134419545374677324\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"75952afd78ddd1:0\"",
-      "modified": "Thu, 17 Dec 2026 03:35:38 GMT",
+      "etag": "\"dc8ee43eda8ddd1:0\"",
+      "modified": "Thu, 17 Dec 2026 03:53:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1c97aa6891ced205260f27d22c0b0898",
+      "etag": "fa6099b4f9d9fb33c0d2825b9d840532",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6d82088cabcec8a276a3b508af456430",
+      "etag": "7b7ec026967fc0163472e195d0271282",
       "modified": "",
       "errors": 0,
       "alerted": false
