@@ -1385,7 +1385,10 @@
     "https://tuoitre.vn/google-bi-phat-ky-luc-1-ti-usd-phai-cho-phu-huynh-toan-the-gioi-tat-ai-100261217092751101.htm": 1797485482.850449,
     "https://thanhnien.vn/chuyen-gia-quoc-te-ban-giai-phap-khoi-thong-thuc-day-cho-chuyen-doi-xanh-185261217105337459.htm": 1797485482.850449,
     "https://vietnamnet.vn/hoc-sinh-tphcm-nghi-tet-nguyen-dan-2027-trong-10-ngay-2586074.html": 1797485482.850449,
-    "https://thanhnien.vn/tuyen-sinh-dh-2027-truong-dh-hoa-sen-du-kien-mo-5-nganh-hoc-moi-185261217104806065.htm": 1797485492.591397
+    "https://thanhnien.vn/tuyen-sinh-dh-2027-truong-dh-hoa-sen-du-kien-mo-5-nganh-hoc-moi-185261217104806065.htm": 1797485492.591397,
+    "https://vnexpress.net/hoc-sinh-giao-vien-tp-hcm-nghi-tet-dinh-mui-10-ngay-5157140.html": 1797486356.1377337,
+    "https://tuoitre.vn/ngo-thi-cong-keo-dai-hoc-sinh-o-trung-tam-ha-noi-loi-bun-dat-den-truong-100261217104108379.htm": 1797486356.1377337,
+    "https://giaoducthoidai.vn/tang-toc-hoan-thien-du-lieu-hoc-ba-so-cho-hoc-sinh-cuoi-cap-post803232.html": 1797486356.1377337
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1407,25 +1410,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419590706077012\"",
+      "etag": "W/\"134419598593696663\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7a75482ae28ddd1:0\"",
-      "modified": "Thu, 17 Dec 2026 04:50:40 GMT",
+      "etag": "\"c115d82e38ddd1:0\"",
+      "modified": "Thu, 17 Dec 2026 04:56:43 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "750a446bde879c39ce8e48c4b2975f7a",
+      "etag": "9aeb70e78a29a199dbd2c16e5e5dfa6b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e56aa2fd81dc589c2240f354f2708d30",
+      "etag": "ab470ce1c4f910b225d1ac288bab080c",
       "modified": "",
       "errors": 0,
       "alerted": false
