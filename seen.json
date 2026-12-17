@@ -1421,7 +1421,9 @@
     "https://tuoitre.vn/giang-vien-di-khoi-nghiep-dai-hoc-co-lo-mat-nguoi-100261217143808766.htm": 1797497164.9849796,
     "https://vnexpress.net/thay-giao-tat-veo-tai-hoc-sinh-tren-buc-giang-5157264.html": 1797498094.6474724,
     "https://vnexpress.net/48-gio-dua-sang-kien-ai-vao-thuc-te-tai-sinh-vien-the-he-moi-2026-5157241.html": 1797498094.6474724,
-    "https://dantri.com.vn/giao-duc/gs-le-anh-vinh-neu-ly-do-nen-bat-buoc-hoc-mon-tin-o-cap-3-20261217113110453.htm": 1797498094.6474724
+    "https://dantri.com.vn/giao-duc/gs-le-anh-vinh-neu-ly-do-nen-bat-buoc-hoc-mon-tin-o-cap-3-20261217113110453.htm": 1797498094.6474724,
+    "https://tienphong.vn/ha-noi-tam-dinh-chi-mot-giao-vien-tat-veo-tai-hoc-sinh-truoc-lop-post1903927.tpo": 1797498965.4446812,
+    "https://tienphong.vn/thay-hieu-truong-muon-vsar-la-noi-hoc-sinh-dam-sang-tao-dam-chap-nhan-that-bai-post1903629.tpo": 1797498965.4446812
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1443,7 +1445,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419716500841102\"",
+      "etag": "W/\"134419725525086066\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1455,13 +1457,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "cd509ff301834c8a6a6297f4755f45aa",
+      "etag": "217bcfdfbc2fba274e7401fc64642b94",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bc7fbb0ed4388e127807dacdbe8e8c76",
+      "etag": "4d4e206375b410cebc20be07a9b5a5f6",
       "modified": "",
       "errors": 0,
       "alerted": false
