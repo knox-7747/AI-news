@@ -1409,13 +1409,15 @@
     "https://vietnamnet.vn/tam-dinh-chi-cong-tac-giao-vien-ha-noi-tat-hoc-sinh-trong-gio-hoc-2586102.html": 1797494493.1736293,
     "https://dantri.com.vn/giao-duc/gsts-tran-ngoc-hai-lam-giam-doc-dai-hoc-can-tho-20261217131536651.htm": 1797495365.0870523,
     "https://dantri.com.vn/giao-duc/chuong-trinh-lop-1-12-du-kien-giam-10-luoc-bo-nhung-noi-dung-nao-20261217135850427.htm": 1797495365.0870523,
-    "https://dantri.com.vn/giao-duc/dai-hoc-tra-vinh-to-chuc-7-dot-thi-v-sat-trong-nam-2027-20261217142241631.htm": 1797495392.1185348
+    "https://dantri.com.vn/giao-duc/dai-hoc-tra-vinh-to-chuc-7-dot-thi-v-sat-trong-nam-2027-20261217142241631.htm": 1797495392.1185348,
+    "https://vietnamnet.vn/ban-hoan-hay-bang-hoang-viet-sao-cho-dung-chinh-ta-2586002.html": 1797496273.775399,
+    "https://tienphong.vn/gan-20-nam-scg-sharing-the-dream-tu-tiep-suc-hoc-tap-den-boi-dap-ban-linh-va-trach-nhiem-post1903912.tpo": 1797496273.775399
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1431,7 +1433,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419689653598675\"",
+      "etag": "W/\"134419698574006817\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1443,13 +1445,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "035badf045f556da3f9df98bc9ace61e",
+      "etag": "3cb2ed6706ed13da89e654ed03923fb0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6f56cb0af539a6764044c0dc9a777930",
+      "etag": "41142eb79012807d9157b41edcae7e68",
       "modified": "",
       "errors": 0,
       "alerted": false
