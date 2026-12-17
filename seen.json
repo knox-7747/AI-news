@@ -1427,7 +1427,8 @@
     "https://tienphong.vn/canh-bao-gia-con-dau-chu-ky-lanh-dao-truong-su-pham-hue-de-lua-sinh-vien-post1903895.tpo": 1797500753.4425626,
     "https://tienphong.vn/thi-sinh-noi-ve-dau-truong-aimo-thach-thuc-va-rat-hay-post1903726.tpo": 1797500753.4425626,
     "https://tienphong.vn/bi-quyet-de-hoc-sinh-viet-nam-chinh-phuc-dau-truong-toan-hoc-chau-a-post1903729.tpo": 1797500753.4425626,
-    "https://giaoducthoidai.vn/ea-kly-ra-soat-giao-vien-nang-chuan-huong-dan-truy-linh-hoc-phi-post803297.html": 1797501693.0038826
+    "https://giaoducthoidai.vn/ea-kly-ra-soat-giao-vien-nang-chuan-huong-dan-truy-linh-hoc-phi-post803297.html": 1797501693.0038826,
+    "https://giaoducthoidai.vn/cu-hich-tu-2-truong-noi-tru-moi-tao-su-but-pha-cho-giao-duc-vung-cao-hue-post803309.html": 1797505294.2011359
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1449,25 +1450,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419779017693326\"",
+      "etag": "W/\"134419788626578881\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"db663447108edd1:0\"",
-      "modified": "Thu, 17 Dec 2026 10:20:45 GMT",
+      "etag": "\"1ac9691b118edd1:0\"",
+      "modified": "Thu, 17 Dec 2026 10:26:41 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "74cc0757bf158d307e2aa8a1966b4621",
+      "etag": "dd5c4183875cab63c9731df4b9e3ed83",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ccacc0b61ef0bde61fc444e494ed706f",
+      "etag": "9b097f7db78ca24b6e19175fb8d3afc0",
       "modified": "",
       "errors": 0,
       "alerted": false
