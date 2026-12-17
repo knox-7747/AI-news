@@ -1444,7 +1444,8 @@
     "https://vietnamnet.vn/bo-truong-luu-y-can-tho-ve-tinh-trang-thieu-phong-hoc-giao-vien-2586251.html": 1797514274.9781945,
     "https://vnexpress.net/dat-nuoc-nao-co-dap-thuy-dien-cao-nhat-the-gioi-5157364.html": 1797517877.6665072,
     "https://thanhnien.vn/bo-truong-gd-dt-chat-van-hieu-truong-sieu-truong-tieu-hoc-co-238-lop-o-can-tho-185261217202517807.htm": 1797517877.6665072,
-    "https://tuoitre.vn/chi-con-2015-truong-dat-chuan-bo-truong-hoang-minh-son-yeu-cau-can-tho-ra-soat-khan-truong-100261217195942218.htm": 1797518755.9645922
+    "https://tuoitre.vn/chi-con-2015-truong-dat-chuan-bo-truong-hoang-minh-son-yeu-cau-can-tho-ra-soat-khan-truong-100261217195942218.htm": 1797518755.9645922,
+    "https://giaoducthoidai.vn/truong-dai-hoc-phan-thiet-cong-bo-thong-tin-tuyen-sinh-nam-2027-post803286.html": 1797520580.9604967
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1466,25 +1467,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419932650381901\"",
+      "etag": "W/\"134419941333443454\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"955290a2328edd1:0\"",
-      "modified": "Thu, 17 Dec 2026 14:26:41 GMT",
+      "etag": "\"a4c36ad3368edd1:0\"",
+      "modified": "Thu, 17 Dec 2026 14:56:41 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "cbd5f7ee4d7905c9800b8e27df69199b",
+      "etag": "6f0833b1acc213ff061f33ddb1655a5d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1bdae3fe3cb7e748177e201d9eb6d887",
+      "etag": "20ddf6b3ec02376aeddbf2afc11e08fa",
       "modified": "",
       "errors": 0,
       "alerted": false
