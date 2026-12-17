@@ -1,0 +1,418 @@
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+import calendar
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from urllib.parse import urlsplit, urlunsplit
+import feedparser
+import requests
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+VN_TZ = timezone(timedelta(hours=7))
+STATE_FILE = "seen.json"
+HEARTBEAT_FILE = "heartbeat.txt"
+MAX_AGE_HOURS = 6
+MAX_SEND_PER_RUN = 5
+MAX_NO_DATE_PER_RUN = 3
+PRUNE_DAYS = 60
+ERROR_ALERT_THRESHOLD = 12
+REQUEST_TIMEOUT = 15
+
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    )
+}
+
+SOURCES = [
+    ("VnExpress", "https://vnexpress.net/rss/giao-duc.rss"),
+    ("Tuổi Trẻ", "https://tuoitre.vn/rss/giao-duc.rss"),
+    ("Thanh Niên", "https://thanhnien.vn/rss/giao-duc.rss"),
+    ("VietNamNet", "https://vietnamnet.vn/rss/giao-duc.rss"),
+    ("Dân Trí", "https://dantri.com.vn/rss/giao-duc.rss"),
+    ("Tiền Phong", "https://tienphong.vn/rss/giao-duc.rss"),
+    ("Giáo Dục & Thời Đại", "https://giaoducthoidai.vn/rss/giao-duc.rss"),
+]
+
+INCLUDE_KEYWORDS = [
+    "de an tuyen sinh", "phuong an tuyen sinh", "quy che tuyen sinh",
+    "thong tin tuyen sinh", "chi tieu tuyen sinh", "phuong thuc xet tuyen",
+    "to hop xet tuyen", "quy doi diem", "diem san", "nguong dam bao chat luong dau vao",
+    "diem chuan dai hoc", "dang ky nguyen vong", "loc ao", "xac nhan nhap hoc",
+    "xet tuyen bo sung", "xet tuyen thang", "tuyen sinh dai hoc", "xet tuyen dai hoc",
+    "xet hoc ba", "tuyen sinh 2026", "tuyen sinh 2027",
+    "ky thi tot nghiep thpt", "thi tot nghiep thpt", "thptqg", "thpt quoc gia",
+    "quy che thi tot nghiep", "lich thi tot nghiep", "de thi minh hoa",
+    "de tham khao", "cau truc dinh dang de thi", "pho diem tot nghiep",
+    "diem liet", "mon thi lua chon", "dang ky du thi tot nghiep", "phuc khao bai thi",
+    "danh gia nang luc", "danh gia tu duy", "ky thi rieng", "dgnl", "dgtd",
+    "danh gia dau vao dai hoc", "v-act", "vact", "hsa", "tsa", "spt",
+    "h-sca", "dgnlcb", "v-sat", "vsat", "danh gia cua bo cong an",
+    "ky thi nang khieu", "bai thi ca1", "bai thi ca2", "bai thi ca3", "bai thi ca4",
+    "tuyen sinh cong an", "tuyen sinh quan su", "testas",
+    "diem uu tien", "cong diem uu tien", "quy doi chung chi",
+]
+
+EXCLUDE_KEYWORDS = [
+    "luyen thi", "on thi cap toc", "trung tam luyen thi",
+    "gia su", "tang sach", "mua sach", "bo de luyen", "livestream chua de",
+    "giai de chi tiet", "meo lam bai", "khoanh lui", "cam ket dau ra",
+    "hoc thu mien phi", "uu dai hoc phi khoa", "pass sach", "pass tai lieu",
+    "tuyen sinh lop 10", "vao lop 10", "tuyen sinh vao 10", "tuyen sinh dau cap",
+    "mam non", "tieu hoc", "lop 1", "lop 6", "thcs", "sau dai hoc",
+    "thac si", "tien si", "cao hoc", "nghien cuu sinh", "van bang 2",
+    "lien thong", "vua lam vua hoc", "dao tao tu xa", "trung cap", "so cap nghe",
+    "danh gia nang luc ngoai ngu", "khung nang luc ngoai ngu", "vstep",
+    "danh gia nang luc can bo", "cong chuc", "vien chuc", "nha thau",
+    "ho so nang luc", "chung chi hanh nghe", "nang luc doanh nghiep",
+    "nang luc nhan su", "kpi",
+    "lo de", "doan de", "du doan de van", "tam linh", "cau may",
+    "thi ho", "lam bang gia", "mua ban de", "review truong", "boc phot",
+    "drama", "tuyen dung", "tim viec lam",
+]
+EXCLUDE_ACCENTED_KEYWORDS = ["khóa học", "khóa ôn"]
+
+
+def _clean_lower(text: str) -> str:
+    if not text:
+        return ""
+    text = html.unescape(text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text.lower()).strip()
+
+
+def normalize_text(text: str) -> str:
+    """Đưa về chữ thường không dấu tiếng Việt để so khớp từ khóa."""
+    text = _clean_lower(text).replace("đ", "d")
+    text = unicodedata.normalize("NFD", text)
+    return "".join(ch for ch in text if unicodedata.category(ch) != "Mn")
+
+
+def _compile(keywords: list[str]) -> list[tuple[str, re.Pattern]]:
+    return [(kw, re.compile(r"(?<!\w)" + re.escape(kw) + r"(?!\w)")) for kw in keywords]
+
+
+INCLUDE_PATTERNS = _compile(INCLUDE_KEYWORDS)
+EXCLUDE_PATTERNS = _compile(EXCLUDE_KEYWORDS)
+EXCLUDE_ACCENTED_PATTERNS = _compile(EXCLUDE_ACCENTED_KEYWORDS)
+
+
+def match_topic(title: str, description: str) -> bool:
+    """Lọc chủ đề bằng từ khóa loại trừ trước, từ khóa bắt buộc sau."""
+    raw_lower = _clean_lower(f"{title} {description}")
+    if any(pat.search(raw_lower) for _, pat in EXCLUDE_ACCENTED_PATTERNS):
+        return False
+    norm = normalize_text(raw_lower)
+    if any(pat.search(norm) for _, pat in EXCLUDE_PATTERNS):
+        return False
+    return any(pat.search(norm) for _, pat in INCLUDE_PATTERNS)
+
+
+def canonicalize_url(url: str) -> str:
+    """Chuẩn hóa URL: bỏ query string (?utm_...), fragment (#), và dấu / ở cuối."""
+    parts = urlsplit((url or "").strip())
+    path = parts.path.rstrip("/") or "/"
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), path, "", ""))
+
+
+def parse_pub_timestamp(entry: dict) -> float | None:
+    """Trích xuất thời gian đăng (epoch UTC); hỗ trợ cả định dạng MM/DD/YYYY AM/PM của Tuổi Trẻ."""
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if parsed:
+        return float(calendar.timegm(parsed))
+    raw = (entry.get("published") or entry.get("updated") or "").replace("\u202f", " ").strip()
+    if not raw:
+        return None
+    try:
+        dt = parsedate_to_datetime(raw)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=VN_TZ)
+        return dt.timestamp()
+    except Exception:
+        pass
+    for fmt in ("%m/%d/%Y %I:%M:%S %p", "%d/%m/%Y %H:%M:%S", "%Y-%m-%d %H:%M:%S"):
+        try:
+            dt = datetime.strptime(raw, fmt).replace(tzinfo=VN_TZ)
+            return dt.timestamp()
+        except ValueError:
+            continue
+    return None
+
+
+def load_state(path: str = STATE_FILE) -> tuple[dict, bool]:
+    """Đọc seen.json. Trả về (state_dict, is_first_run)."""
+    if not os.path.exists(path):
+        return {"seen": {}, "feeds": {}, "last_heartbeat": ""}, True
+    with open(path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    data.setdefault("seen", {})
+    data.setdefault("feeds", {})
+    data.setdefault("last_heartbeat", "")
+    return data, False
+
+
+def save_state(state: dict, path: str = STATE_FILE) -> None:
+    cutoff = time.time() - PRUNE_DAYS * 86400
+    state["seen"] = {u: ts for u, ts in state["seen"].items() if ts >= cutoff}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=2)
+
+
+def fetch_and_filter(state: dict, is_first_run: bool, now_ts: float | None = None) -> tuple[list[dict], dict]:
+    """Quét 7 nguồn RSS, lọc từ khóa và chống trùng/tin cũ. Trả về (ds_ứng_viên, thống_kê)."""
+    now_ts = now_ts or time.time()
+    min_ts = now_ts - MAX_AGE_HOURS * 3600
+    seen = state["seen"]
+    stats = {"read": 0, "matched": 0, "sent": 0, "ai_calls": 0}
+    candidates = []
+    no_date_count = 0
+
+    for source_name, url in SOURCES:
+        feed_meta = state["feeds"].setdefault(url, {"etag": "", "modified": "", "errors": 0, "alerted": False})
+        req_headers = dict(HEADERS)
+        if not is_first_run:
+            if feed_meta.get("etag"):
+                req_headers["If-None-Match"] = feed_meta["etag"]
+            if feed_meta.get("modified"):
+                req_headers["If-Modified-Since"] = feed_meta["modified"]
+        try:
+            resp = requests.get(url, headers=req_headers, timeout=REQUEST_TIMEOUT)
+            if resp.status_code == 304:
+                feed_meta["errors"] = 0
+                feed_meta["alerted"] = False
+                continue
+            resp.raise_for_status()
+            feed_meta["errors"] = 0
+            feed_meta["alerted"] = False
+            if resp.headers.get("ETag"):
+                feed_meta["etag"] = resp.headers["ETag"]
+            if resp.headers.get("Last-Modified"):
+                feed_meta["modified"] = resp.headers["Last-Modified"]
+        except Exception as exc:
+            feed_meta["errors"] = feed_meta.get("errors", 0) + 1
+            print(f"[LỖI NGUỒN] {source_name} (lần {feed_meta['errors']}): {exc}")
+            continue
+
+        feed = feedparser.parse(resp.content)
+        for entry in feed.entries:
+            stats["read"] += 1
+            canon = canonicalize_url(entry.get("link", ""))
+            if not canon or canon in seen:
+                continue
+
+            title = html.unescape(entry.get("title", "")).strip()
+            desc = re.sub(r"<[^>]+>", " ", html.unescape(entry.get("summary", entry.get("description", ""))))
+            desc = re.sub(r"\s+", " ", desc).strip()
+            pub_ts = parse_pub_timestamp(entry)
+
+            # Lần chạy đầu: chỉ lưu vào seen.json, tuyệt đối không gửi
+            if is_first_run:
+                seen[canon] = now_ts
+                continue
+
+            if not match_topic(title, desc):
+                seen[canon] = now_ts  # Lưu cả tin bị lọc bỏ để lần sau không xử lý lại
+                continue
+
+            stats["matched"] += 1
+            if pub_ts is None:
+                if no_date_count >= MAX_NO_DATE_PER_RUN:
+                    seen[canon] = now_ts
+                    continue
+                no_date_count += 1
+                pub_ts_sort = now_ts
+            elif pub_ts < min_ts:
+                seen[canon] = now_ts  # Tin cũ hơn 6 giờ: chỉ lưu, không gửi
+                continue
+            else:
+                pub_ts_sort = pub_ts
+
+            candidates.append({
+                "source": source_name,
+                "title": title,
+                "desc": desc[:400],
+                "link": canon,
+                "pub_ts": pub_ts_sort,
+                "has_date": pub_ts is not None,
+            })
+
+    # Nếu nhiều hơn 5 tin mới, chỉ lấy 5 tin mới nhất
+    candidates.sort(key=lambda x: x["pub_ts"], reverse=True)
+    if len(candidates) > MAX_SEND_PER_RUN:
+        print(f"[LOG] Có {len(candidates)} tin mới, giới hạn gửi {MAX_SEND_PER_RUN} tin mới nhất.")
+        for dropped in candidates[MAX_SEND_PER_RUN:]:
+            seen[dropped["link"]] = now_ts
+        candidates = candidates[:MAX_SEND_PER_RUN]
+    return candidates, stats
+
+
+def summarize_with_gemini(items: list[dict], api_key: str) -> tuple[list[dict], int]:
+    """Gom tất cả tin mới vào 1 lần gọi Gemini Flash-Lite. Lỗi AI vẫn giữ tin (không tóm tắt)."""
+    if not items:
+        return [], 0
+    if not api_key:
+        print("[CẢNH BÁO] Thiếu GEMINI_API_KEY, gửi tin không kèm tóm tắt.")
+        return [{**it, "summary": ""} for it in items], 0
+
+    payload_items = [
+        {"id": idx, "source": it["source"], "title": it["title"], "desc": it["desc"][:300]}
+        for idx, it in enumerate(items)
+    ]
+    prompt = (
+        "Bạn là biên tập viên lọc tin Tuyển sinh Đại học & Kỳ thi Tốt nghiệp THPT / ĐGNL / ĐGTD tại Việt Nam.\n"
+        "Đánh giá danh sách tin sau và trả về ĐÚNG JSON dạng mảng (array) gồm các object có khóa:\n"
+        '- "id": số nguyên đúng theo input\n'
+        '- "relevance": số nguyên từ 1 đến 5 (1: không liên quan/tin rác/sai cấp học, 3: liên quan vừa, 5: tin chính thức/quan trọng về tuyển sinh ĐH, THPTQG, ĐGNL, ĐGTD, điểm chuẩn, quy chế)\n'
+        '- "summary": chuỗi tóm tắt tối đa 2 câu tiếng Việt súc tích\n'
+        '- "reason": lý do ngắn gọn dưới 15 từ\n'
+        f"Dữ liệu tin:\n{json.dumps(payload_items, ensure_ascii=False)}"
+    )
+    body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+    }
+    headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
+
+    ai_calls = 0
+    for attempt in range(2):  # Thử lại tối đa 1 lần nếu parse JSON lỗi
+        try:
+            ai_calls += 1
+            resp = requests.post(GEMINI_URL, headers=headers, json=body, timeout=REQUEST_TIMEOUT)
+            resp.raise_for_status()
+            raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = json.loads(raw_text)
+            if not isinstance(parsed, list):
+                raise ValueError("JSON trả về không phải danh sách")
+            by_id = {int(r["id"]): r for r in parsed if isinstance(r, dict) and "id" in r}
+            kept, rejected = [], []
+            for idx, it in enumerate(items):
+                info = by_id.get(idx)
+                if not info or int(info.get("relevance", 0)) >= 3:
+                    summary = str(info.get("summary", "")).strip() if info else ""
+                    kept.append({**it, "summary": summary})
+                else:
+                    rejected.append(it)
+            return kept, rejected, ai_calls
+        except Exception as exc:
+            print(f"[CẢNH BÁO] Lỗi Gemini (lần {attempt + 1}): {type(exc).__name__}")
+            if attempt == 0:
+                continue
+    # Nếu AI lỗi cả 2 lần: vẫn trả về tiêu đề + link (không tóm tắt) để không mất tin
+    return [{**it, "summary": ""} for it in items], [], ai_calls
+
+
+def send_telegram(token: str, chat_id: str, text_html: str) -> bool:
+    """Gửi 1 tin nhắn Telegram (HTML). Không in token khi có lỗi."""
+    if not token or not chat_id:
+        return False
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    try:
+        resp = requests.post(
+            url,
+            json={"chat_id": chat_id, "text": text_html, "parse_mode": "HTML", "disable_web_page_preview": False},
+            timeout=REQUEST_TIMEOUT,
+        )
+        if resp.status_code == 200 and resp.json().get("ok"):
+            return True
+        print(f"[LỖI TELEGRAM] HTTP {resp.status_code}")
+    except Exception as exc:
+        print(f"[LỖI TELEGRAM] {type(exc).__name__}")
+    return False
+
+
+def format_news_message(item: dict) -> str:
+    """Định dạng 1 tin nhắn Telegram: tiêu đề in đậm, tóm tắt, tên báo, link."""
+    title = html.escape(item["title"])
+    source = html.escape(item["source"])
+    link = html.escape(item["link"])
+    summary = html.escape(item.get("summary", "").strip())
+    if summary:
+        return f"<b>{title}</b>\n\n{summary}\n\n📰 {source}\n🔗 {link}"
+    return f"<b>{title}</b>\n\n📰 {source}\n🔗 {link}"
+
+
+def handle_weekly_heartbeat(state: dict, tg_token: str, tg_chat_id: str, dry_run: bool) -> None:
+    """Mỗi tuần ghi heartbeat.txt để giữ lịch GitHub Actions và gửi 1 tin báo bot còn sống."""
+    now_vn = datetime.now(VN_TZ)
+    week_key = now_vn.strftime("%G-W%V")
+    if state.get("last_heartbeat") == week_key:
+        return
+    if not dry_run:
+        with open(HEARTBEAT_FILE, "w", encoding="utf-8") as f:
+            f.write(f"heartbeat: {now_vn.isoformat()}\n")
+        msg = f"🤖 <b>Bot Tuyển Sinh</b> vẫn đang hoạt động bình thường ({week_key})."
+        if send_telegram(tg_token, tg_chat_id, msg):
+            state["last_heartbeat"] = week_key
+        elif not tg_token or not tg_chat_id:
+            state["last_heartbeat"] = week_key
+
+
+def handle_source_alerts(state: dict, tg_token: str, tg_chat_id: str, dry_run: bool) -> None:
+    """Nếu một nguồn lỗi liên tiếp >= 12 lần, gửi cảnh báo Telegram đúng 1 lần."""
+    for source_name, url in SOURCES:
+        meta = state["feeds"].get(url, {})
+        if meta.get("errors", 0) >= ERROR_ALERT_THRESHOLD and not meta.get("alerted"):
+            msg = f"⚠️ Nguồn RSS <b>{html.escape(source_name)}</b> đã lỗi liên tiếp {meta['errors']} lần chạy."
+            if dry_run:
+                print(f"[CẢNH BÁO GIẢ LẬP] {msg}")
+            elif send_telegram(tg_token, tg_chat_id, msg):
+                meta["alerted"] = True
+
+
+def main() -> None:
+    dry_run = "--dry-run" in sys.argv
+    state, is_first_run = load_state()
+    candidates, stats = fetch_and_filter(state, is_first_run)
+    if is_first_run:
+        save_state(state)
+        print(f"[LẦN ĐẦU] Đã lưu {len(state['seen'])} tin vào {STATE_FILE}, gửi 0 tin.")
+        return
+
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+
+    if not gemini_key and candidates:
+        ready_to_send, rejected, ai_calls = [{**it, "summary": ""} for it in candidates], [], 0
+        print("[CẢNH BÁO] Thiếu GEMINI_API_KEY, gửi tin không kèm tóm tắt.")
+    elif candidates:
+        ready_to_send, rejected, ai_calls = summarize_with_gemini(candidates, gemini_key)
+    else:
+        ready_to_send, rejected, ai_calls = [], [], 0
+    stats["ai_calls"] = ai_calls
+
+    now_ts = time.time()
+    # Tin bị AI đánh giá không liên quan (< 3): đánh dấu seen để lần sau không gọi AI lại
+    for item in rejected:
+        state["seen"][item["link"]] = now_ts
+
+    for item in ready_to_send:
+        msg = format_news_message(item)
+        if dry_run:
+            print(f"[DRY-RUN SẼ GỬI]\n{msg}\n")
+            continue
+        if send_telegram(tg_token, tg_chat_id, msg):
+            state["seen"][item["link"]] = now_ts
+            stats["sent"] += 1
+        else:
+            print(f"[BỎ QUA SEEN] Gửi Telegram thất bại, giữ lại để thử lần sau: {item['link']}")
+
+    handle_source_alerts(state, tg_token, tg_chat_id, dry_run)
+    handle_weekly_heartbeat(state, tg_token, tg_chat_id, dry_run)
+    save_state(state)
+    print(f"[LOG] Đọc: {stats['read']} | Qua lọc: {stats['matched']} | Gửi: {stats['sent']} | AI calls: {stats['ai_calls']}")
+
+
+if __name__ == "__main__":
+    main()
