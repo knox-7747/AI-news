@@ -39,7 +39,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f seen.json heartbeat.txt 2>/dev/null || true
+          [ -f seen.json ] && git add -f seen.json
+          [ -f heartbeat.txt ] && git add -f heartbeat.txt
           if ! git diff --cached --quiet; then
             git commit -m "chore: update seen.json / heartbeat [skip ci]"
             git push
