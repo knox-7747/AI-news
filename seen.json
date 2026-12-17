@@ -1447,13 +1447,15 @@
     "https://tuoitre.vn/chi-con-2015-truong-dat-chuan-bo-truong-hoang-minh-son-yeu-cau-can-tho-ra-soat-khan-truong-100261217195942218.htm": 1797518755.9645922,
     "https://giaoducthoidai.vn/truong-dai-hoc-phan-thiet-cong-bo-thong-tin-tuyen-sinh-nam-2027-post803286.html": 1797520580.9604967,
     "https://vnexpress.net/suc-hut-cua-lop-toan-khet-tieng-nhat-harvard-5156560.html": 1797529553.0395942,
-    "https://vietnamnet.vn/gia-na-dai-la-ten-goi-cua-quoc-gia-nao-2586274.html": 1797545773.788195
+    "https://vietnamnet.vn/gia-na-dai-la-ten-goi-cua-quoc-gia-nao-2586274.html": 1797545773.788195,
+    "https://thanhnien.vn/truong-hoc-xa-hoi-chu-nghia-tu-thi-diem-cua-mot-so-dia-phuong-185261217203110061.htm": 1797547551.9668574,
+    "https://vietnamnet.vn/nganh-it-hep-cua-viec-lam-tang-o-linh-vuc-san-xuat-xay-dung-2586296.html": 1797547551.9668574
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1469,25 +1471,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420202178066373\"",
+      "etag": "W/\"134420210384228752\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"88aee6ad718edd1:0\"",
-      "modified": "Thu, 17 Dec 2026 21:57:59 GMT",
+      "etag": "\"63728ddf758edd1:0\"",
+      "modified": "Thu, 17 Dec 2026 22:28:00 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c6d72e083f407d7f82d8aaf84fd0392c",
+      "etag": "2ab7caa7e198f066af0696b2b8a51959",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4b4ce8451d3c3b84c1597113a0b9bf7a",
+      "etag": "ec812a1d8abe8ed9534c6cd1b2ae22f0",
       "modified": "",
       "errors": 0,
       "alerted": false
