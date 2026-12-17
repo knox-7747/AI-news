@@ -1429,7 +1429,8 @@
     "https://tienphong.vn/bi-quyet-de-hoc-sinh-viet-nam-chinh-phuc-dau-truong-toan-hoc-chau-a-post1903729.tpo": 1797500753.4425626,
     "https://giaoducthoidai.vn/ea-kly-ra-soat-giao-vien-nang-chuan-huong-dan-truy-linh-hoc-phi-post803297.html": 1797501693.0038826,
     "https://giaoducthoidai.vn/cu-hich-tu-2-truong-noi-tru-moi-tao-su-but-pha-cho-giao-duc-vung-cao-hue-post803309.html": 1797505294.2011359,
-    "https://tuoitre.vn/vi-sao-kiem-tra-de-chung-o-tphcm-lai-phai-khoa-cua-cach-ly-roc-phach-nhu-thi-tot-nghiep-thpt-100261217165219158.htm": 1797506165.9408793
+    "https://tuoitre.vn/vi-sao-kiem-tra-de-chung-o-tphcm-lai-phai-khoa-cua-cach-ly-roc-phach-nhu-thi-tot-nghiep-thpt-100261217165219158.htm": 1797506165.9408793,
+    "https://giaoducthoidai.vn/vi-sao-de-xuat-tach-mon-lich-su-va-dia-li-o-trung-hoc-co-so-post803268.html": 1797507079.6189868
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1451,7 +1452,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419797069884805\"",
+      "etag": "W/\"134419806019726224\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1463,13 +1464,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e1ed2b56da4a650c25c9b12bde0058eb",
+      "etag": "7a524cb10ca9c656628611a874ed41f0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fefa63c8159987773d0f68cdb448bb5a",
+      "etag": "7e4575ce48085ec68738825f664c4500",
       "modified": "",
       "errors": 0,
       "alerted": false
