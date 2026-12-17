@@ -313,8 +313,9 @@ def summarize_with_gemini(items: list[dict], api_key: str) -> tuple[list[dict], 
 
 
 def send_telegram(token: str, chat_id: str, text_html: str) -> bool:
-    """Gửi 1 tin nhắn Telegram (HTML). Không in token khi có lỗi."""
+    """Gửi 1 tin nhắn Telegram (HTML). Không in token hay chat_id khi có lỗi."""
     if not token or not chat_id:
+        print("[LỖI TELEGRAM] Thiếu TELEGRAM_BOT_TOKEN hoặc TELEGRAM_CHAT_ID.")
         return False
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     try:
@@ -323,9 +324,11 @@ def send_telegram(token: str, chat_id: str, text_html: str) -> bool:
             json={"chat_id": chat_id, "text": text_html, "parse_mode": "HTML", "disable_web_page_preview": False},
             timeout=REQUEST_TIMEOUT,
         )
-        if resp.status_code == 200 and resp.json().get("ok"):
+        data = resp.json() if resp.headers.get("content-type", "").startswith("application/json") else {}
+        if resp.status_code == 200 and data.get("ok"):
+            print("[TELEGRAM] Gửi tin nhắn thành công.")
             return True
-        print(f"[LỖI TELEGRAM] HTTP {resp.status_code}")
+        print(f"[LỖI TELEGRAM] HTTP {resp.status_code}: {data.get('description', 'Unknown error')}")
     except Exception as exc:
         print(f"[LỖI TELEGRAM] {type(exc).__name__}")
     return False
