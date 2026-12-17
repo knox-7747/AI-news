@@ -1416,7 +1416,9 @@
     "https://vietnamnet.vn/truong-dh-su-pham-hue-canh-bao-van-ban-gia-mao-thong-bao-hoc-bong-toan-phan-2586192.html": 1797496936.1720655,
     "https://dantri.com.vn/giao-duc/vu-thay-giao-tat-hoc-sinh-trong-gio-hoc-o-ha-noi-tam-dinh-chi-cong-tac-20261217151243780.htm": 1797496936.1720655,
     "https://dantri.com.vn/giao-duc/dua-nghien-cuu-ra-thi-truong-3-cau-hoi-can-nha-khoa-hoc-tra-loi-20261217150653023.htm": 1797496936.1720655,
-    "https://tienphong.vn/gsts-tran-ngoc-hai-duoc-bo-nhiem-giam-doc-dai-hoc-can-tho-post1903920.tpo": 1797496936.1720655
+    "https://tienphong.vn/gsts-tran-ngoc-hai-duoc-bo-nhiem-giam-doc-dai-hoc-can-tho-post1903920.tpo": 1797496936.1720655,
+    "https://vnexpress.net/lan-song-thue-chung-cu-lam-ky-tuc-xa-dai-hoc-5125758.html": 1797497164.9849796,
+    "https://tuoitre.vn/giang-vien-di-khoi-nghiep-dai-hoc-co-lo-mat-nguoi-100261217143808766.htm": 1797497164.9849796
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1438,7 +1440,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419704887258331\"",
+      "etag": "W/\"134419706971092703\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1450,7 +1452,7 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "70e96d0468aa9af36b2a386e859a4089",
+      "etag": "418815dbd2c89a8690a655f29565d6f2",
       "modified": "",
       "errors": 0,
       "alerted": false
