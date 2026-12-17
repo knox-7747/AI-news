@@ -1377,7 +1377,9 @@
     "https://vnexpress.net/hoc-sinh-giao-vien-tp-hcm-nghi-tet-nguyen-dan-dinh-mui-2027-may-ngay-5157140.html": 1797483695.3635826,
     "https://dantri.com.vn/giao-duc/hoc-sinh-tphcm-se-nghi-tet-10-ngay-tu-25-thang-chap-20261217113236799.htm": 1797483695.3635826,
     "https://tienphong.vn/lich-nghi-tet-dinh-mui-2027-cua-hoc-sinh-tphcm-post1903823.tpo": 1797483695.3635826,
-    "https://giaoducthoidai.vn/xay-dung-bo-tieu-chi-quoc-gia-quy-dinh-ve-nhan-luc-chat-luong-cao-post803255.html": 1797483695.3635826
+    "https://giaoducthoidai.vn/xay-dung-bo-tieu-chi-quoc-gia-quy-dinh-ve-nhan-luc-chat-luong-cao-post803255.html": 1797483695.3635826,
+    "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-tphcm-keo-dai-10-ngay-185261217114726087.htm": 1797484552.1233532,
+    "https://giaoducthoidai.vn/gsts-le-anh-vinh-giam-tai-de-hoc-sinh-co-thoi-gian-hoc-sau-phat-trien-nang-luc-post803260.html": 1797484552.1233532
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1399,25 +1401,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134419572573312621\"",
+      "etag": "W/\"134419581109293691\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7a75482ae28ddd1:0\"",
-      "modified": "Thu, 17 Dec 2026 04:50:40 GMT",
+      "etag": "\"b051b488e08ddd1:0\"",
+      "modified": "Thu, 17 Dec 2026 04:38:59 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "407229c4d4a04cef191b2b7501a9fb1c",
+      "etag": "e8387586e9fa496f845d5376be12b2fc",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bef102d9cd1787829c6b8efab0db42ab",
+      "etag": "0f4ce05633bc8cff25854e2959ee252e",
       "modified": "",
       "errors": 0,
       "alerted": false
