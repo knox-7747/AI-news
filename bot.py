@@ -397,16 +397,23 @@ def main() -> None:
     for item in rejected:
         state["seen"][item["link"]] = now_ts
 
-    for item in ready_to_send:
-        msg = format_news_message(item)
+    if not ready_to_send:
+        no_news_msg = "Không có tin tức mới liên quan."
         if dry_run:
-            print(f"[DRY-RUN SẼ GỬI]\n{msg}\n")
-            continue
-        if send_telegram(tg_token, tg_chat_id, msg):
-            state["seen"][item["link"]] = now_ts
-            stats["sent"] += 1
+            print(f"[DRY-RUN SẼ GỬI] {no_news_msg}")
         else:
-            print(f"[BỎ QUA SEEN] Gửi Telegram thất bại, giữ lại để thử lần sau: {item['link']}")
+            send_telegram(tg_token, tg_chat_id, no_news_msg)
+    else:
+        for item in ready_to_send:
+            msg = format_news_message(item)
+            if dry_run:
+                print(f"[DRY-RUN SẼ GỬI]\n{msg}\n")
+                continue
+            if send_telegram(tg_token, tg_chat_id, msg):
+                state["seen"][item["link"]] = now_ts
+                stats["sent"] += 1
+            else:
+                print(f"[BỎ QUA SEEN] Gửi Telegram thất bại, giữ lại để thử lần sau: {item['link']}")
 
     handle_source_alerts(state, tg_token, tg_chat_id, dry_run)
     handle_weekly_heartbeat(state, tg_token, tg_chat_id, dry_run)
