@@ -1446,7 +1446,8 @@
     "https://thanhnien.vn/bo-truong-gd-dt-chat-van-hieu-truong-sieu-truong-tieu-hoc-co-238-lop-o-can-tho-185261217202517807.htm": 1797517877.6665072,
     "https://tuoitre.vn/chi-con-2015-truong-dat-chuan-bo-truong-hoang-minh-son-yeu-cau-can-tho-ra-soat-khan-truong-100261217195942218.htm": 1797518755.9645922,
     "https://giaoducthoidai.vn/truong-dai-hoc-phan-thiet-cong-bo-thong-tin-tuyen-sinh-nam-2027-post803286.html": 1797520580.9604967,
-    "https://vnexpress.net/suc-hut-cua-lop-toan-khet-tieng-nhat-harvard-5156560.html": 1797529553.0395942
+    "https://vnexpress.net/suc-hut-cua-lop-toan-khet-tieng-nhat-harvard-5156560.html": 1797529553.0395942,
+    "https://vietnamnet.vn/gia-na-dai-la-ten-goi-cua-quoc-gia-nao-2586274.html": 1797545773.788195
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1468,25 +1469,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420184651844718\"",
+      "etag": "W/\"134420193015857478\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3b619956f8edd1:0\"",
-      "modified": "Thu, 17 Dec 2026 21:42:58 GMT",
+      "etag": "\"5aeec942718edd1:0\"",
+      "modified": "Thu, 17 Dec 2026 21:54:59 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "63ffed6361f9693b6ea77997240f6f28",
+      "etag": "9ef153bfa588f9cc063e7708386e1476",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8d3c2aafa417859955fd71fe9d8ced13",
+      "etag": "bdcfe43b0cd4290a388fd84e00293e57",
       "modified": "",
       "errors": 0,
       "alerted": false
