@@ -1530,7 +1530,8 @@
     "https://tuoitre.vn/cuoc-thi-mizuiku-2026-nuoi-duong-y-thuc-bao-ve-moi-truong-tu-nhung-san-choi-thieu-nhi-100261218162721414.htm": 1797593493.621527,
     "https://dantri.com.vn/giao-duc/du-kien-giu-6-tac-pham-bat-buoc-mon-ngu-van-giam-30-bai-doc-them-20261218181314190.htm": 1797594356.752784,
     "https://thanhnien.vn/bao-thanh-nien-ky-ket-hop-tac-voi-truong-dh-cong-nghiep-tphcm-185261218170150804.htm": 1797595291.719129,
-    "https://dantri.com.vn/giao-duc/nam-sinh-2-nam-lien-tiep-duoc-chu-tich-nuoc-tang-huan-chuong-lao-dong-20261218172435138.htm": 1797595291.719129
+    "https://dantri.com.vn/giao-duc/nam-sinh-2-nam-lien-tiep-duoc-chu-tich-nuoc-tang-huan-chuong-lao-dong-20261218172435138.htm": 1797595291.719129,
+    "https://vietnamnet.vn/gan-1-000-hoc-sinh-vung-bien-duoc-an-ban-tru-tai-truong-moi-xay-2586550.html": 1797596181.680784
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1552,25 +1553,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420688650724086\"",
+      "etag": "W/\"134420697771084765\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"cf641cafe48edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 11:41:13 GMT",
+      "etag": "\"a28d413e68edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 11:51:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "646673854254fc22b04e5c81a7411b14",
+      "etag": "d8be96b7d6e9a51b7df5362042e46e5d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "58ed92581a29fe520d022cae2dd6256c",
+      "etag": "5dba836318945fd991bc0e37d31c15b0",
       "modified": "",
       "errors": 0,
       "alerted": false
