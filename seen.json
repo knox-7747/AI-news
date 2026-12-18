@@ -1538,7 +1538,8 @@
     "https://tuoitre.vn/tphcm-tiep-tuc-mien-phi-sach-giao-khoa-uu-tien-tai-su-dung-sach-100261218155952922.htm": 1797599760.2077103,
     "https://tuoitre.vn/nam-sinh-thpt-chuyen-le-quy-don-da-nang-duoc-tang-huan-chuong-lao-dong-100261218193241849.htm": 1797600711.154222,
     "https://vnexpress.net/hon-1-800-sinh-vien-su-pham-phai-tra-lai-80-7-ty-dong-5157739.html": 1797601561.2060664,
-    "https://giaoducthoidai.vn/truong-dai-hoc-kinh-te-dh-da-nang-mo-rong-hop-tac-nang-tam-vi-the-quoc-te-post803387.html": 1797603360.4714186
+    "https://giaoducthoidai.vn/truong-dai-hoc-kinh-te-dh-da-nang-mo-rong-hop-tac-nang-tam-vi-the-quoc-te-post803387.html": 1797603360.4714186,
+    "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm": 1797604274.5329194
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1560,25 +1561,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420768929195632\"",
+      "etag": "W/\"134420777939771962\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2d3ff4def78edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 13:58:33 GMT",
+      "etag": "\"7497ea8fb8edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 14:21:12 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "5281bb6dffecadc49e804dd0ca175de4",
+      "etag": "c6f8636b9997bae8ccf5179ec02bba75",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4a293878ca59f9a8be441326fb143806",
+      "etag": "69cb6bb523a727ece8f5bd899a79c6ea",
       "modified": "",
       "errors": 0,
       "alerted": false
