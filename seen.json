@@ -1468,7 +1468,9 @@
     "https://vietnamnet.vn/8-truong-dai-hoc-phia-nam-cong-bo-phuong-an-tuyen-sinh-2027-2586361.html": 1797561981.785155,
     "https://tienphong.vn/hoc-sinh-ninh-binh-soi-noi-tranh-tai-tai-cuoc-thi-truong-hoc-khong-ma-tuy-post1903984.tpo": 1797562898.3497026,
     "https://tuoitre.vn/lam-duong-tam-cai-thien-viec-di-lai-cua-hoc-sinh-trong-ngo-thi-cong-o-ha-noi-100261218092642682.htm": 1797563753.1457613,
-    "https://thanhnien.vn/tuyen-sinh-dh-2027-bo-gd-dt-thong-tin-cac-moc-thoi-gian-quan-trong-can-luu-y-185261218092333419.htm": 1797564695.4973466
+    "https://thanhnien.vn/tuyen-sinh-dh-2027-bo-gd-dt-thong-tin-cac-moc-thoi-gian-quan-trong-can-luu-y-185261218092333419.htm": 1797564695.4973466,
+    "https://vnexpress.net/danh-sach-hoc-sinh-thi-olympic-quoc-te-duoc-tang-huan-chuong-lao-dong-hang-nhat-nhi-ba-nam-2026-5157454.html": 1797565562.092275,
+    "https://vnexpress.net/tien-ho-tro-an-trua-cho-tre-mau-giao-cao-nhat-360-000-dong-thang-5157481.html": 1797565562.092275
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1490,25 +1492,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420382573718195\"",
+      "etag": "W/\"134420390800593198\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"4b7517cf9e8edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 03:21:02 GMT",
+      "etag": "\"3023ade7a08edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 03:36:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "225b33cb10832fefdda339c09cef2071",
+      "etag": "21562f3aba5e104e417e4aaf48c7209e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "21a53ec668ec2f297d6d113a640ca3bb",
+      "etag": "a91872741af1f97d6e9dd8c08ee23799",
       "modified": "",
       "errors": 0,
       "alerted": false
