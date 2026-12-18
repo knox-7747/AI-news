@@ -1505,7 +1505,10 @@
     "https://vnexpress.net/gay-thac-mac-vi-ra-de-kiem-tra-chung-11-mon-lop-12-5155596.html": 1797580893.659446,
     "https://vnexpress.net/herbalife-tiep-suc-sinh-vien-tren-hanh-trinh-hien-thuc-hoa-sang-kien-5157544.html": 1797580893.659446,
     "https://tuoitre.vn/giao-vien-phan-anh-cham-xet-thang-hang-chuc-danh-nghe-nghiep-so-giao-duc-noi-gi-100261218085314828.htm": 1797580893.659446,
-    "https://thanhnien.vn/tphcm-co-thong-bao-moi-ve-mien-phi-sach-giao-khoa-cho-hoc-sinh-185261218141629114.htm": 1797580893.659446
+    "https://thanhnien.vn/tphcm-co-thong-bao-moi-ve-mien-phi-sach-giao-khoa-cho-hoc-sinh-185261218141629114.htm": 1797580893.659446,
+    "https://dantri.com.vn/giao-duc/bo-gddt-de-xuat-loat-thay-doi-trong-chinh-sach-ho-tro-sinh-vien-su-pham-20261218143250184.htm": 1797581760.3652875,
+    "https://giaoducthoidai.vn/thuc-day-hop-tac-nha-nuoc-nha-truong-doanh-nghiep-thuc-chat-ben-vung-post803314.html": 1797581760.3652875,
+    "https://giaoducthoidai.vn/thao-go-diem-nghen-thuc-day-hop-tac-nha-nuoc-nha-truong-doanh-nghiep-post803316.html": 1797581760.3652875
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1527,25 +1530,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420544689512407\"",
+      "etag": "W/\"134420553624990209\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"873d3a1bc38edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 07:40:51 GMT",
+      "etag": "\"2135a989c48edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 07:51:06 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "16d2be2f337736c9d65254043af15d01",
+      "etag": "cc774802c82803351f9060df2dd72045",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "14c2601aba8c04800232ef99df6e5be2",
+      "etag": "351bace6806220adf5637097bab06345",
       "modified": "",
       "errors": 0,
       "alerted": false
