@@ -1522,7 +1522,9 @@
     "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-cap-nhat-noi-dung-ai-khong-hinh-thanh-mon-hoc-moi-post803393.html": 1797586282.7336245,
     "https://tienphong.vn/sinh-vien-da-quoc-tich-hoi-tu-tai-hiu-hoc-y-khoa-dieu-duong-post1904248.tpo": 1797587163.0821924,
     "https://tienphong.vn/hoc-sinh-viet-nam-dua-nghien-cuu-den-dien-dan-khoa-hoc-quoc-te-tai-nhat-ban-post1904198.tpo": 1797588098.446979,
-    "https://giaoducthoidai.vn/mien-phi-sach-giao-khoa-tai-tphcm-theo-huong-tiet-kiem-hieu-qua-post803418.html": 1797588956.8704154
+    "https://giaoducthoidai.vn/mien-phi-sach-giao-khoa-tai-tphcm-theo-huong-tiet-kiem-hieu-qua-post803418.html": 1797588956.8704154,
+    "https://vnexpress.net/chuyen-gia-de-nghi-nhin-lai-cach-dua-ai-vao-truong-pho-thong-5157635.html": 1797589878.186176,
+    "https://giaoducthoidai.vn/de-kiem-tra-chung-cuoi-ky-1-cua-ha-noi-dam-bao-tinh-phan-hoa-post803440.html": 1797589878.186176
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1544,25 +1546,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420624726086984\"",
+      "etag": "W/\"134420633536090063\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f8d66ffed58edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 09:56:03 GMT",
+      "etag": "\"9c426d52d68edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 09:58:24 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "971ee83037b15425c126e07d5576f566",
+      "etag": "8ba9c57bfb0a3b48f1b929d73414a439",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a2be1a0933a3a1c5eb0185022912f32c",
+      "etag": "9ec8e0c67ec8d76c3884e88b385ed975",
       "modified": "",
       "errors": 0,
       "alerted": false
