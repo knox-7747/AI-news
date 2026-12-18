@@ -1500,7 +1500,12 @@
     "https://thanhnien.vn/hoc-sinh-can-tho-che-tao-robot-ung-dung-ai-gom-rac-tren-song-biet-chua-ca-185261218132944165.htm": 1797579104.0596747,
     "https://dantri.com.vn/giao-duc/tphcm-de-xuat-cho-hoc-sinh-muon-sach-cu-tranh-lang-phi-20261218141531938.htm": 1797579104.0596747,
     "https://dantri.com.vn/giao-duc/khoc-nghen-mua-thi-me-thuoc-long-de-cuong-con-2-tieng-chua-thuoc-cau-1-20261217224422683.htm": 1797579104.0596747,
-    "https://vietnamnet.vn/giao-su-49-tuoi-che-do-bien-che-giang-vien-dang-dan-bien-mat-2586221.html": 1797579956.6077745
+    "https://vietnamnet.vn/giao-su-49-tuoi-che-do-bien-che-giang-vien-dang-dan-bien-mat-2586221.html": 1797579956.6077745,
+    "https://vnexpress.net/du-kien-sua-giam-tai-chuong-trinh-mon-ngu-van-o-pho-thong-nhu-the-nao-5157398.html": 1797580893.659446,
+    "https://vnexpress.net/gay-thac-mac-vi-ra-de-kiem-tra-chung-11-mon-lop-12-5155596.html": 1797580893.659446,
+    "https://vnexpress.net/herbalife-tiep-suc-sinh-vien-tren-hanh-trinh-hien-thuc-hoa-sang-kien-5157544.html": 1797580893.659446,
+    "https://tuoitre.vn/giao-vien-phan-anh-cham-xet-thang-hang-chuc-danh-nghe-nghiep-so-giao-duc-noi-gi-100261218085314828.htm": 1797580893.659446,
+    "https://thanhnien.vn/tphcm-co-thong-bao-moi-ve-mien-phi-sach-giao-khoa-cho-hoc-sinh-185261218141629114.htm": 1797580893.659446
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1522,25 +1527,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420535493514273\"",
+      "etag": "W/\"134420544689512407\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5f25fa1c18edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 07:25:50 GMT",
+      "etag": "\"873d3a1bc38edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 07:40:51 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f01568ea7439cf52674c7348ae5ff916",
+      "etag": "16d2be2f337736c9d65254043af15d01",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b0c27a6f0707b392dd7c274c9f3bb468",
+      "etag": "14c2601aba8c04800232ef99df6e5be2",
       "modified": "",
       "errors": 0,
       "alerted": false
