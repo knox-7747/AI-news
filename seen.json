@@ -1472,7 +1472,9 @@
     "https://vnexpress.net/danh-sach-hoc-sinh-thi-olympic-quoc-te-duoc-tang-huan-chuong-lao-dong-hang-nhat-nhi-ba-nam-2026-5157454.html": 1797565562.092275,
     "https://vnexpress.net/tien-ho-tro-an-trua-cho-tre-mau-giao-cao-nhat-360-000-dong-thang-5157481.html": 1797565562.092275,
     "https://thanhnien.vn/tphcm-siet-chat-an-ninh-phong-in-sao-de-kiem-tra-hoc-ky-1-185261218103645022.htm": 1797566495.761563,
-    "https://thanhnien.vn/mot-san-choi-giup-nu-sinh-xinh-dep-phat-trien-su-tu-tin-ky-nang-18526121810011282.htm": 1797566495.761563
+    "https://thanhnien.vn/mot-san-choi-giup-nu-sinh-xinh-dep-phat-trien-su-tu-tin-ky-nang-18526121810011282.htm": 1797566495.761563,
+    "https://vietnamnet.vn/sua-chuong-trinh-giao-duc-pho-thong-giam-tai-cho-hoc-sinh-ra-sao-2586358.html": 1797567361.7458673,
+    "https://tienphong.vn/truong-dai-hoc-cong-nghe-giao-thong-van-tai-chinh-phuc-khan-gia-voi-5601-luot-binh-chon-post1904081.tpo": 1797567361.7458673
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1494,7 +1496,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420399984124192\"",
+      "etag": "W/\"134420409213659503\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1506,13 +1508,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "bd935198238d81da1cefe5e53dfc1beb",
+      "etag": "91bb96e527bb4e177a1b8958bd0d9ae2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c2309ac65310d1f9c97c630c7868edf7",
+      "etag": "ce8585e9918778b585f8dd37532f84f1",
       "modified": "",
       "errors": 0,
       "alerted": false
