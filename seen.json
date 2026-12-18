@@ -1465,7 +1465,8 @@
     "https://tuoitre.vn/bo-gd-dt-ly-giai-de-xuat-dua-tin-hoc-thanh-mon-bat-buoc-o-thpt-100261218073637481.htm": 1797558357.001954,
     "https://dantri.com.vn/giao-duc/cap-nhat-lich-nghi-tet-dinh-mui-2027-cua-hoc-sinh-ca-nuoc-20261217140814845.htm": 1797561072.9321425,
     "https://tienphong.vn/bon-mua-sinh-vien-the-he-moi-herbalife-tiep-suc-hanh-trinh-gen-z-post1904088.tpo": 1797561966.737947,
-    "https://vietnamnet.vn/8-truong-dai-hoc-phia-nam-cong-bo-phuong-an-tuyen-sinh-2027-2586361.html": 1797561981.785155
+    "https://vietnamnet.vn/8-truong-dai-hoc-phia-nam-cong-bo-phuong-an-tuyen-sinh-2027-2586361.html": 1797561981.785155,
+    "https://tienphong.vn/hoc-sinh-ninh-binh-soi-noi-tranh-tai-tai-cuoc-thi-truong-hoc-khong-ma-tuy-post1903984.tpo": 1797562898.3497026
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1487,25 +1488,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420355334465639\"",
+      "etag": "W/\"134420363953539809\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7fb44153958edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 02:13:08 GMT",
+      "etag": "\"1192cb84998edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 02:43:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f43be4d7a027fcb8690ee2b271eaac54",
+      "etag": "92372d979beb2a04be97d9ae6fd58c95",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c17f662a5f022ed2898d6d0e1da96925",
+      "etag": "ecd8a7071c3e23045feafbbf2481d860",
       "modified": "",
       "errors": 0,
       "alerted": false
