@@ -1520,7 +1520,8 @@
     "https://vietnamnet.vn/de-va-dap-an-mon-toan-lop-9-kiem-tra-hoc-ky-1-tai-ha-noi-2586524.html": 1797586282.7336245,
     "https://dantri.com.vn/giao-duc/ly-do-hon-1800-sinh-vien-su-pham-phai-tra-lai-hon-80-ty-dong-20261218151205126.htm": 1797586282.7336245,
     "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-cap-nhat-noi-dung-ai-khong-hinh-thanh-mon-hoc-moi-post803393.html": 1797586282.7336245,
-    "https://tienphong.vn/sinh-vien-da-quoc-tich-hoi-tu-tai-hiu-hoc-y-khoa-dieu-duong-post1904248.tpo": 1797587163.0821924
+    "https://tienphong.vn/sinh-vien-da-quoc-tich-hoi-tu-tai-hiu-hoc-y-khoa-dieu-duong-post1904248.tpo": 1797587163.0821924,
+    "https://tienphong.vn/hoc-sinh-viet-nam-dua-nghien-cuu-den-dien-dan-khoa-hoc-quoc-te-tai-nhat-ban-post1904198.tpo": 1797588098.446979
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1542,25 +1543,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420607468789416\"",
+      "etag": "W/\"134420616274372519\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f3e3e920d28edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 09:28:23 GMT",
+      "etag": "\"a0ffc335d38edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 09:36:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1a544815965f8d6449b42f429df77c0d",
+      "etag": "4007fb2880bbb585332564c46253050c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8b052aa4a68082ae8d9691f05c418102",
+      "etag": "d56f1726d5313b6b0ea122075357883d",
       "modified": "",
       "errors": 0,
       "alerted": false
