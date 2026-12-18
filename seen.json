@@ -1470,7 +1470,9 @@
     "https://tuoitre.vn/lam-duong-tam-cai-thien-viec-di-lai-cua-hoc-sinh-trong-ngo-thi-cong-o-ha-noi-100261218092642682.htm": 1797563753.1457613,
     "https://thanhnien.vn/tuyen-sinh-dh-2027-bo-gd-dt-thong-tin-cac-moc-thoi-gian-quan-trong-can-luu-y-185261218092333419.htm": 1797564695.4973466,
     "https://vnexpress.net/danh-sach-hoc-sinh-thi-olympic-quoc-te-duoc-tang-huan-chuong-lao-dong-hang-nhat-nhi-ba-nam-2026-5157454.html": 1797565562.092275,
-    "https://vnexpress.net/tien-ho-tro-an-trua-cho-tre-mau-giao-cao-nhat-360-000-dong-thang-5157481.html": 1797565562.092275
+    "https://vnexpress.net/tien-ho-tro-an-trua-cho-tre-mau-giao-cao-nhat-360-000-dong-thang-5157481.html": 1797565562.092275,
+    "https://thanhnien.vn/tphcm-siet-chat-an-ninh-phong-in-sao-de-kiem-tra-hoc-ky-1-185261218103645022.htm": 1797566495.761563,
+    "https://thanhnien.vn/mot-san-choi-giup-nu-sinh-xinh-dep-phat-trien-su-tu-tin-ky-nang-18526121810011282.htm": 1797566495.761563
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1492,25 +1494,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420390800593198\"",
+      "etag": "W/\"134420399984124192\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3023ade7a08edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 03:36:02 GMT",
+      "etag": "\"cbaa9ca0a38edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 03:55:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "21562f3aba5e104e417e4aaf48c7209e",
+      "etag": "bd935198238d81da1cefe5e53dfc1beb",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a91872741af1f97d6e9dd8c08ee23799",
+      "etag": "c2309ac65310d1f9c97c630c7868edf7",
       "modified": "",
       "errors": 0,
       "alerted": false
