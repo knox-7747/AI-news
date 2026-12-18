@@ -1499,7 +1499,8 @@
     "https://thanhnien.vn/de-an-nguon-nhan-luc-bien-chat-luong-cao-du-kien-can-khoang-7800-ti-dong-185261218122256502.htm": 1797578159.9859378,
     "https://thanhnien.vn/hoc-sinh-can-tho-che-tao-robot-ung-dung-ai-gom-rac-tren-song-biet-chua-ca-185261218132944165.htm": 1797579104.0596747,
     "https://dantri.com.vn/giao-duc/tphcm-de-xuat-cho-hoc-sinh-muon-sach-cu-tranh-lang-phi-20261218141531938.htm": 1797579104.0596747,
-    "https://dantri.com.vn/giao-duc/khoc-nghen-mua-thi-me-thuoc-long-de-cuong-con-2-tieng-chua-thuoc-cau-1-20261217224422683.htm": 1797579104.0596747
+    "https://dantri.com.vn/giao-duc/khoc-nghen-mua-thi-me-thuoc-long-de-cuong-con-2-tieng-chua-thuoc-cau-1-20261217224422683.htm": 1797579104.0596747,
+    "https://vietnamnet.vn/giao-su-49-tuoi-che-do-bien-che-giang-vien-dang-dan-bien-mat-2586221.html": 1797579956.6077745
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1521,7 +1522,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420526924456789\"",
+      "etag": "W/\"134420535493514273\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1533,13 +1534,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1cc67f385232d7509f72a33b47ab3a20",
+      "etag": "f01568ea7439cf52674c7348ae5ff916",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "39a78954e70271c894f14ba0a256c082",
+      "etag": "b0c27a6f0707b392dd7c274c9f3bb468",
       "modified": "",
       "errors": 0,
       "alerted": false
