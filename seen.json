@@ -1463,7 +1463,9 @@
     "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-hoat-dong-trai-nghiem-huong-nghiep-co-bi-giam-vai-tro-post803234.html": 1797550268.97281,
     "https://dantri.com.vn/giao-duc/thay-giao-20-nam-dung-lop-de-xuat-tach-mon-tich-hop-tra-cac-mon-ve-nhu-cu-20261217094757322.htm": 1797554756.538465,
     "https://tuoitre.vn/bo-gd-dt-ly-giai-de-xuat-dua-tin-hoc-thanh-mon-bat-buoc-o-thpt-100261218073637481.htm": 1797558357.001954,
-    "https://dantri.com.vn/giao-duc/cap-nhat-lich-nghi-tet-dinh-mui-2027-cua-hoc-sinh-ca-nuoc-20261217140814845.htm": 1797561072.9321425
+    "https://dantri.com.vn/giao-duc/cap-nhat-lich-nghi-tet-dinh-mui-2027-cua-hoc-sinh-ca-nuoc-20261217140814845.htm": 1797561072.9321425,
+    "https://tienphong.vn/bon-mua-sinh-vien-the-he-moi-herbalife-tiep-suc-hanh-trinh-gen-z-post1904088.tpo": 1797561966.737947,
+    "https://vietnamnet.vn/8-truong-dai-hoc-phia-nam-cong-bo-phuong-an-tuyen-sinh-2027-2586361.html": 1797561981.785155
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1485,25 +1487,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420348441780857\"",
+      "etag": "W/\"134420355334465639\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bd33e7ef948edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 02:10:22 GMT",
+      "etag": "\"7fb44153958edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 02:13:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "50dc3b237201368053bfec265478cea8",
+      "etag": "f43be4d7a027fcb8690ee2b271eaac54",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b0591c7c83bf6198bccc32e371dff904",
+      "etag": "c17f662a5f022ed2898d6d0e1da96925",
       "modified": "",
       "errors": 0,
       "alerted": false
