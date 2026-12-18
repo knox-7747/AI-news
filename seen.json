@@ -1487,7 +1487,8 @@
     "https://dantri.com.vn/giao-duc/xin-dung-goi-anh-la-liet-si-vo-danh-vao-de-van-lop-12-ha-noi-20261218105419143.htm": 1797570954.3336377,
     "https://tuoitre.vn/dai-hoc-quoc-gia-tphcm-chuyen-doi-cach-tuyen-sinh-va-to-chuc-dao-tao-dai-hoc-100261218102808408.htm": 1797570964.8660982,
     "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gdpt-post803390.html": 1797571874.0665257,
-    "https://vietnamnet.vn/9x-giu-ban-sac-van-hoa-dan-toc-bang-tu-duy-lam-du-lich-moi-2586098.html": 1797573711.7884068
+    "https://vietnamnet.vn/9x-giu-ban-sac-van-hoa-dan-toc-bang-tu-duy-lam-du-lich-moi-2586098.html": 1797573711.7884068,
+    "https://giaoducthoidai.vn/phat-huy-vai-tro-trung-tam-seameo-tai-viet-nam-trong-hop-tac-giao-duc-khu-vuc-post803400.html": 1797574556.3006003
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1509,25 +1510,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420472019723411\"",
+      "etag": "W/\"134420481078137241\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"685ee294b08edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 05:28:15 GMT",
+      "etag": "\"841095ddb58edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 06:06:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b3ef51d21302b2bba4829a882af29ef1",
+      "etag": "7edae49c80e5815624152bfd48a91930",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "da90a9b518f6ccb757aca570fccb7dc5",
+      "etag": "92b7b2cff9da32eefd79e5e2604fdeeb",
       "modified": "",
       "errors": 0,
       "alerted": false
