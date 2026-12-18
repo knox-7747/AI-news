@@ -1460,7 +1460,8 @@
     "https://vnexpress.net/bang-luong-khoi-diem-sinh-vien-moi-ra-truong-o-13-nganh-nghe-cap-nhat-nhat-5157086.html": 1797549553.3501585,
     "https://vietnamnet.vn/hoc-sinh-lop-5-9-12-ha-noi-kiem-tra-theo-de-chung-cua-so-gd-dt-2586305.html": 1797550268.97281,
     "https://dantri.com.vn/giao-duc/sua-chuong-trinh-sgk-phu-huynh-mong-giam-tai-tieng-viet-lop-1-20261217094750650.htm": 1797550268.97281,
-    "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-hoat-dong-trai-nghiem-huong-nghiep-co-bi-giam-vai-tro-post803234.html": 1797550268.97281
+    "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-hoat-dong-trai-nghiem-huong-nghiep-co-bi-giam-vai-tro-post803234.html": 1797550268.97281,
+    "https://dantri.com.vn/giao-duc/thay-giao-20-nam-dung-lop-de-xuat-tach-mon-tich-hop-tra-cac-mon-ve-nhu-cu-20261217094757322.htm": 1797554756.538465
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1482,25 +1483,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420274488906761\"",
+      "etag": "W/\"134420282441775285\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d3f1b4c828edd1:0\"",
-      "modified": "Thu, 17 Dec 2026 23:55:10 GMT",
+      "etag": "\"675cf625848edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 00:10:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9f683164f9b330b8f3e4abc055d3675b",
+      "etag": "3c2b00cedbaeed05a18040b153ab1e91",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9e8536c3189bbf95cadcccef9d2a6e8a",
+      "etag": "170c4b5cfa2c92fc2286dfa51eefd254",
       "modified": "",
       "errors": 0,
       "alerted": false
