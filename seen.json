@@ -1544,7 +1544,8 @@
     "https://tuoitre.vn/sua-chuong-trinh-ngu-van-theo-huong-giam-tai-so-luong-do-kho-o-tung-bac-hoc-ra-sao-100261218191057064.htm": 1797607879.84783,
     "https://tuoitre.vn/hon-4400-sinh-vien-truong-dh-nguyen-tat-thanh-hoc-tai-toa-soan-bao-tuoi-tre-10026121818320688.htm": 1797607879.84783,
     "https://tuoitre.vn/1808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ti-dong-chi-moi-thu-hoi-duoc-34-100261218161100738.htm": 1797607879.84783,
-    "https://thanhnien.vn/nha-thiet-ke-si-hoang-tran-tro-ve-bai-toan-dau-tu-phat-trien-van-hoa-viet-18526121821232965.htm": 1797608772.1588612
+    "https://thanhnien.vn/nha-thiet-ke-si-hoang-tran-tro-ve-bai-toan-dau-tu-phat-trien-van-hoa-viet-18526121821232965.htm": 1797608772.1588612,
+    "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html": 1797616897.9601822
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1566,25 +1567,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420895075848227\"",
+      "etag": "W/\"134420903952002767\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"4cb7e37158fdd1:0\"",
-      "modified": "Fri, 18 Dec 2026 17:28:37 GMT",
+      "etag": "\"8869e8c1168fdd1:0\"",
+      "modified": "Fri, 18 Dec 2026 17:39:39 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c87941085812588c43a17ca2da3192d2",
+      "etag": "291f5506fda9f9d54d4b21af0831f3d5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e703595884b110f757da0683eea25c1d",
+      "etag": "8753c665db4cb3059c12367de567f627",
       "modified": "",
       "errors": 0,
       "alerted": false
