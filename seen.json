@@ -1543,7 +1543,8 @@
     "https://vnexpress.net/dau-la-bang-dau-tien-cua-my-cho-truong-cong-nghi-tet-nguyen-dan-5157308.html": 1797605160.620728,
     "https://tuoitre.vn/sua-chuong-trinh-ngu-van-theo-huong-giam-tai-so-luong-do-kho-o-tung-bac-hoc-ra-sao-100261218191057064.htm": 1797607879.84783,
     "https://tuoitre.vn/hon-4400-sinh-vien-truong-dh-nguyen-tat-thanh-hoc-tai-toa-soan-bao-tuoi-tre-10026121818320688.htm": 1797607879.84783,
-    "https://tuoitre.vn/1808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ti-dong-chi-moi-thu-hoi-duoc-34-100261218161100738.htm": 1797607879.84783
+    "https://tuoitre.vn/1808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ti-dong-chi-moi-thu-hoi-duoc-34-100261218161100738.htm": 1797607879.84783,
+    "https://thanhnien.vn/nha-thiet-ke-si-hoang-tran-tro-ve-bai-toan-dau-tu-phat-trien-van-hoa-viet-18526121821232965.htm": 1797608772.1588612
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1565,25 +1566,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420815845260040\"",
+      "etag": "W/\"134420822988610636\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"4b3eab5218fdd1:0\"",
-      "modified": "Fri, 18 Dec 2026 15:06:13 GMT",
+      "etag": "\"4b4d9be438fdd1:0\"",
+      "modified": "Fri, 18 Dec 2026 15:24:37 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7a3a29a6c5615b3187d5a49e32fadb01",
+      "etag": "6df5ddca17540f7e02b7cbcba6187624",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5eb4d42c2b798e10104b099f680ceb19",
+      "etag": "422ced077a2596f30cc4d7803f9967a8",
       "modified": "",
       "errors": 0,
       "alerted": false
