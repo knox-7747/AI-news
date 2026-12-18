@@ -1486,7 +1486,8 @@
     "https://dantri.com.vn/giao-duc/12-hoc-sinh-duoc-tang-huan-chuong-lao-dong-hang-nhat-20261218113031227.htm": 1797570954.3336377,
     "https://dantri.com.vn/giao-duc/xin-dung-goi-anh-la-liet-si-vo-danh-vao-de-van-lop-12-ha-noi-20261218105419143.htm": 1797570954.3336377,
     "https://tuoitre.vn/dai-hoc-quoc-gia-tphcm-chuyen-doi-cach-tuyen-sinh-va-to-chuc-dao-tao-dai-hoc-100261218102808408.htm": 1797570964.8660982,
-    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gdpt-post803390.html": 1797571874.0665257
+    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gdpt-post803390.html": 1797571874.0665257,
+    "https://vietnamnet.vn/9x-giu-ban-sac-van-hoa-dan-toc-bang-tu-duy-lam-du-lich-moi-2586098.html": 1797573711.7884068
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1508,7 +1509,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420463055880488\"",
+      "etag": "W/\"134420472019723411\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1520,13 +1521,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4b45e81027684527c9072acc407fe677",
+      "etag": "b3ef51d21302b2bba4829a882af29ef1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "07dfd22072830d6855024f442b6b4762",
+      "etag": "da90a9b518f6ccb757aca570fccb7dc5",
       "modified": "",
       "errors": 0,
       "alerted": false
