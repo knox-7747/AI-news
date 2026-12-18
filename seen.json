@@ -1551,7 +1551,8 @@
     "https://vietnamnet.vn/viec-it-luong-giam-sinh-vien-moi-ra-truong-kho-tim-viec-2586528.html": 1797633958.0371876,
     "https://tuoitre.vn/tang-tien-ho-tro-an-trua-cho-mot-so-nhom-tre-mam-non-len-360000-dong-thang-100261218223139739.htm": 1797635759.7061625,
     "https://dantri.com.vn/giao-duc/day-3-mon-ly-hoa-sinh-nu-giao-vien-nom-nop-so-hoc-sinh-hoi-bai-nang-cao-20261218080614110.htm": 1797635759.7061625,
-    "https://giaoducthoidai.vn/de-xuat-giao-duc-cong-dan-la-mon-bat-buoc-hinh-thanh-nhan-cach-trach-nhiem-cong-dan-post803420.html": 1797635759.7061625
+    "https://giaoducthoidai.vn/de-xuat-giao-duc-cong-dan-la-mon-bat-buoc-hinh-thanh-nhan-cach-trach-nhiem-cong-dan-post803420.html": 1797635759.7061625,
+    "https://tienphong.vn/dau-tu-tien-ti-cho-nhan-tai-lam-gi-de-khong-lang-phi-post1904301.tpo": 1797636678.207274
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1573,25 +1574,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421093643421921\"",
+      "etag": "W/\"134421102822810755\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bb5af2de448fdd1:0\"",
-      "modified": "Fri, 18 Dec 2026 23:09:45 GMT",
+      "etag": "\"90c856c6428fdd1:0\"",
+      "modified": "Fri, 18 Dec 2026 22:54:44 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "913f3f2b7b7cd8ca17dbddad543d2cf8",
+      "etag": "94c619ff2de80365b01a899568f7649d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b82e0d12925c01d16cc2bd14c9249b54",
+      "etag": "b0b92b2e860ab0cd078cef21e38bb6aa",
       "modified": "",
       "errors": 0,
       "alerted": false
