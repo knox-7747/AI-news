@@ -1548,7 +1548,10 @@
     "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html": 1797616897.9601822,
     "https://vietnamnet.vn/ba-le-la-ten-goi-khac-cua-thu-do-nuoc-nao-2586413.html": 1797632165.7287157,
     "https://thanhnien.vn/chon-nguoi-dung-dau-dh-dung-de-chiec-ao-dong-phuc-can-buoc-nguoi-tai-185261218221524418.htm": 1797633958.0371876,
-    "https://vietnamnet.vn/viec-it-luong-giam-sinh-vien-moi-ra-truong-kho-tim-viec-2586528.html": 1797633958.0371876
+    "https://vietnamnet.vn/viec-it-luong-giam-sinh-vien-moi-ra-truong-kho-tim-viec-2586528.html": 1797633958.0371876,
+    "https://tuoitre.vn/tang-tien-ho-tro-an-trua-cho-mot-so-nhom-tre-mam-non-len-360000-dong-thang-100261218223139739.htm": 1797635759.7061625,
+    "https://dantri.com.vn/giao-duc/day-3-mon-ly-hoa-sinh-nu-giao-vien-nom-nop-so-hoc-sinh-hoi-bai-nang-cao-20261218080614110.htm": 1797635759.7061625,
+    "https://giaoducthoidai.vn/de-xuat-giao-duc-cong-dan-la-mon-bat-buoc-hinh-thanh-nhan-cach-trach-nhiem-cong-dan-post803420.html": 1797635759.7061625
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1570,25 +1573,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421084556794599\"",
+      "etag": "W/\"134421093643421921\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"a0a22c953e8fdd1:0\"",
-      "modified": "Fri, 18 Dec 2026 22:24:44 GMT",
+      "etag": "\"bb5af2de448fdd1:0\"",
+      "modified": "Fri, 18 Dec 2026 23:09:45 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ec128157942c855ff1ccfc34d93f6c26",
+      "etag": "913f3f2b7b7cd8ca17dbddad543d2cf8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c4176af09fefc21935e3d3ddc5a3dea3",
+      "etag": "b82e0d12925c01d16cc2bd14c9249b54",
       "modified": "",
       "errors": 0,
       "alerted": false
