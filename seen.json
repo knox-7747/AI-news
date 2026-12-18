@@ -1528,7 +1528,9 @@
     "https://giaoducthoidai.vn/gan-giao-duc-nghe-nghiep-voi-muc-tieu-giam-ngheo-ben-vung-o-krong-a-post803407.html": 1797592559.6181703,
     "https://giaoducthoidai.vn/giao-duc-long-yeu-nuoc-cho-tre-tu-nhung-trai-nghiem-dau-doi-post803409.html": 1797592559.6181703,
     "https://tuoitre.vn/cuoc-thi-mizuiku-2026-nuoi-duong-y-thuc-bao-ve-moi-truong-tu-nhung-san-choi-thieu-nhi-100261218162721414.htm": 1797593493.621527,
-    "https://dantri.com.vn/giao-duc/du-kien-giu-6-tac-pham-bat-buoc-mon-ngu-van-giam-30-bai-doc-them-20261218181314190.htm": 1797594356.752784
+    "https://dantri.com.vn/giao-duc/du-kien-giu-6-tac-pham-bat-buoc-mon-ngu-van-giam-30-bai-doc-them-20261218181314190.htm": 1797594356.752784,
+    "https://thanhnien.vn/bao-thanh-nien-ky-ket-hop-tac-voi-truong-dh-cong-nghiep-tphcm-185261218170150804.htm": 1797595291.719129,
+    "https://dantri.com.vn/giao-duc/nam-sinh-2-nam-lien-tiep-duoc-chu-tich-nuoc-tang-huan-chuong-lao-dong-20261218172435138.htm": 1797595291.719129
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1550,25 +1552,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134420679224904453\"",
+      "etag": "W/\"134420688650724086\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"57b3be7e28edd1:0\"",
-      "modified": "Fri, 18 Dec 2026 11:28:28 GMT",
+      "etag": "\"cf641cafe48edd1:0\"",
+      "modified": "Fri, 18 Dec 2026 11:41:13 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f211e03ed8d45b78fec7119865160dcb",
+      "etag": "646673854254fc22b04e5c81a7411b14",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b0beceaf1c448eb45fda2c417a9bd4d2",
+      "etag": "58ed92581a29fe520d022cae2dd6256c",
       "modified": "",
       "errors": 0,
       "alerted": false
