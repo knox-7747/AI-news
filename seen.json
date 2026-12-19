@@ -1567,7 +1567,8 @@
     "https://dantri.com.vn/giao-duc/tach-lich-su-va-dia-li-thanh-2-mon-rieng-truong-ban-chinh-sua-noi-gi-20261218220027063.htm": 1797648097.4837108,
     "https://tienphong.vn/dai-hoc-hue-se-thay-doi-ra-sao-trong-quy-hoach-den-nam-2045-post1904364.tpo": 1797648097.4837108,
     "https://thanhnien.vn/moi-truong-dh-phai-co-it-nhat-mot-thoa-thuan-voi-doanh-nghiep-ve-dao-tao-ai-18526121908332619.htm": 1797649295.012998,
-    "https://giaoducthoidai.vn/khong-de-tinh-gian-lam-anh-huong-chat-luong-giao-duc-post803421.html": 1797649295.012998
+    "https://giaoducthoidai.vn/khong-de-tinh-gian-lam-anh-huong-chat-luong-giao-duc-post803421.html": 1797649295.012998,
+    "https://tuoitre.vn/vu-chu-tich-mat-tran-xa-vi-pham-tuyen-sinh-trung-tam-giao-duc-thuong-xuyen-lien-quan-gi-100261219092459696.htm": 1797651961.979297
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1589,25 +1590,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421246786099612\"",
+      "etag": "W/\"134421254728319354\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"66bb637688fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 03:21:25 GMT",
+      "etag": "\"11a3481688fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 03:24:49 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9448eb1f7ddb21e459cf0e341a8c02c2",
+      "etag": "33073f5f88bb58d4c8bfbebdb505f6df",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bd69a1c79db5f99863bed5f8e3e76752",
+      "etag": "68566aad2eed7af4e2c5e05df67b3ff6",
       "modified": "",
       "errors": 0,
       "alerted": false
