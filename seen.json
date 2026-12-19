@@ -1558,7 +1558,8 @@
     "https://thanhnien.vn/cung-gioi-luat-go-nut-that-tranh-chap-qua-toa-dam-ve-trong-tai-thuong-mai-o-dtu-185261218205333505.htm": 1797640276.6601298,
     "https://dantri.com.vn/giao-duc/mon-giao-duc-cong-dan-du-kien-tang-17-tiet-o-cap-2-20261218190814727.htm": 1797640276.6601298,
     "https://thanhnien.vn/480-hoc-sinh-tranh-tai-tai-hoi-dien-giai-dieu-tuoi-hong-toan-quoc-nam-2026-185261219011949732.htm": 1797641156.307233,
-    "https://tuoitre.vn/100-chuong-trinh-dai-hoc-nganh-ky-thuat-cong-nghe-phai-co-thuc-hanh-tai-doanh-nghiep-100261218180636363.htm": 1797642092.5562596
+    "https://tuoitre.vn/100-chuong-trinh-dai-hoc-nganh-ky-thuat-cong-nghe-phai-co-thuc-hanh-tai-doanh-nghiep-100261218180636363.htm": 1797642092.5562596,
+    "https://dantri.com.vn/giao-duc/5-cau-chuyen-lay-dong-ve-nhung-nguoi-thay-vuot-ra-ngoai-trang-giao-an-20261215210453724.htm": 1797642957.9516683
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1580,25 +1581,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421156478834309\"",
+      "etag": "W/\"134421164414262060\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"63718a72518fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 00:39:46 GMT",
+      "etag": "\"4b861f2a558fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 01:06:23 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "846a9bd4dccf04e830c40242c5977687",
+      "etag": "e4c5478094e8752fd12077397db3ad6f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f93111ba95155bb745522c9aa2d89ce3",
+      "etag": "f40dcc1623bd60ffc8b7200b9d42c79e",
       "modified": "",
       "errors": 0,
       "alerted": false
