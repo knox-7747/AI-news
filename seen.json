@@ -1589,13 +1589,14 @@
     "https://vietnamnet.vn/hang-ngay-hay-hang-ngay-la-tu-dung-chinh-ta-2586084.html": 1797667311.884912,
     "https://tienphong.vn/khoang-1-sinh-vien-su-pham-duoc-dao-tao-theo-dat-hang-cua-dia-phuong-post1904479.tpo": 1797668153.872759,
     "https://giaoducthoidai.vn/tuyen-quang-kien-toan-lanh-dao-so-gddt-bo-nhiem-them-2-pho-giam-doc-post803530.html": 1797669086.055655,
-    "https://tuoitre.vn/meo-dung-gemini-notebook-bien-bai-giang-pdf-thanh-so-do-tu-duy-trong-vai-buoc-100261219144308539.htm": 1797669454.908948
+    "https://tuoitre.vn/meo-dung-gemini-notebook-bien-bai-giang-pdf-thanh-so-do-tu-duy-trong-vai-buoc-100261219144308539.htm": 1797669454.908948,
+    "https://dantri.com.vn/giao-duc/vu-lanh-dao-xa-chua-tot-nghiep-cap-2-da-hoc-lop-10-trach-nhiem-cua-ai-20261219132905351.htm": 1797669956.9573338
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1611,14 +1612,14 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421430221241553\"",
+      "etag": "W/\"134421434795709821\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bbc3df3918fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 08:21:30 GMT",
+      "etag": "\"d2dea3b948fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 08:36:30 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -1629,7 +1630,7 @@
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4947a4babe9163561cd16cde93d23ede",
+      "etag": "954b154aeae665083baeca8ea560db29",
       "modified": "",
       "errors": 0,
       "alerted": false
