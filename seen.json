@@ -1586,13 +1586,14 @@
     "https://tuoitre.vn/khi-nao-nguoi-hoc-se-roi-bo-chung-ta-100261219124959057.htm": 1797663709.615936,
     "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm": 1797665487.3242364,
     "https://tienphong.vn/thu-truong-bo-gddt-le-quan-du-le-thanh-lap-truong-cao-dang-y-duoc-va-cong-nghe-ha-noi-post1904466.tpo": 1797666352.9046638,
-    "https://vietnamnet.vn/hang-ngay-hay-hang-ngay-la-tu-dung-chinh-ta-2586084.html": 1797667311.884912
+    "https://vietnamnet.vn/hang-ngay-hay-hang-ngay-la-tu-dung-chinh-ta-2586084.html": 1797667311.884912,
+    "https://tienphong.vn/khoang-1-sinh-vien-su-pham-duoc-dao-tao-theo-dat-hang-cua-dia-phuong-post1904479.tpo": 1797668153.872759
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1608,25 +1609,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421408632300289\"",
+      "etag": "W/\"134421417477775713\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"336c73238c8fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 07:39:54 GMT",
+      "etag": "\"c2ea3fc18e8fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 07:58:38 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "307bbcd843302b48d48c08d0f270d326",
+      "etag": "ce9cb912ac0226b7b73fcab0c466a2e6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "85a48e11e9e06f2c7b3b9c4dd08ee492",
+      "etag": "0038f5dcc239108e4c43e21e89b3b093",
       "modified": "",
       "errors": 0,
       "alerted": false
