@@ -1572,7 +1572,8 @@
     "https://dantri.com.vn/giao-duc/xuc-dong-loi-hieu-truong-can-dan-cac-tan-bac-si-20261218220541192.htm": 1797652893.6185136,
     "https://giaoducthoidai.vn/diem-moi-duoc-de-xuat-trong-du-thao-chinh-sua-chuong-trinh-mon-ngu-van-post803509.html": 1797654678.2015777,
     "https://vietnamnet.vn/herbalife-tiep-suc-cac-sang-kien-cong-dong-tai-sinh-vien-the-he-moi-2026-2586675.html": 1797655554.6153598,
-    "https://dantri.com.vn/giao-duc/cuu-hoc-sinh-da-nang-duoc-chu-tich-nuoc-tang-huan-chuong-lao-dong-20261219095910437.htm": 1797656492.048041
+    "https://dantri.com.vn/giao-duc/cuu-hoc-sinh-da-nang-duoc-chu-tich-nuoc-tang-huan-chuong-lao-dong-20261219095910437.htm": 1797656492.048041,
+    "https://giaoducthoidai.vn/vi-sao-de-xuat-khong-to-chuc-noi-dung-giao-duc-dia-phuong-thanh-noi-dung-rieng-post803516.html": 1797657357.915584
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1594,7 +1595,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421300763703142\"",
+      "etag": "W/\"134421308665420793\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1606,13 +1607,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c6946c5828649cad2491cc0aa11e38ae",
+      "etag": "4838ea694ce66cfa8881895db586e6d2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f8323a53c873a1b9fa26f172f624688a",
+      "etag": "4a261d35da4e2629a1a2ec3d3ae8a74f",
       "modified": "",
       "errors": 0,
       "alerted": false
