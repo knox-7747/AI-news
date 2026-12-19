@@ -1608,7 +1608,9 @@
     "https://vietnamnet.vn/lich-kiem-tra-hoc-ky-i-theo-de-chung-cua-34-tinh-thanh-2586772.html": 1797691193.6197581,
     "https://vnexpress.net/trai-dat-tung-khong-co-mua-he-vao-nam-nao-5158018.html": 1797691574.1657112,
     "https://vietnamnet.vn/cao-mien-la-ten-goi-cu-cua-quoc-gia-nao-2586752.html": 1797718557.0245206,
-    "https://vietnamnet.vn/pho-giao-su-co-cong-trinh-toan-hoc-xuat-sac-chon-roi-phap-ve-nuoc-2586097.html": 1797720356.110769
+    "https://vietnamnet.vn/pho-giao-su-co-cong-trinh-toan-hoc-xuat-sac-chon-roi-phap-ve-nuoc-2586097.html": 1797720356.110769,
+    "https://tienphong.vn/tieng-loa-luc-19h-ca-ban-giu-yen-lang-cho-tre-hoc-bai-post1903910.tpo": 1797721292.5447116,
+    "https://tienphong.vn/dai-hoc-siet-phuong-thuc-xet-tuyen-hoc-sinh-can-lam-gi-post1904436.tpo": 1797721306.606052
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1630,25 +1632,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421938366243517\"",
+      "etag": "W/\"134421948249173940\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"cfcc3b7a890dd1:0\"",
-      "modified": "Sat, 19 Dec 2026 22:29:57 GMT",
+      "etag": "\"136452a90dd1:0\"",
+      "modified": "Sat, 19 Dec 2026 22:40:55 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "650633deb49ac4599ad257c7dcaaac31",
+      "etag": "cba899490b6655d59a78f3e5dfc291cb",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fcebaca39b8d4b94af5a784c8bdeb236",
+      "etag": "bf9670f28bf7e8e771c6f04e9e45cdf7",
       "modified": "",
       "errors": 0,
       "alerted": false
