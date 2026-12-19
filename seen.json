@@ -1559,7 +1559,9 @@
     "https://dantri.com.vn/giao-duc/mon-giao-duc-cong-dan-du-kien-tang-17-tiet-o-cap-2-20261218190814727.htm": 1797640276.6601298,
     "https://thanhnien.vn/480-hoc-sinh-tranh-tai-tai-hoi-dien-giai-dieu-tuoi-hong-toan-quoc-nam-2026-185261219011949732.htm": 1797641156.307233,
     "https://tuoitre.vn/100-chuong-trinh-dai-hoc-nganh-ky-thuat-cong-nghe-phai-co-thuc-hanh-tai-doanh-nghiep-100261218180636363.htm": 1797642092.5562596,
-    "https://dantri.com.vn/giao-duc/5-cau-chuyen-lay-dong-ve-nhung-nguoi-thay-vuot-ra-ngoai-trang-giao-an-20261215210453724.htm": 1797642957.9516683
+    "https://dantri.com.vn/giao-duc/5-cau-chuyen-lay-dong-ve-nhung-nguoi-thay-vuot-ra-ngoai-trang-giao-an-20261215210453724.htm": 1797642957.9516683,
+    "https://tuoitre.vn/truong-dai-hoc-y-duoc-tphcm-tham-gia-du-an-nghien-cuu-gan-65-trieu-usd-ve-nang-nong-100261219082631236.htm": 1797645696.6434157,
+    "https://vietnamnet.vn/1-808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ty-dong-2586646.html": 1797645696.6434157
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1581,25 +1583,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421182848164861\"",
+      "etag": "W/\"134421192279284156\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f173822d568fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 01:13:38 GMT",
+      "etag": "\"f84f1d4598fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 01:39:47 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a7f8b42836151921a2b5b4e5320c11e9",
+      "etag": "a09b9965c9b48a74e3c78a53e0c0a166",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "244a1aa7d4c444d64181026c053a9d9e",
+      "etag": "1ef405340db56a5207e2512d224e8b30",
       "modified": "",
       "errors": 0,
       "alerted": false
