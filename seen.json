@@ -1584,13 +1584,14 @@
     "https://vnexpress.net/12-hoc-sinh-duoc-tang-huan-chuong-lao-dong-hang-nhat-5157454.html": 1797663709.615936,
     "https://tuoitre.vn/anh-ngu-ames-noi-da-chuyen-tiep-hoc-vien-gan-nhu-tat-ca-nguoi-trong-cuoc-len-tieng-10026121913293434.htm": 1797663709.615936,
     "https://tuoitre.vn/khi-nao-nguoi-hoc-se-roi-bo-chung-ta-100261219124959057.htm": 1797663709.615936,
-    "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm": 1797665487.3242364
+    "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm": 1797665487.3242364,
+    "https://tienphong.vn/thu-truong-bo-gddt-le-quan-du-le-thanh-lap-truong-cao-dang-y-duoc-va-cong-nghe-ha-noi-post1904466.tpo": 1797666352.9046638
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1606,25 +1607,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421390123261877\"",
+      "etag": "W/\"134421397737214780\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f9823df2878fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 07:09:53 GMT",
+      "etag": "\"459350a98b8fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 07:36:29 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d5872cadafa554520fa65d40a2c23892",
+      "etag": "3bcb609a75f04e012229282eb8e5e99b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "cbe64f85b0df1c402b8104e01546fabd",
+      "etag": "77d9a391e4ff07c55b234db2b0f73057",
       "modified": "",
       "errors": 0,
       "alerted": false
