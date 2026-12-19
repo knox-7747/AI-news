@@ -1580,7 +1580,10 @@
     "https://thanhnien.vn/nguoi-me-tre-4-lan-la-thu-khoa-6-nam-vuot-kho-chinh-phuc-tam-bang-bac-si-185261219112730085.htm": 1797660094.5453434,
     "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm": 1797660967.8219388,
     "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-siet-luat-choi-ielts-sat-di-ve-dau-20261219072926583.htm": 1797661890.5887277,
-    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gdpt-cap-thcs-post803526.html": 1797662775.4770274
+    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gdpt-cap-thcs-post803526.html": 1797662775.4770274,
+    "https://vnexpress.net/12-hoc-sinh-duoc-tang-huan-chuong-lao-dong-hang-nhat-5157454.html": 1797663709.615936,
+    "https://tuoitre.vn/anh-ngu-ames-noi-da-chuyen-tiep-hoc-vien-gan-nhu-tat-ca-nguoi-trong-cuoc-len-tieng-10026121913293434.htm": 1797663709.615936,
+    "https://tuoitre.vn/khi-nao-nguoi-hoc-se-roi-bo-chung-ta-100261219124959057.htm": 1797663709.615936
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1602,7 +1605,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421363070802457\"",
+      "etag": "W/\"134421371996264525\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1614,13 +1617,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8a91b0d743bb9246488d71ae843be9a6",
+      "etag": "ea0d6e03cd21645f73c25be7f8ead572",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8c2b672c0e05a2f84e2568d18ab4c0b5",
+      "etag": "84ad1008048f3fe6fbadd976b4e4d23f",
       "modified": "",
       "errors": 0,
       "alerted": false
