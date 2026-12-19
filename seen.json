@@ -1600,7 +1600,9 @@
     "https://thanhnien.vn/thu-khoa-nganh-hoc-kho-tuyen-la-dong-tac-gia-bai-bao-q1-185261219182602604.htm": 1797681714.8397107,
     "https://tienphong.vn/nghich-ly-dao-tao-giao-vien-dia-phuong-thieu-nguoi-nhung-chi-dat-hang-1-post1904479.tpo": 1797682563.3703015,
     "https://vnexpress.net/lich-thi-mon-kiem-tra-chung-hoc-ky-i-cua-cac-tinh-thanh-5155520.html": 1797685289.3677163,
-    "https://giaoducthoidai.vn/go-diem-nghen-trong-bo-tri-su-dung-doi-ngu-giao-vien-post803403.html": 1797685289.3677163
+    "https://giaoducthoidai.vn/go-diem-nghen-trong-bo-tri-su-dung-doi-ngu-giao-vien-post803403.html": 1797685289.3677163,
+    "https://dantri.com.vn/giao-duc/it-nhat-35-chi-tieu-dao-tao-nganh-cong-nghe-cao-se-theo-don-dat-hang-20261219113039503.htm": 1797686156.3666472,
+    "https://tienphong.vn/tu-toan-quoc-khang-chien-den-xay-dung-nen-quoc-phong-toan-dan-trong-tinh-hinh-moi-post1904540.tpo": 1797686156.3666472
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1622,25 +1624,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421588344364319\"",
+      "etag": "W/\"134421597112619464\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"205552f7b38fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 12:25:00 GMT",
+      "etag": "\"91c6c2adb78fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 12:51:34 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7a668667151ff4bfee1d51fd3235dfbe",
+      "etag": "9244137659a37c58375a194b593e61d5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f4a457bc0cc24e86a23c4f639042cf54",
+      "etag": "84977d42c9362d1e1e31b54dd9649861",
       "modified": "",
       "errors": 0,
       "alerted": false
