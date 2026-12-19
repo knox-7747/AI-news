@@ -1588,13 +1588,14 @@
     "https://tienphong.vn/thu-truong-bo-gddt-le-quan-du-le-thanh-lap-truong-cao-dang-y-duoc-va-cong-nghe-ha-noi-post1904466.tpo": 1797666352.9046638,
     "https://vietnamnet.vn/hang-ngay-hay-hang-ngay-la-tu-dung-chinh-ta-2586084.html": 1797667311.884912,
     "https://tienphong.vn/khoang-1-sinh-vien-su-pham-duoc-dao-tao-theo-dat-hang-cua-dia-phuong-post1904479.tpo": 1797668153.872759,
-    "https://giaoducthoidai.vn/tuyen-quang-kien-toan-lanh-dao-so-gddt-bo-nhiem-them-2-pho-giam-doc-post803530.html": 1797669086.055655
+    "https://giaoducthoidai.vn/tuyen-quang-kien-toan-lanh-dao-so-gddt-bo-nhiem-them-2-pho-giam-doc-post803530.html": 1797669086.055655,
+    "https://tuoitre.vn/meo-dung-gemini-notebook-bien-bai-giang-pdf-thanh-so-do-tu-duy-trong-vai-buoc-100261219144308539.htm": 1797669454.908948
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1610,25 +1611,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421426006144502\"",
+      "etag": "W/\"134421430221241553\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c2ea3fc18e8fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 07:58:38 GMT",
+      "etag": "\"bbc3df3918fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 08:21:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a4e30e04fb41feadcadb6af3d4c9d09a",
+      "etag": "49f1e20f934b4799db753045b3006e4f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e5538724f09147d52e7a0675cbd669e3",
+      "etag": "4947a4babe9163561cd16cde93d23ede",
       "modified": "",
       "errors": 0,
       "alerted": false
