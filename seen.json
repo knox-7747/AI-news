@@ -1595,7 +1595,8 @@
     "https://giaoducthoidai.vn/truong-quoc-te-hoi-an-giao-duc-quoc-te-theo-huong-ca-nhan-hoa-o-mien-trung-post803380.html": 1797670912.6178117,
     "https://vnexpress.net/hanh-trinh-truong-thanh-cua-4-doi-vao-chung-ket-sinh-vien-the-he-moi-5157697.html": 1797671756.1705692,
     "https://giaoducthoidai.vn/hssv-khu-vuc-phia-nam-thi-tim-hieu-phap-luat-ve-phong-chong-ma-tuy-post803525.html": 1797677156.518426,
-    "https://thanhnien.vn/giao-duc-thoi-chuyen-doi-so-den-khi-nao-thi-nguoi-hoc-roi-bo-chung-ta-185261219171909271.htm": 1797678958.1592233
+    "https://thanhnien.vn/giao-duc-thoi-chuyen-doi-so-den-khi-nao-thi-nguoi-hoc-roi-bo-chung-ta-185261219171909271.htm": 1797678958.1592233,
+    "https://dantri.com.vn/giao-duc/thong-tu-ve-hieu-truong-phai-noi-duoc-tieng-anh-co-hieu-luc-tu-hom-nay-20261219165744107.htm": 1797679885.2330508
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1617,25 +1618,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421524892108477\"",
+      "etag": "W/\"134421534021542565\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7e78fae8a68fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 10:51:32 GMT",
+      "etag": "\"a60d17ba98fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 11:09:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e9d0ac4162fdb5cb35ec4c1495c68613",
+      "etag": "8c15a3f0f9832e34c4dabdf7780be538",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c3d3c7106e539402f7dac9fbf94c5632",
+      "etag": "0a7588bc0209d950b01928c4c10ed1a1",
       "modified": "",
       "errors": 0,
       "alerted": false
