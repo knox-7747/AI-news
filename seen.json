@@ -1556,7 +1556,8 @@
     "https://vietnamnet.vn/giao-vien-dung-bang-gia-lam-viec-33-nam-moi-bi-phat-hien-2586409.html": 1797637301.4729471,
     "https://thanhnien.vn/de-xuat-giam-nhieu-yeu-cau-cua-mon-ngu-van-185261218175759886.htm": 1797639355.9596558,
     "https://thanhnien.vn/cung-gioi-luat-go-nut-that-tranh-chap-qua-toa-dam-ve-trong-tai-thuong-mai-o-dtu-185261218205333505.htm": 1797640276.6601298,
-    "https://dantri.com.vn/giao-duc/mon-giao-duc-cong-dan-du-kien-tang-17-tiet-o-cap-2-20261218190814727.htm": 1797640276.6601298
+    "https://dantri.com.vn/giao-duc/mon-giao-duc-cong-dan-du-kien-tang-17-tiet-o-cap-2-20261218190814727.htm": 1797640276.6601298,
+    "https://thanhnien.vn/480-hoc-sinh-tranh-tai-tai-hoi-dien-giai-dieu-tuoi-hong-toan-quoc-nam-2026-185261219011949732.htm": 1797641156.307233
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1578,7 +1579,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421138214571569\"",
+      "etag": "W/\"134421147095660220\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1590,13 +1591,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "df722a4d0bd2a893d628dccf6e1e0755",
+      "etag": "9d79fba5bceff5933d308c8528e9f652",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a63f4416f858a40bc960785061fea5de",
+      "etag": "021e03ab83e8e33d90ce8bafe07138fb",
       "modified": "",
       "errors": 0,
       "alerted": false
