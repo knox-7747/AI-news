@@ -1605,7 +1605,8 @@
     "https://tienphong.vn/tu-toan-quoc-khang-chien-den-xay-dung-nen-quoc-phong-toan-dan-trong-tinh-hinh-moi-post1904540.tpo": 1797686156.3666472,
     "https://tuoitre.vn/de-xuat-thanh-lap-truong-quoc-te-han-quoc-tai-da-nang-khai-giang-nam-2028-100261219192430091.htm": 1797687958.5978425,
     "https://tuoitre.vn/de-xuat-hoc-bu-de-hoc-sinh-tphcm-nghi-tet-tron-ven-2-tuan-100261219200750403.htm": 1797691193.6197581,
-    "https://vietnamnet.vn/lich-kiem-tra-hoc-ky-i-theo-de-chung-cua-34-tinh-thanh-2586772.html": 1797691193.6197581
+    "https://vietnamnet.vn/lich-kiem-tra-hoc-ky-i-theo-de-chung-cua-34-tinh-thanh-2586772.html": 1797691193.6197581,
+    "https://vnexpress.net/trai-dat-tung-khong-co-mua-he-vao-nam-nao-5158018.html": 1797691574.1657112
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1627,25 +1628,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421647165310028\"",
+      "etag": "W/\"134421651023876025\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2c9e4541c48fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 14:21:36 GMT",
+      "etag": "\"77a186dac68fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 14:40:12 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c17df5127cc7c08a04cc4485640f7702",
+      "etag": "483dc25bd318c095387b53735c7b80fc",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c00098c9996a4c339c75c735b2184e74",
+      "etag": "c810d05dfb7dd80ad3f1af87f4f14d78",
       "modified": "",
       "errors": 0,
       "alerted": false
