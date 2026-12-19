@@ -1590,7 +1590,9 @@
     "https://tienphong.vn/khoang-1-sinh-vien-su-pham-duoc-dao-tao-theo-dat-hang-cua-dia-phuong-post1904479.tpo": 1797668153.872759,
     "https://giaoducthoidai.vn/tuyen-quang-kien-toan-lanh-dao-so-gddt-bo-nhiem-them-2-pho-giam-doc-post803530.html": 1797669086.055655,
     "https://tuoitre.vn/meo-dung-gemini-notebook-bien-bai-giang-pdf-thanh-so-do-tu-duy-trong-vai-buoc-100261219144308539.htm": 1797669454.908948,
-    "https://dantri.com.vn/giao-duc/vu-lanh-dao-xa-chua-tot-nghiep-cap-2-da-hoc-lop-10-trach-nhiem-cua-ai-20261219132905351.htm": 1797669956.9573338
+    "https://dantri.com.vn/giao-duc/vu-lanh-dao-xa-chua-tot-nghiep-cap-2-da-hoc-lop-10-trach-nhiem-cua-ai-20261219132905351.htm": 1797669956.9573338,
+    "https://thanhnien.vn/tranh-luan-lich-nghi-tet-hoc-sinh-tphcm-sao-khong-nghi-them-2-ngay-toi-mung-9-185261219141147798.htm": 1797670912.6178117,
+    "https://giaoducthoidai.vn/truong-quoc-te-hoi-an-giao-duc-quoc-te-theo-huong-ca-nhan-hoa-o-mien-trung-post803380.html": 1797670912.6178117
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1612,25 +1614,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421434795709821\"",
+      "etag": "W/\"134421443909540862\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d2dea3b948fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 08:36:30 GMT",
+      "etag": "\"5091d685948fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 08:39:55 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "49f1e20f934b4799db753045b3006e4f",
+      "etag": "d69b3f547e43be2eb6d09a61d74582d9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "954b154aeae665083baeca8ea560db29",
+      "etag": "b0abe81dc6a2b3ba1e1a6ef1fcee870e",
       "modified": "",
       "errors": 0,
       "alerted": false
