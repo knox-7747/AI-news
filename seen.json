@@ -1578,7 +1578,8 @@
     "https://vietnamnet.vn/vu-hang-chuc-giao-vien-bi-cat-tien-thuong-xa-cam-ket-chi-tra-du-2586684.html": 1797658271.5894015,
     "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html": 1797660094.5453434,
     "https://thanhnien.vn/nguoi-me-tre-4-lan-la-thu-khoa-6-nam-vuot-kho-chinh-phuc-tam-bang-bac-si-185261219112730085.htm": 1797660094.5453434,
-    "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm": 1797660967.8219388
+    "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm": 1797660967.8219388,
+    "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-siet-luat-choi-ielts-sat-di-ve-dau-20261219072926583.htm": 1797661890.5887277
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1600,25 +1601,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421345690426054\"",
+      "etag": "W/\"134421354269873182\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"154dbdfd7d8fdd1:0\"",
-      "modified": "Sat, 19 Dec 2026 05:58:38 GMT",
+      "etag": "\"8e9fd98f7f8fdd1:0\"",
+      "modified": "Sat, 19 Dec 2026 06:09:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "73f1b1b5df2356c9ac8282157ed07e06",
+      "etag": "fda1b5a73452f1fd5a6c882c7cb15761",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d72329b1b09157002669cc5d523222e2",
+      "etag": "0b306212a50bafd3d0e9517b693b702c",
       "modified": "",
       "errors": 0,
       "alerted": false
