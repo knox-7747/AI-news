@@ -62,6 +62,19 @@ INCLUDE_KEYWORDS = [
     "ky thi nang khieu", "bai thi ca1", "bai thi ca2", "bai thi ca3", "bai thi ca4",
     "tuyen sinh cong an", "tuyen sinh quan su", "testas",
     "diem uu tien", "cong diem uu tien", "quy doi chung chi",
+    # Tuyển sinh lớp 10, đề thi cuối kỳ & Sở GD&ĐT TP.HCM (bổ sung)
+    "tuyen sinh lop 10", "tuyen sinh 10", "thi vao lop 10", "vao lop 10",
+    "tuyen sinh vao 10", "de thi lop 10", "de thi tuyen sinh 10",
+    "de minh hoa lop 10", "de tham khao lop 10", "de thi thu lop 10",
+    "diem chuan lop 10", "lop 10 chuyen", "thi chuyen",
+    "de thi", "de thi cuoi ky", "thi cuoi ky", "kiem tra cuoi ky",
+    "de thi hoc ky", "thi hoc ky", "kiem tra hoc ky",
+    "cuoi ky 1", "cuoi ky 2", "hoc ky 1", "hoc ky 2",
+    "so gd&dt tp.hcm", "so gd&dt tp hcm", "so gd&dt tphcm",
+    "so gd-dt tp.hcm", "so gd-dt tp hcm", "so gd-dt tphcm",
+    "so giao duc va dao tao tp.hcm", "so giao duc va dao tao tp hcm", "so giao duc va dao tao tphcm",
+    "so giao duc tp.hcm", "so giao duc tp hcm", "so giao duc tphcm",
+    "de thi so hcm", "de so hcm", "de thi tphcm", "de thi tp.hcm",
 ]
 
 EXCLUDE_KEYWORDS = [
@@ -69,8 +82,7 @@ EXCLUDE_KEYWORDS = [
     "gia su", "tang sach", "mua sach", "bo de luyen", "livestream chua de",
     "giai de chi tiet", "meo lam bai", "khoanh lui", "cam ket dau ra",
     "hoc thu mien phi", "uu dai hoc phi khoa", "pass sach", "pass tai lieu",
-    "tuyen sinh lop 10", "vao lop 10", "tuyen sinh vao 10", "tuyen sinh dau cap",
-    "mam non", "tieu hoc", "lop 1", "lop 6", "thcs", "sau dai hoc",
+    "mam non", "tieu hoc", "lop 1", "lop 6", "tuyen sinh thcs", "sau dai hoc",
     "thac si", "tien si", "cao hoc", "nghien cuu sinh", "van bang 2",
     "lien thong", "vua lam vua hoc", "dao tao tu xa", "trung cap", "so cap nghe",
     "danh gia nang luc ngoai ngu", "khung nang luc ngoai ngu", "vstep",
@@ -270,10 +282,11 @@ def summarize_with_gemini(items: list[dict], api_key: str) -> tuple[list[dict], 
         for idx, it in enumerate(items)
     ]
     prompt = (
-        "Bạn là biên tập viên lọc tin Tuyển sinh Đại học & Kỳ thi Tốt nghiệp THPT / ĐGNL / ĐGTD tại Việt Nam.\n"
+        "Bạn là biên tập viên lọc tin Giáo dục tại Việt Nam gồm: Tuyển sinh Đại học, Kỳ thi Tốt nghiệp THPT, ĐGNL/ĐGTD, "
+        "Tuyển sinh lớp 10, Đề thi/Kiểm tra cuối kỳ & Thông báo/Đề thi của Sở GD&ĐT TP.HCM.\n"
         "Đánh giá danh sách tin sau và trả về ĐÚNG JSON dạng mảng (array) gồm các object có khóa:\n"
         '- "id": số nguyên đúng theo input\n'
-        '- "relevance": số nguyên từ 1 đến 5 (1: không liên quan/tin rác/sai cấp học, 3: liên quan vừa, 5: tin chính thức/quan trọng về tuyển sinh ĐH, THPTQG, ĐGNL, ĐGTD, điểm chuẩn, quy chế)\n'
+        '- "relevance": số nguyên từ 1 đến 5 (1: không liên quan/tin rác/quảng cáo, 3: liên quan vừa, 5: tin chính thức/quan trọng về tuyển sinh ĐH, THPTQG, ĐGNL, ĐGTD, tuyển sinh lớp 10, đề thi cuối kỳ, đề Sở TP.HCM, điểm chuẩn, quy chế)\n'
         '- "summary": chuỗi tóm tắt tối đa 2 câu tiếng Việt súc tích\n'
         '- "reason": lý do ngắn gọn dưới 15 từ\n'
         f"Dữ liệu tin:\n{json.dumps(payload_items, ensure_ascii=False)}"
