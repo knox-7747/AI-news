@@ -1656,7 +1656,8 @@
     "https://dantri.com.vn/giao-duc/bac-si-thu-khoa-chon-nganh-nhi-vi-ly-do-dac-biet-20261220111943882.htm": 1797772557.1331484,
     "https://tienphong.vn/10-dau-an-noi-bat-cua-giao-duc-bac-ninh-nam-2026-post1904784.tpo": 1797773486.6849017,
     "https://tuoitre.vn/trung-quoc-bat-dau-cho-sinh-vien-giang-vien-truy-cap-google-wikipedia-nhung-di-kem-dieu-kien-10026122018510328.htm": 1797775291.2834651,
-    "https://vnexpress.net/doan-tuan-loc-keo-xe-cua-ong-gia-noel-la-giong-cai-hay-duc-5158187.html": 1797776154.1124527
+    "https://vnexpress.net/doan-tuan-loc-keo-xe-cua-ong-gia-noel-la-giong-cai-hay-duc-5158187.html": 1797776154.1124527,
+    "https://vnexpress.net/dai-hoc-trung-quoc-mo-loi-vao-google-scholar-wikipedia-5158203.html": 1797786095.7521775
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1678,29 +1679,29 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422587531185666\"",
+      "etag": "W/\"134422596044377028\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8b78b729f90dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 16:30:37 GMT",
+      "etag": "\"1d62aad3a090dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 16:40:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "43b6ff8ac25753ae2406a8b48c76072d",
+      "etag": "d1962000b8986e544fd862108afbe790",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9edc4cd8aa87296477b9e4883d287bb4",
+      "etag": "04b147363fb86e89eeab42ea305b60f7",
       "modified": "",
       "errors": 0,
       "alerted": false
     }
   },
-  "last_heartbeat": "2026-W51"
+  "last_heartbeat": "2026-W52"
 }
