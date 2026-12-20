@@ -1661,7 +1661,10 @@
     "https://vnexpress.net/thu-khoa-bac-si-noi-tru-tu-trach-vi-la-ganh-nang-suot-9-nam-5158167.html": 1797787897.377891,
     "https://vietnamnet.vn/thien-truc-la-ten-goi-khac-cua-quoc-gia-chau-a-nao-2586879.html": 1797804954.8045409,
     "https://thanhnien.vn/su-dung-ai-hoc-tap-sao-cho-hieu-qua-185261220160432201.htm": 1797806755.9026856,
-    "https://tienphong.vn/sua-chuong-trinh-giao-duc-nham-giam-tai-cho-hoc-sinh-post1904775.tpo": 1797808557.2835326
+    "https://tienphong.vn/sua-chuong-trinh-giao-duc-nham-giam-tai-cho-hoc-sinh-post1904775.tpo": 1797808557.2835326,
+    "https://vnexpress.net/giao-duc-2026-chinh-sach-don-dap-truong-lop-doi-hinh-hai-5156377.html": 1797809465.4578018,
+    "https://vietnamnet.vn/4-lanh-dao-dai-hoc-tra-dua-giao-su-sau-khi-ong-khieu-nai-2584783.html": 1797809465.4578018,
+    "https://dantri.com.vn/giao-duc/tan-thu-khoa-bac-si-noi-tru-bat-khoc-9-nam-hoc-y-dai-lam-20261219054943307.htm": 1797809465.4578018
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1683,25 +1686,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422821357516033\"",
+      "etag": "W/\"134422830010814664\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"28106c3ad590dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 22:55:37 GMT",
+      "etag": "\"52fc453d790dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 23:10:37 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "852907bdb4dabacbdbd7cb10946aa0fb",
+      "etag": "0f76dd78557725b0b407cdce68d6391c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d0be117d8faa5390fb27fa8f55ab0b10",
+      "etag": "cefb251b836e3a9bff3793c581338976",
       "modified": "",
       "errors": 0,
       "alerted": false
