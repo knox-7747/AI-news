@@ -1665,25 +1665,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422307999600967\"",
+      "etag": "W/\"134422315859338030\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ecf9c4595c90dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 08:30:20 GMT",
+      "etag": "\"dc8ecf45d90dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 08:41:49 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "340eb1ec6b16fdeb65e6f985330b6aea",
+      "etag": "b05e8c4e9b8dd461219a27cc58449aac",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2fca7f51dd72c2ce6c62f94ab885daff",
+      "etag": "afec5fa947f6c9ef3a8d33a63e6a8e76",
       "modified": "",
       "errors": 0,
       "alerted": false
