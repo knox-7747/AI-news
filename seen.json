@@ -1630,7 +1630,8 @@
     "https://vietnamnet.vn/co-giao-nguoi-mong-dua-hoc-tro-co-vet-bot-di-ha-noi-chua-tri-2583699.html": 1797740171.6589067,
     "https://dantri.com.vn/giao-duc/hai-hoc-sinh-chuyen-tin-lam-ung-dung-tuoi-cay-thong-minh-trong-13-tieng-20261217115529598.htm": 1797740171.6589067,
     "https://thanhnien.vn/1000-hoc-sinh-tao-nen-vuon-hoa-di-dong-quanh-trung-tam-da-lat-18526122010340565.htm": 1797742891.9050303,
-    "https://dantri.com.vn/giao-duc/mon-lich-su-co-gi-moi-khi-duoc-tach-rieng-o-cap-thcs-20261219145451085.htm": 1797744695.7799711
+    "https://dantri.com.vn/giao-duc/mon-lich-su-co-gi-moi-khi-duoc-tach-rieng-o-cap-thcs-20261219145451085.htm": 1797744695.7799711,
+    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gdpt-cap-thpt-post803610.html": 1797745556.3438995
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1652,25 +1653,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422182016947661\"",
+      "etag": "W/\"134422190525434508\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"4f658a174190dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 05:15:13 GMT",
+      "etag": "\"89ecc6fe3e90dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 05:00:12 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "70b389ffca4f3af035ee956a32058500",
+      "etag": "1d8426a13c4ceb544c40b68734711aec",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4e3253b5e474b98ab89d9dd5f028d45b",
+      "etag": "184e86d6eb1549293a73d41d3698728a",
       "modified": "",
       "errors": 0,
       "alerted": false
