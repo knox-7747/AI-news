@@ -1648,7 +1648,8 @@
     "https://tuoitre.vn/ngay-mai-hoc-sinh-ha-noi-co-phai-nghi-hoc-vi-troi-ret-100261220163738211.htm": 1797760909.0177262,
     "https://dantri.com.vn/giao-duc/hoc-sinh-cap-1-ha-noi-duoc-nghi-hoc-neu-duoi-10-do-c-20261220163247799.htm": 1797762674.9404783,
     "https://tienphong.vn/hang-nghin-sinh-vien-khong-biet-minh-tieu-tien-vao-dau-post1904461.tpo": 1797762674.9404783,
-    "https://giaoducthoidai.vn/hoc-sinh-ha-noi-co-the-nghi-hoc-neu-troi-ret-dam-ret-hai-post803630.html": 1797762674.9404783
+    "https://giaoducthoidai.vn/hoc-sinh-ha-noi-co-the-nghi-hoc-neu-troi-ret-dam-ret-hai-post803630.html": 1797762674.9404783,
+    "https://tienphong.vn/trao-19-giai-tim-hieu-phap-luat-ve-phong-chong-ma-tuy-post1904733.tpo": 1797763557.183682
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1670,25 +1671,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422362018349992\"",
+      "etag": "W/\"134422371266324484\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"23c9f1ef6b90dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 10:21:55 GMT",
+      "etag": "\"2172d0a46c90dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 10:26:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8d72f2457cf5bcdd4420aeaf0587d87a",
+      "etag": "e08a72ee96d8527e01fe1daa2c3827a7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "11c372f9dcb7d1c2c72fee034e110431",
+      "etag": "648f42e454dd73507c27972f49aa2e00",
       "modified": "",
       "errors": 0,
       "alerted": false
