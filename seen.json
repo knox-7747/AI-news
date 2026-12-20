@@ -1672,7 +1672,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422407480450830\"",
+      "etag": "W/\"134422416869587082\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1684,13 +1684,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "27cf95f0f1d0b9deb7c27e308dd1482f",
+      "etag": "b368fe66861a45fff44df99142383169",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8ebcd55450805848ff3a5bb7b36a8953",
+      "etag": "b39da09cb94bfad7bd03b4bd8bf7386c",
       "modified": "",
       "errors": 0,
       "alerted": false
