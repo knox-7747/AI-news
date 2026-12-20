@@ -1618,7 +1618,9 @@
     "https://giaoducthoidai.vn/tphcm-phe-duyet-24946-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-post803574.html": 1797723954.2153132,
     "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm": 1797724893.4992473,
     "https://giaoducthoidai.vn/giao-vien-mam-non-duoc-ho-tro-toi-thieu-800000-dongthang-khi-nang-chuan-post803585.html": 1797726676.152277,
-    "https://dantri.com.vn/giao-duc/nhung-vat-dung-co-the-bi-cam-mang-vao-phong-thi-tot-nghiep-thpt-2027-20261214224414722.htm": 1797730297.5809948
+    "https://dantri.com.vn/giao-duc/nhung-vat-dung-co-the-bi-cam-mang-vao-phong-thi-tot-nghiep-thpt-2027-20261214224414722.htm": 1797730297.5809948,
+    "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-vi-ai-5151401.html": 1797732097.2090235,
+    "https://dantri.com.vn/giao-duc/co-giao-mam-non-bi-choang-trong-lop-hoc-sinh-3-tuoi-phan-ung-cuc-nhanh-20261219232618218.htm": 1797732097.2090235
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1640,25 +1642,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422046903109965\"",
+      "etag": "W/\"134422056776257291\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"206f78621e90dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 01:06:46 GMT",
+      "etag": "\"ef825dbc2390dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 01:45:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c5d7cb0e1c43a0db1fdd2058f44714aa",
+      "etag": "f13ffeeaca3a59d47a0db9c0af0e05cd",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "01feb8b881f65e32cffb0bb422c6f0d0",
+      "etag": "69cdf7dc2b0e6dc09a1e36c576f5185f",
       "modified": "",
       "errors": 0,
       "alerted": false
