@@ -1615,7 +1615,8 @@
     "https://tienphong.vn/huong-tram-chung-chi-cong-va-nhung-goc-nhin-da-chieu-ve-thanh-cong-tai-tedx-buv-2026-post1904531.tpo": 1797723093.0545673,
     "https://giaoducthoidai.vn/giu-lua-hoc-tap-nhung-nam-thang-khang-chien-kien-quoc-post803473.html": 1797723093.0545673,
     "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm": 1797723954.2153132,
-    "https://giaoducthoidai.vn/tphcm-phe-duyet-24946-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-post803574.html": 1797723954.2153132
+    "https://giaoducthoidai.vn/tphcm-phe-duyet-24946-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-post803574.html": 1797723954.2153132,
+    "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm": 1797724893.4992473
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1637,7 +1638,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421975195360493\"",
+      "etag": "W/\"134421984502812408\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1649,13 +1650,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "50e9aadcfa7ccbf69339fa971f0ac69b",
+      "etag": "00c59e56798aa1391fa493dc111adde0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7b1ff7953e5a2a2ab63b5b248c29775c",
+      "etag": "ab166bffe28a7ab3b90611f8840c2b49",
       "modified": "",
       "errors": 0,
       "alerted": false
