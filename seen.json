@@ -1644,7 +1644,8 @@
     "https://vietnamnet.vn/truong-du-bi-dai-hoc-tphcm-khai-giang-nam-hoc-moi-2586853.html": 1797755490.5175166,
     "https://vietnamnet.vn/ha-noi-yeu-cau-cac-truong-chu-dong-cho-hoc-sinh-nghi-hoc-khi-troi-ret-2586870.html": 1797755490.5175166,
     "https://vietnamnet.vn/chua-xot-hay-chua-sot-tu-nao-dung-chinh-ta-tieng-viet-2586024.html": 1797755490.5175166,
-    "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-hoc-sinh-cac-tinh-thanh-ha-tinh-nghi-toi-mung-10-18526122014524263.htm": 1797759093.648081
+    "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-hoc-sinh-cac-tinh-thanh-ha-tinh-nghi-toi-mung-10-18526122014524263.htm": 1797759093.648081,
+    "https://tuoitre.vn/ngay-mai-hoc-sinh-ha-noi-co-phai-nghi-hoc-vi-troi-ret-100261220163738211.htm": 1797760909.0177262
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1666,25 +1667,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422334886977421\"",
+      "etag": "W/\"134422344999717466\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d9bb668b6090dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 09:00:22 GMT",
+      "etag": "\"51fa9bd6490dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 09:30:23 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1abe84ef9e2bca656316599d71cb525a",
+      "etag": "1bc8eebaf0f64fc8a5e887f5200d6ecd",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d5c18f7ee8837240c13eb83403e43703",
+      "etag": "0111d4c700a372e5453ead655b32a15f",
       "modified": "",
       "errors": 0,
       "alerted": false
