@@ -1640,7 +1640,10 @@
     "https://vnexpress.net/ba-bai-toan-trieu-usd-day-song-vi-ai-5158017.html": 1797752758.9955924,
     "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-5151401.html": 1797752758.9955924,
     "https://dantri.com.vn/giao-duc/giao-vien-day-nghe-duoc-cong-nhan-nang-luc-tu-kinh-nghiem-thuc-te-20261219230827256.htm": 1797754573.535205,
-    "https://tienphong.vn/ha-noi-truong-hoc-chu-dong-cho-hoc-sinh-nghi-hoc-truc-tiep-khi-qua-ret-post1904711.tpo": 1797754573.535205
+    "https://tienphong.vn/ha-noi-truong-hoc-chu-dong-cho-hoc-sinh-nghi-hoc-truc-tiep-khi-qua-ret-post1904711.tpo": 1797754573.535205,
+    "https://vietnamnet.vn/truong-du-bi-dai-hoc-tphcm-khai-giang-nam-hoc-moi-2586853.html": 1797755490.5175166,
+    "https://vietnamnet.vn/ha-noi-yeu-cau-cac-truong-chu-dong-cho-hoc-sinh-nghi-hoc-khi-troi-ret-2586870.html": 1797755490.5175166,
+    "https://vietnamnet.vn/chua-xot-hay-chua-sot-tu-nao-dung-chinh-ta-tieng-viet-2586024.html": 1797755490.5175166
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1662,7 +1665,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422280297467514\"",
+      "etag": "W/\"134422290333159560\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1674,13 +1677,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "dc56cee7f960baaf591180b9ed3cc0ed",
+      "etag": "9e44338dd3800f4e7d639544e270b0d8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "94106190e6fd5d1de3be590224e214cb",
+      "etag": "e83f1a0645e49d8ccf1da64212eebd17",
       "modified": "",
       "errors": 0,
       "alerted": false
