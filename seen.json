@@ -1654,13 +1654,14 @@
     "https://thanhnien.vn/ca-mau-trao-18-giai-thuong-cuoc-thi-robocon-lan-dau-tien-to-chuc-185261220182424686.htm": 1797769876.6206667,
     "https://vnexpress.net/de-xuat-chi-7-800-ty-dong-dao-tao-nhan-luc-cong-nghe-kinh-te-bien-5157891.html": 1797771692.361756,
     "https://dantri.com.vn/giao-duc/bac-si-thu-khoa-chon-nganh-nhi-vi-ly-do-dac-biet-20261220111943882.htm": 1797772557.1331484,
-    "https://tienphong.vn/10-dau-an-noi-bat-cua-giao-duc-bac-ninh-nam-2026-post1904784.tpo": 1797773486.6849017
+    "https://tienphong.vn/10-dau-an-noi-bat-cua-giao-duc-bac-ninh-nam-2026-post1904784.tpo": 1797773486.6849017,
+    "https://tuoitre.vn/trung-quoc-bat-dau-cho-sinh-vien-giang-vien-truy-cap-google-wikipedia-nhung-di-kem-dieu-kien-10026122018510328.htm": 1797775291.2834651
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1676,25 +1677,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422478616978970\"",
+      "etag": "W/\"134422488813011280\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f042c1498690dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 13:30:32 GMT",
+      "etag": "\"bf9f31488990dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 13:51:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0768008239a1004f149ce0d4b7000d86",
+      "etag": "96711bee405618df662cfead258309c7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "67064634ed076af3b480e559f33ba56c",
+      "etag": "bf64940b53fd70db9ffa7194517f795d",
       "modified": "",
       "errors": 0,
       "alerted": false
