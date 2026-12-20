@@ -1657,7 +1657,7 @@
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1673,7 +1673,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422434959012802\"",
+      "etag": "W/\"134422443073808337\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1685,13 +1685,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "62d495342df2c3e02c9827ef963ed0a7",
+      "etag": "bf4bd904ad68226d3de57913467cf802",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4780deab42c67891a15fbee6d881f2ca",
+      "etag": "b582eabcb471ab19a1cebacfbe7738c3",
       "modified": "",
       "errors": 0,
       "alerted": false
