@@ -1622,7 +1622,8 @@
     "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-vi-ai-5151401.html": 1797732097.2090235,
     "https://dantri.com.vn/giao-duc/co-giao-mam-non-bi-choang-trong-lop-hoc-sinh-3-tuoi-phan-ung-cuc-nhanh-20261219232618218.htm": 1797732097.2090235,
     "https://tuoitre.vn/dai-hoc-quoc-gia-tphcm-co-hon-107000-sinh-vien-truong-nao-dong-nhat-100261220084715279.htm": 1797736556.7939348,
-    "https://tuoitre.vn/giam-tai-chuong-trinh-giao-duc-tang-niem-vui-hoc-tap-cho-hoc-sinh-100261219174815372.htm": 1797736556.7939348
+    "https://tuoitre.vn/giam-tai-chuong-trinh-giao-duc-tang-niem-vui-hoc-tap-cho-hoc-sinh-100261219174815372.htm": 1797736556.7939348,
+    "https://tienphong.vn/hanoi-miniprints-2026-hut-114-hoa-si-quoc-te-tham-gia-post1904503.tpo": 1797738357.7306273
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1644,25 +1645,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422110293393862\"",
+      "etag": "W/\"134422119019171682\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"755d6a382e90dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 03:00:08 GMT",
+      "etag": "\"dbc83d513090dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 03:15:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d948cb07d5a4919054a7d04c48967a63",
+      "etag": "07b7c62e6cb0220853b452c4c7652418",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f3c16c402a3fc2cba78e578ee2314653",
+      "etag": "a0b67366d6dd0777e0bea4cad03eb2c2",
       "modified": "",
       "errors": 0,
       "alerted": false
