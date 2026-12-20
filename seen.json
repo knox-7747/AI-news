@@ -1650,13 +1650,14 @@
     "https://tienphong.vn/hang-nghin-sinh-vien-khong-biet-minh-tieu-tien-vao-dau-post1904461.tpo": 1797762674.9404783,
     "https://giaoducthoidai.vn/hoc-sinh-ha-noi-co-the-nghi-hoc-neu-troi-ret-dam-ret-hai-post803630.html": 1797762674.9404783,
     "https://tienphong.vn/trao-19-giai-tim-hieu-phap-luat-ve-phong-chong-ma-tuy-post1904733.tpo": 1797763557.183682,
-    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gd-pho-thong-cap-thpt-post803610.html": 1797767161.061711
+    "https://giaoducthoidai.vn/bo-gddt-lay-y-kien-nha-giao-chuyen-gia-ve-chinh-sua-chuong-trinh-gd-pho-thong-cap-thpt-post803610.html": 1797767161.061711,
+    "https://thanhnien.vn/ca-mau-trao-18-giai-thuong-cuoc-thi-robocon-lan-dau-tien-to-chuc-185261220182424686.htm": 1797769876.6206667
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1672,25 +1673,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422425214196860\"",
+      "etag": "W/\"134422434959012802\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1a219c7a90dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 12:06:56 GMT",
+      "etag": "\"508387557b90dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 12:12:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "abdf5ac8864cdfafbf6208f48d3a7bf8",
+      "etag": "62d495342df2c3e02c9827ef963ed0a7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ec182b22f33be1afead77d88e3a88b56",
+      "etag": "4780deab42c67891a15fbee6d881f2ca",
       "modified": "",
       "errors": 0,
       "alerted": false
