@@ -1616,7 +1616,8 @@
     "https://giaoducthoidai.vn/giu-lua-hoc-tap-nhung-nam-thang-khang-chien-kien-quoc-post803473.html": 1797723093.0545673,
     "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm": 1797723954.2153132,
     "https://giaoducthoidai.vn/tphcm-phe-duyet-24946-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-post803574.html": 1797723954.2153132,
-    "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm": 1797724893.4992473
+    "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm": 1797724893.4992473,
+    "https://giaoducthoidai.vn/giao-vien-mam-non-duoc-ho-tro-toi-thieu-800000-dongthang-khi-nang-chuan-post803585.html": 1797726676.152277
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1638,25 +1639,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134421998018826068\"",
+      "etag": "W/\"134422002080127377\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"dce47f1590dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 00:00:01 GMT",
+      "etag": "\"4191be271790dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 00:15:01 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c66bc7e0eda400cf7a07903359b88863",
+      "etag": "3e1bb3a3940b801f8512164cc327253c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c5355ce71f225b81a3e6286e416f2958",
+      "etag": "9c9e5d75ebae0858956f3edeaf894552",
       "modified": "",
       "errors": 0,
       "alerted": false
