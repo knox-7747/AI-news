@@ -1626,7 +1626,9 @@
     "https://tienphong.vn/hanoi-miniprints-2026-hut-114-hoa-si-quoc-te-tham-gia-post1904503.tpo": 1797738357.7306273,
     "https://tuoitre.vn/loi-dong-vong-tinh-nguoi-tren-dinh-nui-tai-meo-100261219095449294.htm": 1797739289.5045302,
     "https://tuoitre.vn/dai-hoc-va-doanh-nghiep-can-hop-tac-thuc-chat-de-dao-tao-nhan-luc-100261218175747645.htm": 1797739289.5045302,
-    "https://dantri.com.vn/giao-duc/tphcm-phe-duyet-gan-25000-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-20261220085923686.htm": 1797739289.5045302
+    "https://dantri.com.vn/giao-duc/tphcm-phe-duyet-gan-25000-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-20261220085923686.htm": 1797739289.5045302,
+    "https://vietnamnet.vn/co-giao-nguoi-mong-dua-hoc-tro-co-vet-bot-di-ha-noi-chua-tri-2583699.html": 1797740171.6589067,
+    "https://dantri.com.vn/giao-duc/hai-hoc-sinh-chuyen-tin-lam-ung-dung-tuoi-cay-thong-minh-trong-13-tieng-20261217115529598.htm": 1797740171.6589067
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1648,25 +1650,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422128537965746\"",
+      "etag": "W/\"134422136798728550\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7a91e23190dd1:0\"",
-      "modified": "Sun, 20 Dec 2026 03:26:21 GMT",
+      "etag": "\"542473893790dd1:0\"",
+      "modified": "Sun, 20 Dec 2026 04:06:49 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "65888fb17acfb8f5f17584262041331d",
+      "etag": "f9bd68b2cfd6529ac5ca3f8734974e92",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "64e00d4a66b64c48b3be17ddbe0d7b04",
+      "etag": "62ed80957bbaa940b15c1ab7a3b2eddb",
       "modified": "",
       "errors": 0,
       "alerted": false
