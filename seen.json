@@ -1628,7 +1628,8 @@
     "https://tuoitre.vn/dai-hoc-va-doanh-nghiep-can-hop-tac-thuc-chat-de-dao-tao-nhan-luc-100261218175747645.htm": 1797739289.5045302,
     "https://dantri.com.vn/giao-duc/tphcm-phe-duyet-gan-25000-chi-tieu-xet-thang-hang-vien-chuc-giao-duc-20261220085923686.htm": 1797739289.5045302,
     "https://vietnamnet.vn/co-giao-nguoi-mong-dua-hoc-tro-co-vet-bot-di-ha-noi-chua-tri-2583699.html": 1797740171.6589067,
-    "https://dantri.com.vn/giao-duc/hai-hoc-sinh-chuyen-tin-lam-ung-dung-tuoi-cay-thong-minh-trong-13-tieng-20261217115529598.htm": 1797740171.6589067
+    "https://dantri.com.vn/giao-duc/hai-hoc-sinh-chuyen-tin-lam-ung-dung-tuoi-cay-thong-minh-trong-13-tieng-20261217115529598.htm": 1797740171.6589067,
+    "https://thanhnien.vn/1000-hoc-sinh-tao-nen-vuon-hoa-di-dong-quanh-trung-tam-da-lat-18526122010340565.htm": 1797742891.9050303
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1650,7 +1651,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422155116325629\"",
+      "etag": "W/\"134422164249066383\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1662,13 +1663,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "92e9669d02b993c2603c9a96a82faed9",
+      "etag": "d6df9c1ad69cb7a661198cb26f829798",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "da34a44078bb7e2d7e2e2b6e789cf286",
+      "etag": "326ec2c6d7803405c4ae577f10312618",
       "modified": "",
       "errors": 0,
       "alerted": false
