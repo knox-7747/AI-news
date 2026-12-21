@@ -1756,7 +1756,8 @@
     "https://thanhnien.vn/hieu-truong-cung-di-hoc-lop-boi-duong-tieng-anh-185261221203531174.htm": 1797894098.168278,
     "https://vietnamnet.vn/phi-luat-tan-la-ten-goi-cua-quoc-gia-nao-2587245.html": 1797894098.168278,
     "https://vietnamnet.vn/ba-giao-vien-bi-dieu-chuyen-sau-vu-mang-hoc-sinh-lay-them-com-2587208.html": 1797894963.1215563,
-    "https://dantri.com.vn/giao-duc/tphcm-con-thi-toan-lop-5-phu-huynh-mat-ngu-on-tap-thuoc-ca-ma-tran-de-20261221222639256.htm": 1797894977.3889835
+    "https://dantri.com.vn/giao-duc/tphcm-con-thi-toan-lop-5-phu-huynh-mat-ngu-on-tap-thuoc-ca-ma-tran-de-20261221222639256.htm": 1797894977.3889835,
+    "https://tienphong.vn/vi-sao-nhieu-giao-vien-o-ha-tinh-bi-cham-luong-post1905072.tpo": 1797895882.2613006
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1778,25 +1779,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423685213431568\"",
+      "etag": "W/\"134423694356332354\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5fecf68e9e91dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 22:56:48 GMT",
+      "etag": "\"5cf59d5da191dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 23:16:53 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "172b8d8a8359fe33c6d0fb32037ba6b3",
+      "etag": "207369117efeeed1e4032b9d6c9cb604",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "192eac1a45e81ebd7857d24b7fb7df13",
+      "etag": "05487dcfad54347054b577c0dbf4c583",
       "modified": "",
       "errors": 0,
       "alerted": false
