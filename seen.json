@@ -1732,7 +1732,11 @@
     "https://dantri.com.vn/giao-duc/de-kiem-tra-hoc-ky-i-lop-9-tphcm-goi-chuyen-tam-cam-tinh-ba-chau-20261221160234643.htm": 1797847331.7568214,
     "https://tuoitre.vn/79-sinh-vien-y-khoa-viet-duc-truong-dh-y-khoa-pham-ngoc-thach-vuong-dieu-kien-sang-duc-thuc-hanh-100261221145434555.htm": 1797848159.7364979,
     "https://tuoitre.vn/nghi-tet-2027-so-giao-duc-va-dao-tao-tphcm-ra-cong-van-huong-dan-10026122115441076.htm": 1797848170.658338,
-    "https://vietnamnet.vn/hieu-truong-cam-thay-co-loi-khi-hang-chuc-giao-vien-bi-cham-luong-2587186.html": 1797849093.6162672
+    "https://vietnamnet.vn/hieu-truong-cam-thay-co-loi-khi-hang-chuc-giao-vien-bi-cham-luong-2587186.html": 1797849093.6162672,
+    "https://thanhnien.vn/bo-gd-dt-yeu-cau-bao-cao-gap-ve-nhu-cau-nhan-luc-nganh-giao-duc-185261221170708617.htm": 1797850894.5199866,
+    "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-truong-sap-nhap-lop-van-gan-nha-post803651.html": 1797850894.5199866,
+    "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-tu-cho-hoc-den-co-hoi-lap-nghiep-post803652.html": 1797850894.5199866,
+    "https://giaoducthoidai.vn/dak-lak-phat-hanh-gan-280000-hoc-ba-so-post803676.html": 1797850894.5199866
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1754,7 +1758,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423235017220483\"",
+      "etag": "W/\"134423243514989614\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1766,13 +1770,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3ecfd3fe67a70b026946ba7553b091d7",
+      "etag": "ce73e5f59f3a632493738c9e90f994e3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5a0f6a89da971f09c1e4724a9dbe7c22",
+      "etag": "fcb723cbdd212aa22d89f6e259a14334",
       "modified": "",
       "errors": 0,
       "alerted": false
