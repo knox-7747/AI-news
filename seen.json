@@ -1686,7 +1686,13 @@
     "https://tienphong.vn/buv-vinh-danh-gan-600-tan-khoa-chuan-muc-moi-cua-the-he-nhan-luc-thoi-dai-so-post1904661.tpo": 1797822956.200286,
     "https://thanhnien.vn/de-kiem-tra-hoc-ky-1-ngu-van-lop-12-tphcm-y-nghia-cua-su-lang-quen-185261221095716131.htm": 1797822967.940599,
     "https://vnexpress.net/duong-vao-stanford-cua-nam-sinh-chuyen-ly-5157725.html": 1797823879.022056,
-    "https://thanhnien.vn/vi-sao-nu-sinh-bat-khoc-vi-de-kiem-tra-hoc-ky-mon-ngu-van-cua-tphcm-185261221100614598.htm": 1797823892.2132494
+    "https://thanhnien.vn/vi-sao-nu-sinh-bat-khoc-vi-de-kiem-tra-hoc-ky-mon-ngu-van-cua-tphcm-185261221100614598.htm": 1797823892.2132494,
+    "https://tuoitre.vn/dai-hoc-quoc-gia-tphcm-thu-hon-9300-ti-dong-hoc-phi-chiem-gan-49-100261221074950859.htm": 1797825694.24545,
+    "https://tuoitre.vn/loat-dai-hoc-lien-tuc-canh-bao-bi-gia-mao-van-ban-con-dau-chu-ky-lanh-dao-100261221081729374.htm": 1797825694.24545,
+    "https://tuoitre.vn/hon-500000-hoc-sinh-cuoi-cap-tphcm-buoc-vao-ky-kiem-tra-dau-tien-theo-de-chung-100261221090908822.htm": 1797825694.24545,
+    "https://thanhnien.vn/sinh-vien-tot-nghiep-gui-hon-100-ho-so-de-tim-cho-thuc-tap-thoi-ai-185261221095739771.htm": 1797825694.24545,
+    "https://giaoducthoidai.vn/truong-dai-hoc-ngoai-ngu-dai-hoc-da-nang-mo-rong-ket-noi-quoc-te-post803546.html": 1797825694.24545,
+    "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-tang-chi-tieu-tranh-qua-tai-post803650.html": 1797825711.9569197
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1708,25 +1714,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422983249308959\"",
+      "etag": "W/\"134422992090765344\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1a55c7dfd90dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 03:40:42 GMT",
+      "etag": "\"bff34a90fc90dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 03:37:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8e6cb4ae88b458649de82380bdeecaa4",
+      "etag": "42924ae16b569ec2979e334de2e32cd3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5e60266f652759e37d2c9438623f67fc",
+      "etag": "e51b1fbe9f0af01af0b960e601a19d2b",
       "modified": "",
       "errors": 0,
       "alerted": false
