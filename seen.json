@@ -1682,7 +1682,9 @@
     "https://vietnamnet.vn/gan-70-hoc-sinh-nhap-vien-nghi-ngo-doc-banh-mi-2587009.html": 1797821172.3469265,
     "https://tienphong.vn/tien-cua-sinh-vien-dang-di-dau-post1904844.tpo": 1797821172.3469265,
     "https://vietnamnet.vn/gs-le-anh-vinh-chinh-sua-chuong-trinh-giao-duc-pho-thong-khong-lam-lai-tu-dau-2586925.html": 1797822094.9426916,
-    "https://giaoducthoidai.vn/chuong-trinh-mon-ngu-van-o-tieu-hoc-duoc-de-xuat-dieu-chinh-the-nao-post803681.html": 1797822094.9426916
+    "https://giaoducthoidai.vn/chuong-trinh-mon-ngu-van-o-tieu-hoc-duoc-de-xuat-dieu-chinh-the-nao-post803681.html": 1797822094.9426916,
+    "https://tienphong.vn/buv-vinh-danh-gan-600-tan-khoa-chuan-muc-moi-cua-the-he-nhan-luc-thoi-dai-so-post1904661.tpo": 1797822956.200286,
+    "https://thanhnien.vn/de-kiem-tra-hoc-ky-1-ngu-van-lop-12-tphcm-y-nghia-cua-su-lang-quen-185261221095716131.htm": 1797822967.940599
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1704,25 +1706,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422956667334117\"",
+      "etag": "W/\"134422964977963700\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"aa7af02df490dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 02:37:10 GMT",
+      "etag": "\"b336415cf590dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 02:45:38 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3ba6b24af6445ddf29b4f1aea3502978",
+      "etag": "a756310c31cf18587b38c33fc96ef82f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "64e793275d9ea6a4344288517a722157",
+      "etag": "a880375bf5deefe5c2c90c5492ded6ea",
       "modified": "",
       "errors": 0,
       "alerted": false
