@@ -1749,7 +1749,9 @@
     "https://tuoitre.vn/xet-thang-hang-giao-vien-o-tphcm-cong-bo-ket-qua-tu-23-12-2026-1002612212054238.htm": 1797862574.3137147,
     "https://tienphong.vn/chuyen-doi-so-trong-dong-chay-hoi-nhap-post1905110.tpo": 1797864369.7204618,
     "https://giaoducthoidai.vn/truong-pho-thong-phung-hung-lan-toa-niem-tu-hao-ve-truyen-thong-qdnd-viet-nam-post803757.html": 1797865161.8920474,
-    "https://vnexpress.net/dung-chuong-trinh-bac-si-viet-duc-79-sinh-vien-con-co-hoi-cuoi-5158552.html": 1797867957.5084739
+    "https://vnexpress.net/dung-chuong-trinh-bac-si-viet-duc-79-sinh-vien-con-co-hoi-cuoi-5158552.html": 1797867957.5084739,
+    "https://vnexpress.net/nu-sinh-dat-diem-cao-nhat-hv-ky-thuat-quan-su-nhung-lo-ngoi-thu-khoa-5158377.html": 1797892274.4563055,
+    "https://vietnamnet.vn/chi-tiet-muc-luong-cua-cac-nganh-nghe-hot-nhat-nam-2026-2587189.html": 1797892274.4563055
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1771,25 +1773,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423649072810626\"",
+      "etag": "W/\"134423658200742276\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c8f4a2a9691dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 21:56:42 GMT",
+      "etag": "\"3c698ae19691dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 22:01:50 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9f3b31fe24b4e092a3f854294760d480",
+      "etag": "f083d35cb37028247a6acb4fa9044a65",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8a51e39c182b0f963c557aa50d11edda",
+      "etag": "65a8a5cbaff7aeb52cf4b4c14b9a753a",
       "modified": "",
       "errors": 0,
       "alerted": false
