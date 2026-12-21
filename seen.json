@@ -1741,13 +1741,16 @@
     "https://tienphong.vn/du-kien-cho-giao-vien-day-rieng-vat-ly-hoa-hoc-sinh-hoc-tu-lop-8-post1905047.tpo": 1797852676.1122596,
     "https://tuoitre.vn/pho-thu-tuong-neu-han-cuoi-hoan-thanh-cac-truong-noi-tru-bien-gioi-giai-doan-1-100261221174846063.htm": 1797855357.9320667,
     "https://tuoitre.vn/khai-truong-bep-an-hoc-duong-cho-hon-1000-hoc-sinh-vung-bien-gioi-100261221165109357.htm": 1797855357.9320667,
-    "https://thanhnien.vn/96-muon-hoc-sinh-tphcm-duoc-tang-them-2-ngay-nghi-tet-nguyen-dan-2027-185261221185445112.htm": 1797858960.1920652
+    "https://thanhnien.vn/96-muon-hoc-sinh-tphcm-duoc-tang-them-2-ngay-nghi-tet-nguyen-dan-2027-185261221185445112.htm": 1797858960.1920652,
+    "https://vnexpress.net/dong-song-nao-chay-nguoc-o-quang-ngai-5158625.html": 1797859877.6819563,
+    "https://vnexpress.net/de-va-dap-an-mon-toan-thi-hoc-sinh-gioi-lop-9-cua-hai-phong-5158608.html": 1797859890.2052677,
+    "https://vnexpress.net/phu-huynh-tp-hcm-than-de-tieng-viet-lop-5-qua-suc-5158590.html": 1797859890.2052677
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1763,25 +1766,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423324726492604\"",
+      "etag": "W/\"134423334201701343\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"753c4e844891dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 12:40:53 GMT",
+      "etag": "\"90274c4f4e91dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 13:22:21 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d10408ff3f95010dd887540deb6cd3f8",
+      "etag": "ba88ebdeb90bb0388c39093ed66436bb",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "31d989e707fedc87321ead3ec0d8bab5",
+      "etag": "edf14702d35c85207442e6e48d400369",
       "modified": "",
       "errors": 0,
       "alerted": false
