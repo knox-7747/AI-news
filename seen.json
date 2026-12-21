@@ -1692,7 +1692,8 @@
     "https://tuoitre.vn/hon-500000-hoc-sinh-cuoi-cap-tphcm-buoc-vao-ky-kiem-tra-dau-tien-theo-de-chung-100261221090908822.htm": 1797825694.24545,
     "https://thanhnien.vn/sinh-vien-tot-nghiep-gui-hon-100-ho-so-de-tim-cho-thuc-tap-thoi-ai-185261221095739771.htm": 1797825694.24545,
     "https://giaoducthoidai.vn/truong-dai-hoc-ngoai-ngu-dai-hoc-da-nang-mo-rong-ket-noi-quoc-te-post803546.html": 1797825694.24545,
-    "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-tang-chi-tieu-tranh-qua-tai-post803650.html": 1797825711.9569197
+    "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-tang-chi-tieu-tranh-qua-tai-post803650.html": 1797825711.9569197,
+    "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm": 1797826559.5742083
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1714,25 +1715,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422992090765344\"",
+      "etag": "W/\"134423001341895203\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bff34a90fc90dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 03:37:11 GMT",
+      "etag": "\"f8f12bd6ff90dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 04:00:37 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "42924ae16b569ec2979e334de2e32cd3",
+      "etag": "18782da4b1d813b639e44ff2fd0847a3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e51b1fbe9f0af01af0b960e601a19d2b",
+      "etag": "88dc7d7364ebb975748d1681bee2395e",
       "modified": "",
       "errors": 0,
       "alerted": false
