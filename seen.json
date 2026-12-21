@@ -1757,13 +1757,14 @@
     "https://vietnamnet.vn/phi-luat-tan-la-ten-goi-cua-quoc-gia-nao-2587245.html": 1797894098.168278,
     "https://vietnamnet.vn/ba-giao-vien-bi-dieu-chuyen-sau-vu-mang-hoc-sinh-lay-them-com-2587208.html": 1797894963.1215563,
     "https://dantri.com.vn/giao-duc/tphcm-con-thi-toan-lop-5-phu-huynh-mat-ngu-on-tap-thuoc-ca-ma-tran-de-20261221222639256.htm": 1797894977.3889835,
-    "https://tienphong.vn/vi-sao-nhieu-giao-vien-o-ha-tinh-bi-cham-luong-post1905072.tpo": 1797895882.2613006
+    "https://tienphong.vn/vi-sao-nhieu-giao-vien-o-ha-tinh-bi-cham-luong-post1905072.tpo": 1797895882.2613006,
+    "https://thanhnien.vn/tphcm-hoan-tat-xet-thang-hang-giao-vien-cong-bo-ket-qua-tu-ngay-mai-185261221230155947.htm": 1797896756.2993813
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1779,7 +1780,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423694356332354\"",
+      "etag": "W/\"134423702987666866\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1791,13 +1792,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "207369117efeeed1e4032b9d6c9cb604",
+      "etag": "4eab605c23277d0dba922ac714b60318",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "05487dcfad54347054b577c0dbf4c583",
+      "etag": "6220c923ef1de30142692c89a3b0930b",
       "modified": "",
       "errors": 0,
       "alerted": false
