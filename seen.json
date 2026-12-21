@@ -1746,7 +1746,8 @@
     "https://vnexpress.net/de-va-dap-an-mon-toan-thi-hoc-sinh-gioi-lop-9-cua-hai-phong-5158608.html": 1797859890.2052677,
     "https://vnexpress.net/phu-huynh-tp-hcm-than-de-tieng-viet-lop-5-qua-suc-5158590.html": 1797859890.2052677,
     "https://giaoducthoidai.vn/lay-nang-luc-chat-luong-giang-day-lam-thuoc-do-trong-danh-gia-nha-giao-post803715.html": 1797861697.2808042,
-    "https://tuoitre.vn/xet-thang-hang-giao-vien-o-tphcm-cong-bo-ket-qua-tu-23-12-2026-1002612212054238.htm": 1797862574.3137147
+    "https://tuoitre.vn/xet-thang-hang-giao-vien-o-tphcm-cong-bo-ket-qua-tu-23-12-2026-1002612212054238.htm": 1797862574.3137147,
+    "https://tienphong.vn/chuyen-doi-so-trong-dong-chay-hoi-nhap-post1905110.tpo": 1797864369.7204618
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1768,25 +1769,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423370427627725\"",
+      "etag": "W/\"134423378878303567\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"dce5b995491dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 14:07:22 GMT",
+      "etag": "\"f8f1fe345791dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 14:26:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c81deb3d00306f79db070dd1c5019b56",
+      "etag": "953724a98cd63b0ac25c4724effb9055",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4382b180aa1da79f88330cc05709c955",
+      "etag": "44905dc6973e674a8b14a80fbf78e7d8",
       "modified": "",
       "errors": 0,
       "alerted": false
