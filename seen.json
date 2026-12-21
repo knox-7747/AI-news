@@ -1729,7 +1729,9 @@
     "https://giaoducthoidai.vn/vi-tri-viec-lam-doi-ngu-nhan-vien-truong-hoc-xay-dung-co-cau-nhan-luc-dong-bo-dung-nguoi-dung-viec-post803722.html": 1797846354.188579,
     "https://tienphong.vn/hoc-sinh-tphcm-lan-dau-kiem-tra-hoc-ky-theo-de-chung-so-gddt-noi-gi-post1904992.tpo": 1797846367.6254144,
     "https://dantri.com.vn/giao-duc/thong-bao-moi-nhat-cua-so-gddt-tphcm-ve-lich-nghi-tet-dinh-mui-20261221161308103.htm": 1797846367.6254144,
-    "https://dantri.com.vn/giao-duc/de-kiem-tra-hoc-ky-i-lop-9-tphcm-goi-chuyen-tam-cam-tinh-ba-chau-20261221160234643.htm": 1797847331.7568214
+    "https://dantri.com.vn/giao-duc/de-kiem-tra-hoc-ky-i-lop-9-tphcm-goi-chuyen-tam-cam-tinh-ba-chau-20261221160234643.htm": 1797847331.7568214,
+    "https://tuoitre.vn/79-sinh-vien-y-khoa-viet-duc-truong-dh-y-khoa-pham-ngoc-thach-vuong-dieu-kien-sang-duc-thuc-hanh-100261221145434555.htm": 1797848159.7364979,
+    "https://tuoitre.vn/nghi-tet-2027-so-giao-duc-va-dao-tao-tphcm-ra-cong-van-huong-dan-10026122115441076.htm": 1797848170.658338
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1751,25 +1753,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423207582636859\"",
+      "etag": "W/\"134423217054590247\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c842f8f63091dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 09:52:17 GMT",
+      "etag": "\"260cd743191dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 09:55:49 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1254919ba20dd0076a972782898474c5",
+      "etag": "d4447382b222d4ba48bd24b7bea07a75",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3c8b76ebcb1dc620da5fbbd6abae0ea1",
+      "etag": "1cb32839b5d386f6e8593f2572c2689b",
       "modified": "",
       "errors": 0,
       "alerted": false
