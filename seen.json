@@ -1707,7 +1707,8 @@
     "https://thanhnien.vn/de-kiem-tra-ngu-van-lop-9-tphcm-co-nhung-yeu-thuong-dung-de-qua-muon-185261221132422957.htm": 1797835574.0209923,
     "https://vnexpress.net/bi-to-dung-video-doa-tre-co-giao-mam-non-mat-viec-5158440.html": 1797837356.506228,
     "https://tienphong.vn/day-tich-hop-giao-vien-so-hoc-sinh-dat-cau-hoi-kho-post1904919.tpo": 1797837356.506228,
-    "https://giaoducthoidai.vn/sinh-vien-la-con-cua-nguoi-bi-tai-nan-lao-dong-duoc-xem-xet-giam-50-hoc-phi-post803716.html": 1797838277.63881
+    "https://giaoducthoidai.vn/sinh-vien-la-con-cua-nguoi-bi-tai-nan-lao-dong-duoc-xem-xet-giam-50-hoc-phi-post803716.html": 1797838277.63881,
+    "https://thanhnien.vn/so-gd-dt-tphcm-co-thong-bao-them-ve-lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-185261221143438351.htm": 1797839179.3762398
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1729,25 +1730,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423117958408195\"",
+      "etag": "W/\"134423126959459674\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"556dcffa1891dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 07:00:36 GMT",
+      "etag": "\"5adf79e81991dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 07:07:15 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "411da13445e385b6eece2cf84bb0ca4f",
+      "etag": "e97749bb06d878a14e78109a1b1e636a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3753af13750e7d48208c77cb523ec158",
+      "etag": "1eb8ed7bfa3c01e81bf05017eec9d86d",
       "modified": "",
       "errors": 0,
       "alerted": false
