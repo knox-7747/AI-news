@@ -1737,7 +1737,8 @@
     "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-truong-sap-nhap-lop-van-gan-nha-post803651.html": 1797850894.5199866,
     "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-tu-cho-hoc-den-co-hoi-lap-nghiep-post803652.html": 1797850894.5199866,
     "https://giaoducthoidai.vn/dak-lak-phat-hanh-gan-280000-hoc-ba-so-post803676.html": 1797850894.5199866,
-    "https://giaoducthoidai.vn/tao-nen-tang-tu-ket-qua-nam-2026-huong-toi-hoi-nhap-quoc-te-chu-dong-sau-rong-post803749.html": 1797851770.6359184
+    "https://giaoducthoidai.vn/tao-nen-tang-tu-ket-qua-nam-2026-huong-toi-hoi-nhap-quoc-te-chu-dong-sau-rong-post803749.html": 1797851770.6359184,
+    "https://tienphong.vn/du-kien-cho-giao-vien-day-rieng-vat-ly-hoa-hoc-sinh-hoc-tu-lop-8-post1905047.tpo": 1797852676.1122596
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1759,25 +1760,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423253639256527\"",
+      "etag": "W/\"134423262117061084\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"56532ed73991dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 10:55:50 GMT",
+      "etag": "\"2b1e89803a91dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 11:00:34 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "48227b4795a9cbfe2e781abae9ee17d1",
+      "etag": "30b8e7c7951bbec42997bef65d1f7cc9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "57d000df76e913f2435fadce9e2ecd6a",
+      "etag": "ae32cca54c0294670a7c69b40e36ced8",
       "modified": "",
       "errors": 0,
       "alerted": false
