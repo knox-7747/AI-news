@@ -1673,12 +1673,12 @@
     "https://giaoducthoidai.vn/nong-trong-tuan-doi-moi-giao-duc-tu-yeu-cau-thuc-tien-va-chat-luong-dau-ra-post803648.html": 1797813957.065891,
     "https://dantri.com.vn/giao-duc/tphcm-bat-dau-kiem-tra-de-chung-lop-5-9-12-ma-tran-de-the-nao-20261220230422823.htm": 1797814906.8296893,
     "https://dantri.com.vn/giao-duc/cong-an-xa-o-phu-tho-se-tiep-tuc-den-nha-nhac-nho-hoc-sinh-hoc-bai-20261220223850231.htm": 1797814906.8296893,
-    "https://tuoitre.vn/nghi-tet-2027-phu-huynh-giao-vien-tphcm-mong-mot-quyet-dinh-hop-tinh-hop-ly-100261221064208969.htm": 1797818499.1296346,
-    "https://tuoitre.vn/co-bang-dai-hoc-lam-me-roi-thi-lai-la-thu-khoa-kep-nganh-rang-ham-mat-dh-quoc-gia-tphcm-10026122016300966.htm": 1797818499.1296346,
-    "https://tuoitre.vn/6h-sang-21-12-ha-noi-136-do-c-hoc-sinh-di-hoc-binh-thuong-10026122106361161.htm": 1797818499.1296346,
-    "https://thanhnien.vn/khong-bat-buoc-hoc-sinh-mac-dong-phuc-khi-troi-ret-dam-ret-hai-185261221082828232.htm": 1797818499.1296346,
-    "https://tienphong.vn/sinh-vien-tphcm-hoc-cach-chia-lai-chiec-banh-chi-tieu-post1904844.tpo": 1797819372.6864874,
-    "https://tienphong.vn/bon-mua-herbalife-dong-hanh-tiep-suc-sinh-vien-bien-y-tuong-thanh-hanh-dong-post1904852.tpo": 1797820279.2348714
+    "https://tuoitre.vn/nghi-tet-2027-phu-huynh-giao-vien-tphcm-mong-mot-quyet-dinh-hop-tinh-hop-ly-100261221064208969.htm": 1797820333.9179552,
+    "https://tuoitre.vn/co-bang-dai-hoc-lam-me-roi-thi-lai-la-thu-khoa-kep-nganh-rang-ham-mat-dh-quoc-gia-tphcm-10026122016300966.htm": 1797820333.9179552,
+    "https://tuoitre.vn/6h-sang-21-12-ha-noi-136-do-c-hoc-sinh-di-hoc-binh-thuong-10026122106361161.htm": 1797820333.9179552,
+    "https://thanhnien.vn/khong-bat-buoc-hoc-sinh-mac-dong-phuc-khi-troi-ret-dam-ret-hai-185261221082828232.htm": 1797820333.9179552,
+    "https://tienphong.vn/sinh-vien-tphcm-hoc-cach-chia-lai-chiec-banh-chi-tieu-post1904844.tpo": 1797820333.9179552,
+    "https://tienphong.vn/bon-mua-herbalife-dong-hanh-tiep-suc-sinh-vien-bien-y-tuong-thanh-hanh-dong-post1904852.tpo": 1797820333.9179552
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1700,7 +1700,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422937437224629\"",
+      "etag": "W/\"134422938120128930\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1712,7 +1712,7 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ff145ae5325f7539b45f6301726e15e0",
+      "etag": "255c42ff2b9f67be180af0a615434095",
       "modified": "",
       "errors": 0,
       "alerted": false
