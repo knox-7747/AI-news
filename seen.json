@@ -1716,7 +1716,10 @@
     "https://tuoitre.vn/de-kiem-tra-cuoi-hoc-ky-1-mon-tieng-viet-ngu-van-lop-5-9-12-o-tphcm-co-gi-100261221124538033.htm": 1797840978.408132,
     "https://giaoducthoidai.vn/nguoi-linh-bien-phong-vun-dap-tinh-yeu-bien-dao-trong-truong-hoc-post803705.html": 1797841892.0134246,
     "https://giaoducthoidai.vn/ket-qua-giao-duc-2026-nen-tang-de-chuyen-manh-sang-nang-cao-hieu-qua-thuc-thi-va-chat-luong-post803720.html": 1797841892.0134246,
-    "https://giaoducthoidai.vn/so-gddt-tphcm-thong-bao-lich-nghi-tet-nguyen-dan-2027-post803725.html": 1797842758.6781228
+    "https://giaoducthoidai.vn/so-gddt-tphcm-thong-bao-lich-nghi-tet-nguyen-dan-2027-post803725.html": 1797842758.6781228,
+    "https://vnexpress.net/gs-le-anh-vinh-giai-thich-vi-sao-khong-tach-mon-tich-hop-khoa-hoc-tu-nhien-5155232.html": 1797844559.4477825,
+    "https://vietnamnet.vn/co-giao-mam-non-bi-cho-thoi-viec-sau-phan-anh-dung-video-doa-tre-2587151.html": 1797844559.4477825,
+    "https://tienphong.vn/gen-z-viet-my-tu-tin-cu-lam-di-de-buoc-vao-thi-truong-lao-dong-post1905004.tpo": 1797844559.4477825
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1738,25 +1741,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423172382615255\"",
+      "etag": "W/\"134423180959485525\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"994c57a52791dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 08:45:35 GMT",
+      "etag": "\"3c249e942891dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 08:52:16 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "08f686c8978b424644ec20772aefe2e0",
+      "etag": "5ce8ae9a504386dd76204bb96887958d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6a29643f39bad1890e30f791b60ee3c0",
+      "etag": "9cd8f86138881414942a2a33017cfb56",
       "modified": "",
       "errors": 0,
       "alerted": false
