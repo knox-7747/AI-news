@@ -1668,7 +1668,8 @@
     "https://vietnamnet.vn/hon-500-000-hoc-sinh-tphcm-lam-bai-kiem-tra-chung-cuoi-hoc-ky-i-2586960.html": 1797811303.3483977,
     "https://vnexpress.net/nam-sinh-chuyen-ly-gianh-ve-vao-stanford-5157725.html": 1797812160.009058,
     "https://vnexpress.net/nhung-bien-dong-chua-tung-co-cua-nganh-giao-duc-5156377.html": 1797812160.009058,
-    "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm": 1797812160.009058
+    "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm": 1797812160.009058,
+    "https://thanhnien.vn/nam-thanh-nu-tu-sinh-vien-ngan-hang-tim-loi-giai-truoc-ap-luc-bi-ai-thay-the-185261220231635151.htm": 1797813090.8942618
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1690,25 +1691,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422856912317729\"",
+      "etag": "W/\"134422866448553879\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c0e6fe37df90dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 00:07:08 GMT",
+      "etag": "\"529965b5df90dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 00:10:38 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "805caeeb8eaa7fffc497630852651ce6",
+      "etag": "582e710f2f339620b0c6674b34039bc7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b96490a1352ad7aa1894cba4e5fa19d0",
+      "etag": "4e305b8fc7ac69c3bb3e618895fbb3aa",
       "modified": "",
       "errors": 0,
       "alerted": false
