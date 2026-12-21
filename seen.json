@@ -1719,7 +1719,10 @@
     "https://giaoducthoidai.vn/so-gddt-tphcm-thong-bao-lich-nghi-tet-nguyen-dan-2027-post803725.html": 1797842758.6781228,
     "https://vnexpress.net/gs-le-anh-vinh-giai-thich-vi-sao-khong-tach-mon-tich-hop-khoa-hoc-tu-nhien-5155232.html": 1797844559.4477825,
     "https://vietnamnet.vn/co-giao-mam-non-bi-cho-thoi-viec-sau-phan-anh-dung-video-doa-tre-2587151.html": 1797844559.4477825,
-    "https://tienphong.vn/gen-z-viet-my-tu-tin-cu-lam-di-de-buoc-vao-thi-truong-lao-dong-post1905004.tpo": 1797844559.4477825
+    "https://tienphong.vn/gen-z-viet-my-tu-tin-cu-lam-di-de-buoc-vao-thi-truong-lao-dong-post1905004.tpo": 1797844559.4477825,
+    "https://thanhnien.vn/thong-diep-y-nghia-ban-chi-huy-quan-su-phuong-cau-kieu-tphcm-gui-cac-em-nho-185261221135112931.htm": 1797845496.2367232,
+    "https://dantri.com.vn/giao-duc/dau-an-4-mua-herbalife-dong-hanh-cung-sinh-vien-the-he-moi-20261221155538328.htm": 1797845496.2367232,
+    "https://giaoducthoidai.vn/co-so-dao-tao-hat-nhan-ket-noi-cua-he-sinh-thai-hop-tac-ba-nha-post803737.html": 1797845496.2367232
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1741,25 +1744,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423180959485525\"",
+      "etag": "W/\"134423190682097082\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3c249e942891dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 08:52:16 GMT",
+      "etag": "\"39533ad2a91dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 09:07:17 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "5ce8ae9a504386dd76204bb96887958d",
+      "etag": "382db839fc13e8ac7f1b2c20dd71e596",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9cd8f86138881414942a2a33017cfb56",
+      "etag": "8b93bbb7e58dd9ec226a0fe73cf12335",
       "modified": "",
       "errors": 0,
       "alerted": false
