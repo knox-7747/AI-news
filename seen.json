@@ -1711,7 +1711,9 @@
     "https://thanhnien.vn/so-gd-dt-tphcm-co-thong-bao-them-ve-lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-185261221143438351.htm": 1797839179.3762398,
     "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-de-nghi-xay-dung-mang-luoi-truong-chuyen-trong-diem-quoc-gia-185261221130016566.htm": 1797840090.3573048,
     "https://dantri.com.vn/giao-duc/ly-do-79-sinh-vien-truong-dh-y-khoa-pham-ngoc-thach-chua-the-sang-duc-20261221134957781.htm": 1797840090.3573048,
-    "https://dantri.com.vn/giao-duc/be-2-tuoi-so-ong-ke-khong-chiu-di-hoc-gia-dinh-nghi-bi-co-hu-doa-20261221111709768.htm": 1797840090.3573048
+    "https://dantri.com.vn/giao-duc/be-2-tuoi-so-ong-ke-khong-chiu-di-hoc-gia-dinh-nghi-bi-co-hu-doa-20261221111709768.htm": 1797840090.3573048,
+    "https://tuoitre.vn/lich-nghi-tet-nguyen-dan-2027-cua-sinh-vien-co-truong-nghi-tron-mot-thang-100261221122619042.htm": 1797840962.7540019,
+    "https://tuoitre.vn/de-kiem-tra-cuoi-hoc-ky-1-mon-tieng-viet-ngu-van-lop-5-9-12-o-tphcm-co-gi-100261221124538033.htm": 1797840978.408132
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1733,25 +1735,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423136383135509\"",
+      "etag": "W/\"134423144961136132\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e94b862b1d91dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 07:30:36 GMT",
+      "etag": "\"b3bd67971e91dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 07:40:46 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d0777eb8a880fef41a032ef4d1fbbd6b",
+      "etag": "9918746a5ee0f544cfc743d9f1196523",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "19af20a3915f09da00d18e6d031452da",
+      "etag": "55000a69767fed7d680481b533efc77f",
       "modified": "",
       "errors": 0,
       "alerted": false
