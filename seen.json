@@ -1728,7 +1728,8 @@
     "https://giaoducthoidai.vn/quang-tri-ban-hanh-chinh-sach-moi-ho-tro-khen-thuong-hoc-sinh-gioi-post803726.html": 1797846354.188579,
     "https://giaoducthoidai.vn/vi-tri-viec-lam-doi-ngu-nhan-vien-truong-hoc-xay-dung-co-cau-nhan-luc-dong-bo-dung-nguoi-dung-viec-post803722.html": 1797846354.188579,
     "https://tienphong.vn/hoc-sinh-tphcm-lan-dau-kiem-tra-hoc-ky-theo-de-chung-so-gddt-noi-gi-post1904992.tpo": 1797846367.6254144,
-    "https://dantri.com.vn/giao-duc/thong-bao-moi-nhat-cua-so-gddt-tphcm-ve-lich-nghi-tet-dinh-mui-20261221161308103.htm": 1797846367.6254144
+    "https://dantri.com.vn/giao-duc/thong-bao-moi-nhat-cua-so-gddt-tphcm-ve-lich-nghi-tet-dinh-mui-20261221161308103.htm": 1797846367.6254144,
+    "https://dantri.com.vn/giao-duc/de-kiem-tra-hoc-ky-i-lop-9-tphcm-goi-chuyen-tam-cam-tinh-ba-chau-20261221160234643.htm": 1797847331.7568214
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1750,25 +1751,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423199535884418\"",
+      "etag": "W/\"134423207582636859\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2b20c7c52c91dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 09:22:17 GMT",
+      "etag": "\"c842f8f63091dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 09:52:17 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ce6dd98f2f8469bad97b19e62edbadad",
+      "etag": "1254919ba20dd0076a972782898474c5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "46b98796a9979cc45009b1bc186afc1b",
+      "etag": "3c8b76ebcb1dc620da5fbbd6abae0ea1",
       "modified": "",
       "errors": 0,
       "alerted": false
