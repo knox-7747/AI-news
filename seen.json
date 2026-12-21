@@ -1696,13 +1696,15 @@
     "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm": 1797826559.5742083,
     "https://dantri.com.vn/giao-duc/de-thi-van-hoc-ky-i-lop-12-tphcm-nhan-manh-cai-gia-cua-lang-quen-20261221110132923.htm": 1797828373.7221363,
     "https://dantri.com.vn/giao-duc/de-tieng-viet-lop-5-o-tphcm-co-12-cau-hoi-hoc-sinh-doc-tho-ve-rung-xanh-20261221111824630.htm": 1797829295.5690258,
-    "https://thanhnien.vn/de-kiem-tra-cuoi-ky-tieng-viet-lop-5-tphcm-duoc-khen-hay-khoi-goi-sang-tao-185261221105007671.htm": 1797829307.1599207
+    "https://thanhnien.vn/de-kiem-tra-cuoi-ky-tieng-viet-lop-5-tphcm-duoc-khen-hay-khoi-goi-sang-tao-185261221105007671.htm": 1797829307.1599207,
+    "https://vietnamnet.vn/giao-vien-mam-non-tu-thuc-co-the-duoc-ho-tro-800-000-dong-thang-2587060.html": 1797830159.8935273,
+    "https://vietnamnet.vn/lang-son-len-phuong-an-cho-hoc-sinh-nghi-hoc-tranh-ret-2587013.html": 1797830159.8935273
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1718,25 +1720,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423027356013762\"",
+      "etag": "W/\"134423037554716621\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2a1ae86491dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 04:30:37 GMT",
+      "etag": "\"3e9acc23991dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 05:07:13 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ccaf74a56986518b7e69be82d99d1e82",
+      "etag": "4831ddadb40f9fbcfeb15ff0a20bdab9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8d8eb25a48d4f31bd12298b4d28880cc",
+      "etag": "42e9bd17e053a5de603b62506c1bcf74",
       "modified": "",
       "errors": 0,
       "alerted": false
