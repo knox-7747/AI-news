@@ -1708,7 +1708,10 @@
     "https://vnexpress.net/bi-to-dung-video-doa-tre-co-giao-mam-non-mat-viec-5158440.html": 1797837356.506228,
     "https://tienphong.vn/day-tich-hop-giao-vien-so-hoc-sinh-dat-cau-hoi-kho-post1904919.tpo": 1797837356.506228,
     "https://giaoducthoidai.vn/sinh-vien-la-con-cua-nguoi-bi-tai-nan-lao-dong-duoc-xem-xet-giam-50-hoc-phi-post803716.html": 1797838277.63881,
-    "https://thanhnien.vn/so-gd-dt-tphcm-co-thong-bao-them-ve-lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-185261221143438351.htm": 1797839179.3762398
+    "https://thanhnien.vn/so-gd-dt-tphcm-co-thong-bao-them-ve-lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-185261221143438351.htm": 1797839179.3762398,
+    "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-de-nghi-xay-dung-mang-luoi-truong-chuyen-trong-diem-quoc-gia-185261221130016566.htm": 1797840090.3573048,
+    "https://dantri.com.vn/giao-duc/ly-do-79-sinh-vien-truong-dh-y-khoa-pham-ngoc-thach-chua-the-sang-duc-20261221134957781.htm": 1797840090.3573048,
+    "https://dantri.com.vn/giao-duc/be-2-tuoi-so-ong-ke-khong-chiu-di-hoc-gia-dinh-nghi-bi-co-hu-doa-20261221111709768.htm": 1797840090.3573048
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1730,25 +1733,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423126959459674\"",
+      "etag": "W/\"134423136383135509\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5adf79e81991dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 07:07:15 GMT",
+      "etag": "\"e94b862b1d91dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 07:30:36 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e97749bb06d878a14e78109a1b1e636a",
+      "etag": "d0777eb8a880fef41a032ef4d1fbbd6b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1eb8ed7bfa3c01e81bf05017eec9d86d",
+      "etag": "19af20a3915f09da00d18e6d031452da",
       "modified": "",
       "errors": 0,
       "alerted": false
