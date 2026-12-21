@@ -1703,7 +1703,8 @@
     "https://giaoducthoidai.vn/truong-thpt-chuyen-dai-hoc-su-pham-don-nhan-danh-hieu-anh-hung-lao-dong-post803688.html": 1797830735.3498025,
     "https://tuoitre.vn/chuyen-gia-sinh-vien-can-som-hinh-thanh-tu-duy-tu-hanh-biet-giao-viec-va-giam-sat-ai-100261221120455538.htm": 1797832890.7042694,
     "https://tuoitre.vn/ha-tinh-hang-chuc-hoc-sinh-nhap-vien-nghi-ngo-doc-do-an-banh-mi-100261221105431702.htm": 1797832890.7042694,
-    "https://thanhnien.vn/truong-dh-y-khoa-pham-ngoc-thach-dien-bien-moi-ve-dung-chuong-trinh-y-khoa-viet-duc-185261221120148928.htm": 1797832890.7042694
+    "https://thanhnien.vn/truong-dh-y-khoa-pham-ngoc-thach-dien-bien-moi-ve-dung-chuong-trinh-y-khoa-viet-duc-185261221120148928.htm": 1797832890.7042694,
+    "https://thanhnien.vn/de-kiem-tra-ngu-van-lop-9-tphcm-co-nhung-yeu-thuong-dung-de-qua-muon-185261221132422957.htm": 1797835574.0209923
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1725,25 +1726,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423082528619991\"",
+      "etag": "W/\"134423091230016352\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"85422861191dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 06:07:14 GMT",
+      "etag": "\"9fc525ca1491dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 06:30:36 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4baf2afd4336ce033a227b76f46d06a1",
+      "etag": "1a258802701f77d18b3696b4891aca05",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8cef0147e29436168ef3d5b6c429b603",
+      "etag": "fcb42a52a0cdcd37799e8db7b8575556",
       "modified": "",
       "errors": 0,
       "alerted": false
