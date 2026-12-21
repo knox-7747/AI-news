@@ -1678,7 +1678,9 @@
     "https://tuoitre.vn/6h-sang-21-12-ha-noi-136-do-c-hoc-sinh-di-hoc-binh-thuong-10026122106361161.htm": 1797820333.9179552,
     "https://thanhnien.vn/khong-bat-buoc-hoc-sinh-mac-dong-phuc-khi-troi-ret-dam-ret-hai-185261221082828232.htm": 1797820333.9179552,
     "https://tienphong.vn/sinh-vien-tphcm-hoc-cach-chia-lai-chiec-banh-chi-tieu-post1904844.tpo": 1797820333.9179552,
-    "https://tienphong.vn/bon-mua-herbalife-dong-hanh-tiep-suc-sinh-vien-bien-y-tuong-thanh-hanh-dong-post1904852.tpo": 1797820333.9179552
+    "https://tienphong.vn/bon-mua-herbalife-dong-hanh-tiep-suc-sinh-vien-bien-y-tuong-thanh-hanh-dong-post1904852.tpo": 1797820333.9179552,
+    "https://vietnamnet.vn/gan-70-hoc-sinh-nhap-vien-nghi-ngo-doc-banh-mi-2587009.html": 1797821172.3469265,
+    "https://tienphong.vn/tien-cua-sinh-vien-dang-di-dau-post1904844.tpo": 1797821172.3469265
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1700,25 +1702,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422938120128930\"",
+      "etag": "W/\"134422947475005824\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"63b1c8fcef90dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 02:07:10 GMT",
+      "etag": "\"e25ede43f390dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 02:30:38 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "255c42ff2b9f67be180af0a615434095",
+      "etag": "8d34ec612aa6be294410fc4dd3907fd6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "15f3876469cbea225b11edc99f1411be",
+      "etag": "ebb71eab99541e701f9f10a29655c2f7",
       "modified": "",
       "errors": 0,
       "alerted": false
