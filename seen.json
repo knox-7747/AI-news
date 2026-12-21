@@ -1680,7 +1680,9 @@
     "https://tienphong.vn/sinh-vien-tphcm-hoc-cach-chia-lai-chiec-banh-chi-tieu-post1904844.tpo": 1797820333.9179552,
     "https://tienphong.vn/bon-mua-herbalife-dong-hanh-tiep-suc-sinh-vien-bien-y-tuong-thanh-hanh-dong-post1904852.tpo": 1797820333.9179552,
     "https://vietnamnet.vn/gan-70-hoc-sinh-nhap-vien-nghi-ngo-doc-banh-mi-2587009.html": 1797821172.3469265,
-    "https://tienphong.vn/tien-cua-sinh-vien-dang-di-dau-post1904844.tpo": 1797821172.3469265
+    "https://tienphong.vn/tien-cua-sinh-vien-dang-di-dau-post1904844.tpo": 1797821172.3469265,
+    "https://vietnamnet.vn/gs-le-anh-vinh-chinh-sua-chuong-trinh-giao-duc-pho-thong-khong-lam-lai-tu-dau-2586925.html": 1797822094.9426916,
+    "https://giaoducthoidai.vn/chuong-trinh-mon-ngu-van-o-tieu-hoc-duoc-de-xuat-dieu-chinh-the-nao-post803681.html": 1797822094.9426916
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1702,25 +1704,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134422947475005824\"",
+      "etag": "W/\"134422956667334117\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e25ede43f390dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 02:30:38 GMT",
+      "etag": "\"aa7af02df490dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 02:37:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8d34ec612aa6be294410fc4dd3907fd6",
+      "etag": "3ba6b24af6445ddf29b4f1aea3502978",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ebb71eab99541e701f9f10a29655c2f7",
+      "etag": "64e793275d9ea6a4344288517a722157",
       "modified": "",
       "errors": 0,
       "alerted": false
