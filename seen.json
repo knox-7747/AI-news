@@ -1694,7 +1694,9 @@
     "https://giaoducthoidai.vn/truong-dai-hoc-ngoai-ngu-dai-hoc-da-nang-mo-rong-ket-noi-quoc-te-post803546.html": 1797825694.24545,
     "https://giaoducthoidai.vn/phu-tho-mo-rong-co-hoi-hoc-tap-cho-hoc-sinh-hoan-thanh-chuong-trinh-thcs-tang-chi-tieu-tranh-qua-tai-post803650.html": 1797825711.9569197,
     "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm": 1797826559.5742083,
-    "https://dantri.com.vn/giao-duc/de-thi-van-hoc-ky-i-lop-12-tphcm-nhan-manh-cai-gia-cua-lang-quen-20261221110132923.htm": 1797828373.7221363
+    "https://dantri.com.vn/giao-duc/de-thi-van-hoc-ky-i-lop-12-tphcm-nhan-manh-cai-gia-cua-lang-quen-20261221110132923.htm": 1797828373.7221363,
+    "https://dantri.com.vn/giao-duc/de-tieng-viet-lop-5-o-tphcm-co-12-cau-hoi-hoc-sinh-doc-tho-ve-rung-xanh-20261221111824630.htm": 1797829295.5690258,
+    "https://thanhnien.vn/de-kiem-tra-cuoi-ky-tieng-viet-lop-5-tphcm-duoc-khen-hay-khoi-goi-sang-tao-185261221105007671.htm": 1797829307.1599207
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1716,25 +1718,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423018635261963\"",
+      "etag": "W/\"134423027356013762\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"89c56da291dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 04:22:12 GMT",
+      "etag": "\"2a1ae86491dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 04:30:37 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "deaec51e96349d0c5302e2ae557bfbf2",
+      "etag": "ccaf74a56986518b7e69be82d99d1e82",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1e7c824fff816a918da8e560f8f3d64b",
+      "etag": "8d8eb25a48d4f31bd12298b4d28880cc",
       "modified": "",
       "errors": 0,
       "alerted": false
