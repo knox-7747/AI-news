@@ -1766,7 +1766,9 @@
     "https://vietnamnet.vn/gan-27-000-giao-vien-tphcm-duoc-xet-thang-hang-nam-2026-2587335.html": 1797901292.8728235,
     "https://giaoducthoidai.vn/hcm-ute-cham-lo-doi-song-sinh-vien-dong-hanh-voi-nguoi-hoc-phat-trien-toan-dien-post803745.html": 1797901292.8728235,
     "https://giaoducthoidai.vn/du-hoc-tuoi-nghi-huu-thi-truong-moi-o-trung-quoc-post802496.html": 1797902160.9600754,
-    "https://vietnamnet.vn/hieu-truong-o-tphcm-chu-dong-sap-xep-lich-nghi-tet-cho-hoc-sinh-2587334.html": 1797902179.933936
+    "https://vietnamnet.vn/hieu-truong-o-tphcm-chu-dong-sap-xep-lich-nghi-tet-cho-hoc-sinh-2587334.html": 1797902179.933936,
+    "https://vietnamnet.vn/3-giao-vien-bi-dieu-chuyen-sau-vu-mang-hoc-sinh-lay-them-com-2587208.html": 1797903083.2988427,
+    "https://giaoducthoidai.vn/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-tu-ngay-2312-post803778.html": 1797903097.2766817
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1788,25 +1790,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423756645889452\"",
+      "etag": "W/\"134423766686787982\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"13c758baae91dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 00:52:32 GMT",
+      "etag": "\"137eed2b091dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 01:07:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d2878c6a908fb4b6f972791409e1b5b3",
+      "etag": "5ec15cd99643431a617826afd09b8e30",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0470b21ec5b13f3b3e244de4c21c222e",
+      "etag": "921e2f49daa8937e48b059f122b84471",
       "modified": "",
       "errors": 0,
       "alerted": false
