@@ -1774,7 +1774,8 @@
     "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-5-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587348.html": 1797904921.8718214,
     "https://tuoitre.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-noi-nao-cho-nghi-dai-nhat-100261222085434455.htm": 1797905757.2173872,
     "https://tuoitre.vn/sinh-vien-truong-dai-hoc-luat-tphcm-nghi-tet-nguyen-dan-2027-ky-luc-44-ngay-100261222075103558.htm": 1797905757.2173872,
-    "https://tuoitre.vn/hoc-sinh-phan-anh-de-van-qua-dai-va-kho-so-giao-duc-va-dao-tao-tphcm-noi-gi-100261222081232863.htm": 1797905776.7056754
+    "https://tuoitre.vn/hoc-sinh-phan-anh-de-van-qua-dai-va-kho-so-giao-duc-va-dao-tao-tphcm-noi-gi-100261222081232863.htm": 1797905776.7056754,
+    "https://vietnamnet.vn/tranh-cai-de-kiem-tra-ngu-van-hoc-ky-1-so-tphcm-noi-gi-2587351.html": 1797906682.5259047
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1796,25 +1797,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423793420883658\"",
+      "etag": "W/\"134423802004769961\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"b7994735b991dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 02:07:33 GMT",
+      "etag": "\"747deb86ba91dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 02:17:00 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a1bb2206f612878e5148b5e0fa58cb30",
+      "etag": "bbaf7336200177bc6030ecd6b9016436",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "733cedfac593e749e0f248599eda6811",
+      "etag": "6bad89e8899966ba011544bb476eb50e",
       "modified": "",
       "errors": 0,
       "alerted": false
