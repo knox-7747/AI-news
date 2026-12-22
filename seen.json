@@ -1779,7 +1779,11 @@
     "https://vietnamnet.vn/vu-cham-luong-giao-vien-chu-tich-xa-noi-se-ung-ngan-sach-de-chi-tra-som-2587352.html": 1797907585.2934568,
     "https://vietnamnet.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-ha-noi-2587350.html": 1797907585.2934568,
     "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-9-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587365.html": 1797907595.414612,
-    "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-12-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587382.html": 1797908509.625711
+    "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-12-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587382.html": 1797908509.625711,
+    "https://thanhnien.vn/dung-doi-gioi-tieng-anh-moi-hoc-bang-tieng-anh-185261222083638576.htm": 1797909360.5295174,
+    "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm": 1797909360.5295174,
+    "https://tienphong.vn/lich-nghi-tet-duong-lich-tet-nguyen-dan-2027-cua-hoc-sinh-ha-noi-post1905210.tpo": 1797909360.5295174,
+    "https://giaoducthoidai.vn/lap-camera-tai-diem-thi-tang-giam-sat-nhung-khong-thay-the-con-nguoi-post803674.html": 1797909378.6323574
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1801,25 +1805,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423820437065487\"",
+      "etag": "W/\"134423828977790040\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bcacf1bdb791dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 01:57:04 GMT",
+      "etag": "\"937af422c091dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 02:57:09 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1dc3437022f0fe45fa3d286f17a3a671",
+      "etag": "f2237a1ff02bd6ff43b25e0471e88b0c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7306b9335a23a14c866bb008f624ed17",
+      "etag": "33fa75528f64bd7e0ca0f0d5c0136584",
       "modified": "",
       "errors": 0,
       "alerted": false
