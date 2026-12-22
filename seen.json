@@ -1778,7 +1778,8 @@
     "https://vietnamnet.vn/tranh-cai-de-kiem-tra-ngu-van-hoc-ky-1-so-tphcm-noi-gi-2587351.html": 1797906682.5259047,
     "https://vietnamnet.vn/vu-cham-luong-giao-vien-chu-tich-xa-noi-se-ung-ngan-sach-de-chi-tra-som-2587352.html": 1797907585.2934568,
     "https://vietnamnet.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-ha-noi-2587350.html": 1797907585.2934568,
-    "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-9-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587365.html": 1797907595.414612
+    "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-9-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587365.html": 1797907595.414612,
+    "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-12-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587382.html": 1797908509.625711
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1800,25 +1801,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423811722316978\"",
+      "etag": "W/\"134423820437065487\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2236b19be91dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 02:42:08 GMT",
+      "etag": "\"bcacf1bdb791dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 01:57:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b39e475da6ac1f0c5f6513119bff8a30",
+      "etag": "1dc3437022f0fe45fa3d286f17a3a671",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "69b004e44b714014c777fe0213344c78",
+      "etag": "7306b9335a23a14c866bb008f624ed17",
       "modified": "",
       "errors": 0,
       "alerted": false
