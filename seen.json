@@ -1823,13 +1823,14 @@
     "https://tuoitre.vn/ret-5-6-do-c-tren-dinh-cao-son-co-giao-quan-chan-cho-tre-ngoi-hoc-100261222132254964.htm": 1797928281.5552695,
     "https://tuoitre.vn/nen-rac-thai-troi-dat-thanh-vat-lieu-moi-gianh-giai-khoi-nghiep-sang-tao-quoc-gia-100261222105542392.htm": 1797928281.5552695,
     "https://giaoducthoidai.vn/tinh-gon-bo-may-de-nang-cao-hieu-qua-quan-tri-giao-duc-post803797.html": 1797928281.5552695,
-    "https://dantri.com.vn/giao-duc/ha-noi-dat-muc-tieu-90-truong-pho-thong-cong-lap-dat-chuan-quoc-gia-20261222144839396.htm": 1797929161.9338381
+    "https://dantri.com.vn/giao-duc/ha-noi-dat-muc-tieu-90-truong-pho-thong-cong-lap-dat-chuan-quoc-gia-20261222144839396.htm": 1797929161.9338381,
+    "https://giaoducthoidai.vn/go-rao-can-hoc-nghe-o-vung-dong-bao-dan-toc-thieu-so-post803795.html": 1797930964.4460871
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1845,7 +1846,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424036613415350\"",
+      "etag": "W/\"134424045225091808\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1857,13 +1858,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "97601b5125999a530fc9a037e92e53b8",
+      "etag": "c2f8b546aade897840367dba1d59f6a8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7bd95b74b2e0f4657c95ce9957a5a9ce",
+      "etag": "5d8dcaa659358d095244be0f3bd29ad9",
       "modified": "",
       "errors": 0,
       "alerted": false
