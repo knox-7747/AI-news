@@ -1764,7 +1764,9 @@
     "https://vnexpress.net/nu-sinh-tot-nghiep-voi-diem-cao-nhat-hv-ky-thuat-quan-su-5158377.html": 1797898567.1043966,
     "https://tienphong.vn/ren-y-duc-ky-nang-giao-tiep-de-xay-dung-benh-vien-an-toan-post1904937.tpo": 1797898567.1043966,
     "https://vietnamnet.vn/gan-27-000-giao-vien-tphcm-duoc-xet-thang-hang-nam-2026-2587335.html": 1797901292.8728235,
-    "https://giaoducthoidai.vn/hcm-ute-cham-lo-doi-song-sinh-vien-dong-hanh-voi-nguoi-hoc-phat-trien-toan-dien-post803745.html": 1797901292.8728235
+    "https://giaoducthoidai.vn/hcm-ute-cham-lo-doi-song-sinh-vien-dong-hanh-voi-nguoi-hoc-phat-trien-toan-dien-post803745.html": 1797901292.8728235,
+    "https://giaoducthoidai.vn/du-hoc-tuoi-nghi-huu-thi-truong-moi-o-trung-quoc-post802496.html": 1797902160.9600754,
+    "https://vietnamnet.vn/hieu-truong-o-tphcm-chu-dong-sap-xep-lich-nghi-tet-cho-hoc-sinh-2587334.html": 1797902179.933936
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1786,25 +1788,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423747939948251\"",
+      "etag": "W/\"134423756645889452\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d71b4a8fa591dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 23:46:55 GMT",
+      "etag": "\"13c758baae91dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 00:52:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9d63e073b107321f082c0e62070b6e3b",
+      "etag": "d2878c6a908fb4b6f972791409e1b5b3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "65e677f6cc1e9bf6d0d60f26a3d646dc",
+      "etag": "0470b21ec5b13f3b3e244de4c21c222e",
       "modified": "",
       "errors": 0,
       "alerted": false
