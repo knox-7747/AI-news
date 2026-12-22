@@ -1842,7 +1842,9 @@
     "https://giaoducthoidai.vn/giao-vien-cham-luong-chinh-quyen-tinh-phuong-an-ung-ngan-sach-chi-tra-post803826.html": 1797939078.5596275,
     "https://giaoducthoidai.vn/hoan-thien-vi-tri-viec-lam-tu-tinh-gon-bo-may-den-trong-dung-nhan-tai-post803870.html": 1797939963.6647925,
     "https://tuoitre.vn/so-khoa-hoc-va-cong-nghe-tphcm-cac-truong-dai-hoc-can-tham-gia-giai-bai-toan-moi-cua-thanh-pho-100261222174548497.htm": 1797941762.0144603,
-    "https://tuoitre.vn/tphcm-cong-bo-diem-kiem-tra-hoc-ky-cac-lop-cuoi-cap-tu-ngay-30-12-100261222173609218.htm": 1797941781.2971516
+    "https://tuoitre.vn/tphcm-cong-bo-diem-kiem-tra-hoc-ky-cac-lop-cuoi-cap-tu-ngay-30-12-100261222173609218.htm": 1797941781.2971516,
+    "https://vnexpress.net/pgs-dai-hoc-quoc-gia-singapore-tieng-anh-va-ban-gioi-giup-doi-doi-5158933.html": 1797942680.1564858,
+    "https://vnexpress.net/ai-la-nu-anh-hung-luc-luong-vu-trang-nhan-dan-dau-tien-5159033.html": 1797942680.1564858
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1864,25 +1866,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424152354238115\"",
+      "etag": "W/\"134424162017476026\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c49ff634a92dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 11:47:22 GMT",
+      "etag": "\"793fc04dc92dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 12:02:23 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e36985ef685db55e463ad2e50c78f0de",
+      "etag": "66317ef48edb9aff42275e70dda41b00",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "98b8e9b5d21486ef8a8542aa9b656955",
+      "etag": "45eb2dbf1ef1cad869768f2a4d0ac957",
       "modified": "",
       "errors": 0,
       "alerted": false
