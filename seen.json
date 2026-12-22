@@ -1859,7 +1859,10 @@
     "https://giaoducthoidai.vn/khi-chuong-trinh-anh-quoc-song-hanh-cung-giao-duc-viet-nam-post803889.html": 1797949883.9851,
     "https://tuoitre.vn/bo-giao-duc-va-dao-tao-du-kien-lui-doi-moi-thi-lop-10-chuyen-thi-3-bai-thi-100261222191644478.htm": 1797949903.8969524,
     "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html": 1797954359.1233947,
-    "https://vietnamnet.vn/lao-qua-la-ten-nuoc-dong-nam-a-nao-2586895.html": 1797977781.9644256
+    "https://vietnamnet.vn/lao-qua-la-ten-nuoc-dong-nam-a-nao-2586895.html": 1797977781.9644256,
+    "https://vnexpress.net/giao-su-viet-nhan-giai-thuong-danh-gia-nganh-vien-thong-5158468.html": 1797979559.6756904,
+    "https://thanhnien.vn/phuong-an-nao-cho-nhung-truong-qua-lon-sau-sap-xep-185261222214058954.htm": 1797979559.6756904,
+    "https://vietnamnet.vn/video-ngan-giu-hoc-sinh-ngoi-yen-hang-gio-vi-sao-luc-hoc-lai-khong-tap-trung-2585166.html": 1797979559.6756904
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1881,7 +1884,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424522362525729\"",
+      "etag": "W/\"134424531014653620\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1893,13 +1896,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1140829a946d1a58c81b9605490b4897",
+      "etag": "68f873253aa90ae4801ec82183f0eb29",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c5a2af85218f7399242414281700092d",
+      "etag": "91636f139fbd445d9beabcb778198698",
       "modified": "",
       "errors": 0,
       "alerted": false
