@@ -1760,7 +1760,9 @@
     "https://tienphong.vn/vi-sao-nhieu-giao-vien-o-ha-tinh-bi-cham-luong-post1905072.tpo": 1797895882.2613006,
     "https://thanhnien.vn/tphcm-hoan-tat-xet-thang-hang-giao-vien-cong-bo-ket-qua-tu-ngay-mai-185261221230155947.htm": 1797896756.2993813,
     "https://dantri.com.vn/giao-duc/phu-huynh-than-de-tieng-viet-lop-5-nang-hoc-sinh-chi-co-3-phut-moi-cau-20261222014640037.htm": 1797897699.6335626,
-    "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm": 1797897699.6335626
+    "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm": 1797897699.6335626,
+    "https://vnexpress.net/nu-sinh-tot-nghiep-voi-diem-cao-nhat-hv-ky-thuat-quan-su-5158377.html": 1797898567.1043966,
+    "https://tienphong.vn/ren-y-duc-ky-nang-giao-tiep-de-xay-dung-benh-vien-an-toan-post1904937.tpo": 1797898567.1043966
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1782,25 +1784,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423712486172152\"",
+      "etag": "W/\"134423721340617704\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d71b4a8fa591dd1:0\"",
-      "modified": "Mon, 21 Dec 2026 23:46:55 GMT",
+      "etag": "\"aa5db57a691dd1:0\"",
+      "modified": "Mon, 21 Dec 2026 23:52:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2ed6075f6e0546f046c1d7d1e7eb09bd",
+      "etag": "40a48d05fa6d80d276a04bc19dffedac",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5bc0de2378b394b0a3c39715f8dd804b",
+      "etag": "da921969e7abe0d85925212c4a5d1746",
       "modified": "",
       "errors": 0,
       "alerted": false
