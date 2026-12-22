@@ -1802,7 +1802,8 @@
     "https://giaoducthoidai.vn/doi-moi-giao-duc-cong-dan-boi-dap-he-gia-tri-con-nguoi-viet-nam-post803811.html": 1797916576.0171192,
     "https://giaoducthoidai.vn/gieo-tri-thuc-nghe-vun-dap-sinh-ke-o-vung-dong-bao-dan-toc-thieu-so-post803785.html": 1797916576.0171192,
     "https://thanhnien.vn/so-gd-dt-tphcm-cong-bo-dap-an-kiem-tra-toan-lop-5-va-huong-dan-cham-185261222114841125.htm": 1797916588.8344874,
-    "https://vietnamnet.vn/ret-6-do-c-co-giao-dung-chan-quan-cho-tre-mam-non-o-thanh-hoa-2587460.html": 1797917481.9265692
+    "https://vietnamnet.vn/ret-6-do-c-co-giao-dung-chan-quan-cho-tre-mam-non-o-thanh-hoa-2587460.html": 1797917481.9265692,
+    "https://thanhnien.vn/giao-vien-noi-gi-ve-de-kiem-tra-hoc-ky-mon-toan-lop-9-12-cua-tphcm-185261222120500593.htm": 1797919308.4122388
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1824,25 +1825,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423919620323360\"",
+      "etag": "W/\"134423928415643600\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f9b6acc8d591dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 05:32:07 GMT",
+      "etag": "\"e36eca38d791dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 05:42:24 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ea985a7958776cde9ed8a24bb08c28a0",
+      "etag": "9706268428b2f3bf99912aa0bbf08690",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c62ab751f8098cab9081ec6345342b15",
+      "etag": "373b93840af8dcf7ef375252cd16595c",
       "modified": "",
       "errors": 0,
       "alerted": false
