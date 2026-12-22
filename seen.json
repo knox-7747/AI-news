@@ -1838,7 +1838,8 @@
     "https://giaoducthoidai.vn/nang-cao-chat-luong-giao-duc-cho-tre-em-dtts-va-tre-em-khuyet-tat-post803857.html": 1797935479.7342343,
     "https://giaoducthoidai.vn/phu-tho-bao-dam-quyen-loi-cho-hon-1000-giao-vien-nhan-vien-da-trung-tuyen-post803861.html": 1797935479.7342343,
     "https://giaoducthoidai.vn/danh-gia-nha-giao-truoc-yeu-cau-moi-post803838.html": 1797935479.7342343,
-    "https://dantri.com.vn/giao-duc/trang-tin-giao-duc-dong-nai-dang-thong-tin-sai-ve-de-ngu-van-lop-12-20261222170054210.htm": 1797938180.321886
+    "https://dantri.com.vn/giao-duc/trang-tin-giao-duc-dong-nai-dang-thong-tin-sai-ve-de-ngu-van-lop-12-20261222170054210.htm": 1797938180.321886,
+    "https://giaoducthoidai.vn/giao-vien-cham-luong-chinh-quyen-tinh-phuong-an-ung-ngan-sach-chi-tra-post803826.html": 1797939078.5596275
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1860,25 +1861,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424116359149049\"",
+      "etag": "W/\"134424126015887731\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"b8dbdad1192dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 10:47:20 GMT",
+      "etag": "\"f6d564b392dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 10:57:53 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8f129d74266dc4679177a90bfcdbfbb1",
+      "etag": "946cab1bbb66e582338671379ebab4b3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fd0aa919db04404f3f18edfae479f7f3",
+      "etag": "5bfabab63be4d525e7272eded52446e1",
       "modified": "",
       "errors": 0,
       "alerted": false
