@@ -1786,7 +1786,8 @@
     "https://giaoducthoidai.vn/lap-camera-tai-diem-thi-tang-giam-sat-nhung-khong-thay-the-con-nguoi-post803674.html": 1797909378.6323574,
     "https://vnexpress.net/lich-nghi-tet-nguyen-dan-dinh-mui-2027-cua-hoc-sinh-ha-noi-bao-nhieu-ngay-5158316.html": 1797911157.3067734,
     "https://tuoitre.vn/hoc-sinh-ha-noi-nghi-tet-nguyen-dan-dinh-mui-7-ngay-100261221102837321.htm": 1797911157.3067734,
-    "https://thanhnien.vn/de-kiem-tra-toan-lop-5-tphcm-dai-phan-hoa-ro-du-doan-hiem-diem-10-18526122209162185.htm": 1797911171.1242409
+    "https://thanhnien.vn/de-kiem-tra-toan-lop-5-tphcm-dai-phan-hoa-ro-du-doan-hiem-diem-10-18526122209162185.htm": 1797911171.1242409,
+    "https://tienphong.vn/chuong-trinh-giao-duc-pho-thong-chinh-sua-du-kien-giam-nhieu-nhat-176-tiet-hocnam-post1905168.tpo": 1797912094.6245277
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1804,11 +1805,11 @@
     "https://thanhnien.vn/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423846943205602\"",
+      "etag": "W/\"134423856950847771\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1820,13 +1821,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0e0bed89d3842811821457380c397314",
+      "etag": "dd975903dabbe8111fd391af4be16b8e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4747b82abe09b2d299bd601af0489af0",
+      "etag": "1194a52e274e7429b9bf021b1c90440a",
       "modified": "",
       "errors": 0,
       "alerted": false
