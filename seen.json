@@ -1768,7 +1768,8 @@
     "https://giaoducthoidai.vn/du-hoc-tuoi-nghi-huu-thi-truong-moi-o-trung-quoc-post802496.html": 1797902160.9600754,
     "https://vietnamnet.vn/hieu-truong-o-tphcm-chu-dong-sap-xep-lich-nghi-tet-cho-hoc-sinh-2587334.html": 1797902179.933936,
     "https://vietnamnet.vn/3-giao-vien-bi-dieu-chuyen-sau-vu-mang-hoc-sinh-lay-them-com-2587208.html": 1797903083.2988427,
-    "https://giaoducthoidai.vn/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-tu-ngay-2312-post803778.html": 1797903097.2766817
+    "https://giaoducthoidai.vn/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-tu-ngay-2312-post803778.html": 1797903097.2766817,
+    "https://giaoducthoidai.vn/tang-cuong-dieu-kien-bao-dam-thuc-hien-giao-duc-bat-buoc-xoa-mu-chu-post803781.html": 1797903955.8892376
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1790,25 +1791,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423766686787982\"",
+      "etag": "W/\"134423774740352400\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"137eed2b091dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 01:07:33 GMT",
+      "etag": "\"07324b291dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 01:16:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "5ec15cd99643431a617826afd09b8e30",
+      "etag": "edfbe83636c2f517a44c1818e5fdaec4",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "921e2f49daa8937e48b059f122b84471",
+      "etag": "45ad1d487d54a5b38de8a200df6242ab",
       "modified": "",
       "errors": 0,
       "alerted": false
