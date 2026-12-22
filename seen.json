@@ -1862,7 +1862,8 @@
     "https://vietnamnet.vn/lao-qua-la-ten-nuoc-dong-nam-a-nao-2586895.html": 1797977781.9644256,
     "https://vnexpress.net/giao-su-viet-nhan-giai-thuong-danh-gia-nganh-vien-thong-5158468.html": 1797979559.6756904,
     "https://thanhnien.vn/phuong-an-nao-cho-nhung-truong-qua-lon-sau-sap-xep-185261222214058954.htm": 1797979559.6756904,
-    "https://vietnamnet.vn/video-ngan-giu-hoc-sinh-ngoi-yen-hang-gio-vi-sao-luc-hoc-lai-khong-tap-trung-2585166.html": 1797979559.6756904
+    "https://vietnamnet.vn/video-ngan-giu-hoc-sinh-ngoi-yen-hang-gio-vi-sao-luc-hoc-lai-khong-tap-trung-2585166.html": 1797979559.6756904,
+    "https://thanhnien.vn/bat-cap-chinh-sach-ho-tro-sinh-vien-su-pham-185261222214121251.htm": 1797980352.9040642
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1884,25 +1885,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424531014653620\"",
+      "etag": "W/\"134424538805445397\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7f8fe03c6292dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 22:17:31 GMT",
+      "etag": "\"db8e4c156592dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 22:37:53 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "68f873253aa90ae4801ec82183f0eb29",
+      "etag": "b54881f1948a3eb59b7b0cef2313f8e3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "91636f139fbd445d9beabcb778198698",
+      "etag": "8cb6f424a4e328f801ae08d108d53252",
       "modified": "",
       "errors": 0,
       "alerted": false
