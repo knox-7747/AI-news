@@ -1775,7 +1775,10 @@
     "https://tuoitre.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-noi-nao-cho-nghi-dai-nhat-100261222085434455.htm": 1797905757.2173872,
     "https://tuoitre.vn/sinh-vien-truong-dai-hoc-luat-tphcm-nghi-tet-nguyen-dan-2027-ky-luc-44-ngay-100261222075103558.htm": 1797905757.2173872,
     "https://tuoitre.vn/hoc-sinh-phan-anh-de-van-qua-dai-va-kho-so-giao-duc-va-dao-tao-tphcm-noi-gi-100261222081232863.htm": 1797905776.7056754,
-    "https://vietnamnet.vn/tranh-cai-de-kiem-tra-ngu-van-hoc-ky-1-so-tphcm-noi-gi-2587351.html": 1797906682.5259047
+    "https://vietnamnet.vn/tranh-cai-de-kiem-tra-ngu-van-hoc-ky-1-so-tphcm-noi-gi-2587351.html": 1797906682.5259047,
+    "https://vietnamnet.vn/vu-cham-luong-giao-vien-chu-tich-xa-noi-se-ung-ngan-sach-de-chi-tra-som-2587352.html": 1797907585.2934568,
+    "https://vietnamnet.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-ha-noi-2587350.html": 1797907585.2934568,
+    "https://vietnamnet.vn/de-va-loi-giai-mon-toan-lop-9-kiem-tra-hoc-ky-i-tphcm-nam-2026-2587365.html": 1797907595.414612
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1797,25 +1800,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423802004769961\"",
+      "etag": "W/\"134423811722316978\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"747deb86ba91dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 02:17:00 GMT",
+      "etag": "\"2236b19be91dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 02:42:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "bbaf7336200177bc6030ecd6b9016436",
+      "etag": "b39e475da6ac1f0c5f6513119bff8a30",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6bad89e8899966ba011544bb476eb50e",
+      "etag": "69b004e44b714014c777fe0213344c78",
       "modified": "",
       "errors": 0,
       "alerted": false
