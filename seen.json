@@ -1854,13 +1854,14 @@
     "https://tienphong.vn/bo-gddt-lay-y-kien-ve-to-chuc-lop-chuyen-theo-tung-mon-tu-lop-10-post1905423.tpo": 1797944526.0761325,
     "https://dantri.com.vn/giao-duc/du-kien-lui-thoi-diem-ap-dung-quy-dinh-tuyen-sinh-lop-10-truong-chuyen-moi-20261222195952915.htm": 1797946300.7381318,
     "https://thanhnien.vn/de-xuat-mot-hoc-sinh-duoc-hoc-2-mon-chuyen-ap-dung-tu-nam-hoc-2028-2029-185261222202607893.htm": 1797947178.3595464,
-    "https://giaoducthoidai.vn/ung-dung-ai-bai-giang-them-sinh-dong-post803809.html": 1797947178.3595464
+    "https://giaoducthoidai.vn/ung-dung-ai-bai-giang-them-sinh-dong-post803809.html": 1797947178.3595464,
+    "https://tuoitre.vn/so-do-vi-tri-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-vao-de-thi-ngu-van-lop-12-o-dong-nai-100261222200438116.htm": 1797948988.5900059
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -1876,25 +1877,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424216229264260\"",
+      "etag": "W/\"134424225219298342\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"21043201a92dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 13:41:19 GMT",
+      "etag": "\"9ff90e21892dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 13:32:26 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f0ba2b1792b0509e959042cf1fdd16dc",
+      "etag": "04fe3826e4583934b87fd1cd45bb2061",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6b655ba242dcfb3aba1a194323aecb56",
+      "etag": "f08d0541ba17db03501ea051e3c2bc26",
       "modified": "",
       "errors": 0,
       "alerted": false
