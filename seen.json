@@ -1851,7 +1851,8 @@
     "https://vnexpress.net/de-xuat-giu-lai-bai-thi-lop-10-chuyen-theo-mon-5153365.html": 1797943576.260199,
     "https://thanhnien.vn/dai-hoc-trung-quoc-muon-tuoc-bang-neu-cuu-sinh-vien-dinh-an-hinh-su-185261222182705017.htm": 1797944515.0583956,
     "https://tienphong.vn/hoc-sinh-sedbergh-vietnam-ghi-dau-an-voi-huan-chuong-lao-dong-hang-nhi-va-diem-sat-tuyet-doi-post1905396.tpo": 1797944515.0583956,
-    "https://tienphong.vn/bo-gddt-lay-y-kien-ve-to-chuc-lop-chuyen-theo-tung-mon-tu-lop-10-post1905423.tpo": 1797944526.0761325
+    "https://tienphong.vn/bo-gddt-lay-y-kien-ve-to-chuc-lop-chuyen-theo-tung-mon-tu-lop-10-post1905423.tpo": 1797944526.0761325,
+    "https://dantri.com.vn/giao-duc/du-kien-lui-thoi-diem-ap-dung-quy-dinh-tuyen-sinh-lop-10-truong-chuyen-moi-20261222195952915.htm": 1797946300.7381318
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1873,25 +1874,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424188194227760\"",
+      "etag": "W/\"134424197960703263\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e2a0fbb01492dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 13:02:25 GMT",
+      "etag": "\"1f59cef1592dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 13:11:19 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c75e662c8f6e58b0b957ebc8d0219004",
+      "etag": "99e484ce89f08b2caa39886ca1312e1b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9d695e11d357361df020f1eefdcf8bbc",
+      "etag": "cb04f096e4be607e89ce738941f27fbf",
       "modified": "",
       "errors": 0,
       "alerted": false
