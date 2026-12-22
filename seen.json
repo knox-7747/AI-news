@@ -1865,7 +1865,10 @@
     "https://vietnamnet.vn/video-ngan-giu-hoc-sinh-ngoi-yen-hang-gio-vi-sao-luc-hoc-lai-khong-tap-trung-2585166.html": 1797979559.6756904,
     "https://thanhnien.vn/bat-cap-chinh-sach-ho-tro-sinh-vien-su-pham-185261222214121251.htm": 1797980352.9040642,
     "https://thanhnien.vn/ai-thay-doi-dien-mao-lop-hoc-viet-nam-ra-sao-18526122222041783.htm": 1797981366.5658648,
-    "https://thanhnien.vn/can-co-che-giam-sat-sinh-vien-su-pham-sau-tot-nghiep-185261222220038811.htm": 1797981366.5658648
+    "https://thanhnien.vn/can-co-che-giam-sat-sinh-vien-su-pham-sau-tot-nghiep-185261222220038811.htm": 1797981366.5658648,
+    "https://tienphong.vn/hoc-sinh-danh-vat-voi-tieng-viet-lop-1-bo-gddt-se-giam-tai-post1905019.tpo": 1797982286.4207625,
+    "https://tienphong.vn/su-that-ve-de-kiem-tra-mon-van-lop-12-tren-tin-giao-duc-dong-nai-post1905428.tpo": 1797982286.4207625,
+    "https://giaoducthoidai.vn/tieng-anh-mo-duong-vao-nhung-gio-hoc-moi-post803858.html": 1797982286.4207625
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1887,7 +1890,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424548563964147\"",
+      "etag": "W/\"134424558728195274\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1899,13 +1902,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3b7d28e3a430846c8456608ada285abf",
+      "etag": "324235efaaabdaa746fc7ff43df89267",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7e179ee9dcbe3636d47b1b58ccebeb4d",
+      "etag": "a5966cc7f083e3c7611797da07b7e2df",
       "modified": "",
       "errors": 0,
       "alerted": false
