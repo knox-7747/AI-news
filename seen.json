@@ -1830,7 +1830,10 @@
     "https://vnexpress.net/ban-khoan-hoc-bong-stem-khong-xet-mon-tin-5158729.html": 1797932763.2863278,
     "https://vietnamnet.vn/j-t-cargo-ho-tro-cai-tao-ngoi-truong-mien-nui-phu-nghia-2587563.html": 1797932763.2863278,
     "https://giaoducthoidai.vn/tuyen-sinh-truong-thpt-chuyen-ket-hop-danh-gia-nen-tang-va-nang-luc-chuyen-sau-post803853.html": 1797932763.2863278,
-    "https://giaoducthoidai.vn/60-nam-thpt-chuyen-dai-hoc-su-pham-tu-hao-truyen-thong-vung-buoc-tuong-lai-post803800.html": 1797932763.2863278
+    "https://giaoducthoidai.vn/60-nam-thpt-chuyen-dai-hoc-su-pham-tu-hao-truyen-thong-vung-buoc-tuong-lai-post803800.html": 1797932763.2863278,
+    "https://tuoitre.vn/hai-thung-sach-cho-hoc-tro-vung-xa-va-van-tam-long-10026121014314019.htm": 1797934576.5765467,
+    "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm": 1797934576.5765467,
+    "https://thanhnien.vn/co-giao-quan-chan-cho-tre-chong-cai-ret-o-son-ba-muoi-185261222163802106.htm": 1797934576.5765467
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1852,25 +1855,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424072729222417\"",
+      "etag": "W/\"134424081191722031\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"69d9de16f891dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 09:37:41 GMT",
+      "etag": "\"425ddb55f791dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 09:32:17 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "34412c8a4a826d3a6ee0d28a00e7c52d",
+      "etag": "f2e249a99c32eca889dd0ea441d7886f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "942d604c48a88caa6ee7fdc112082640",
+      "etag": "bdb8bd81543c57e5e39636fd5201aa40",
       "modified": "",
       "errors": 0,
       "alerted": false
