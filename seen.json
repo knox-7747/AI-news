@@ -1813,7 +1813,10 @@
     "https://giaoducthoidai.vn/huong-dan-trien-khai-giao-duc-ai-cho-hoc-sinh-pho-thong-post803824.html": 1797921961.4230278,
     "https://vnexpress.net/lanh-dao-dai-hoc-top-5-the-gioi-vuong-lum-xum-vi-hon-sinh-vien-5158797.html": 1797922893.8079042,
     "https://giaoducthoidai.vn/fpt-school-cau-giay-cong-bo-quy-uu-dai-hoc-bong-len-toi-15-ty-dong-post803827.html": 1797924680.8349192,
-    "https://vietnamnet.vn/uneed-dong-hanh-cung-hoc-sinh-thcs-thpt-cung-co-danh-gia-kien-thuc-2587491.html": 1797924692.1121626
+    "https://vietnamnet.vn/uneed-dong-hanh-cung-hoc-sinh-thcs-thpt-cung-co-danh-gia-kien-thuc-2587491.html": 1797924692.1121626,
+    "https://thanhnien.vn/trang-tin-giao-duc-dong-nai-dang-thong-tin-xuyen-tac-de-ngu-van-lop-12-185261222134905402.htm": 1797925562.732164,
+    "https://dantri.com.vn/giao-duc/lich-nghi-tet-nguyen-dan-chinh-thuc-cua-23-trieu-hoc-sinh-ha-noi-20261222141802971.htm": 1797925562.732164,
+    "https://tienphong.vn/tphcm-cong-bo-de-va-dap-an-kiem-tra-hoc-ky-i-theo-de-chung-post1905267.tpo": 1797925573.7685988
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1835,25 +1838,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423982010657019\"",
+      "etag": "W/\"134423990818968875\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5f4221e391dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 07:07:38 GMT",
+      "etag": "\"8f8683e9e591dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 07:27:34 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "6f56017a8920f77b83d62f261a5c37b4",
+      "etag": "0d148b52f4bf1c807dafa3abceddf87a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "dbdafe3c1eaff7aa8e435d2312ce0cae",
+      "etag": "a303ce575d29369187e6b8b53f368fb8",
       "modified": "",
       "errors": 0,
       "alerted": false
