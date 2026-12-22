@@ -1810,7 +1810,8 @@
     "https://tuoitre.vn/tphcm-cong-bo-de-thi-va-dap-an-mon-toan-cua-hoc-sinh-lop-5-9-12-100261222114334131.htm": 1797920184.52162,
     "https://giaoducthoidai.vn/chinh-sach-moi-tao-chuyen-dong-gi-cho-giao-duc-post803823.html": 1797921080.979185,
     "https://thanhnien.vn/ngay-mai-tphcm-cham-bai-kiem-tra-diem-so-cua-hoc-sinh-duoc-kiem-soat-ra-sao-185261222125107086.htm": 1797921108.8543804,
-    "https://giaoducthoidai.vn/huong-dan-trien-khai-giao-duc-ai-cho-hoc-sinh-pho-thong-post803824.html": 1797921961.4230278
+    "https://giaoducthoidai.vn/huong-dan-trien-khai-giao-duc-ai-cho-hoc-sinh-pho-thong-post803824.html": 1797921961.4230278,
+    "https://vnexpress.net/lanh-dao-dai-hoc-top-5-the-gioi-vuong-lum-xum-vi-hon-sinh-vien-5158797.html": 1797922893.8079042
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1832,25 +1833,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423955004442762\"",
+      "etag": "W/\"134423964677542755\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2b1d496bdb91dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 06:12:27 GMT",
+      "etag": "\"8679c39ddf91dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 06:42:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0d6932d7c44afaeab9484c7f48c36702",
+      "etag": "6d80b6156a7fe0a00c41482c3eb5e774",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "48d71330f013f44444e422a58b15816c",
+      "etag": "4f66e7aaffbbd7019a32db7959700eec",
       "modified": "",
       "errors": 0,
       "alerted": false
