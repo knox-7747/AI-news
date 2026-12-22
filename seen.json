@@ -1791,7 +1791,9 @@
     "https://tienphong.vn/hai-cuoc-thi-enmath-va-chu-dep-viet-buoc-vao-nhung-ngay-cuoi-cua-thang-thi-dau-tien-post1905231.tpo": 1797912964.4261975,
     "https://tuoitre.vn/tphcm-cong-bo-de-van-va-dap-an-mon-van-cua-hoc-sinh-cuoi-cap-100261222105851031.htm": 1797912979.2610307,
     "https://tuoitre.vn/de-toan-lop-5-tphcm-giao-vien-khen-hay-phu-huynh-tranh-luan-chuyen-4-trang-35-phut-100261222104723416.htm": 1797912979.2610307,
-    "https://dantri.com.vn/giao-duc/sau-de-van-de-toan-lop-5-kiem-tra-hoc-ky-i-o-tphcm-lai-gay-xon-xao-20261222102903843.htm": 1797912979.2610307
+    "https://dantri.com.vn/giao-duc/sau-de-van-de-toan-lop-5-kiem-tra-hoc-ky-i-o-tphcm-lai-gay-xon-xao-20261222102903843.htm": 1797912979.2610307,
+    "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-hoc-truc-tuyen-sinh-vien-duoc-o-que-ca-thang-185261222105750784.htm": 1797913884.8239126,
+    "https://vnexpress.net/tp-hcm-cong-bo-de-dap-an-hai-mon-kiem-tra-chung-5158822.html": 1797913895.7994041
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1813,25 +1815,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134423864970993426\"",
+      "etag": "W/\"134423873905093500\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8c9ebd33c991dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 04:02:03 GMT",
+      "etag": "\"287a43a1ca91dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 04:12:16 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0eb0111b55cc2f745b42abd100329807",
+      "etag": "799f06521756d9042aba8bce3133b676",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f82fbec513bcaee3b96ff375063392b0",
+      "etag": "d4d1d45ac009d54c03d4e8add69ec0f9",
       "modified": "",
       "errors": 0,
       "alerted": false
