@@ -1857,7 +1857,8 @@
     "https://giaoducthoidai.vn/ung-dung-ai-bai-giang-them-sinh-dong-post803809.html": 1797947178.3595464,
     "https://tuoitre.vn/so-do-vi-tri-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-vao-de-thi-ngu-van-lop-12-o-dong-nai-100261222200438116.htm": 1797948988.5900059,
     "https://giaoducthoidai.vn/khi-chuong-trinh-anh-quoc-song-hanh-cung-giao-duc-viet-nam-post803889.html": 1797949883.9851,
-    "https://tuoitre.vn/bo-giao-duc-va-dao-tao-du-kien-lui-doi-moi-thi-lop-10-chuyen-thi-3-bai-thi-100261222191644478.htm": 1797949903.8969524
+    "https://tuoitre.vn/bo-giao-duc-va-dao-tao-du-kien-lui-doi-moi-thi-lop-10-chuyen-thi-3-bai-thi-100261222191644478.htm": 1797949903.8969524,
+    "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html": 1797954359.1233947
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1879,25 +1880,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424270514075084\"",
+      "etag": "W/\"134424278836006284\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c9f46d902792dd1:0\"",
-      "modified": "Tue, 22 Dec 2026 15:17:31 GMT",
+      "etag": "\"33d41652a92dd1:0\"",
+      "modified": "Tue, 22 Dec 2026 15:37:47 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "fe452fbf75be622712b36401c320bb83",
+      "etag": "82a0456890871a5dab18f653fd080929",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a973977597bb4827c031408ce38bfdfd",
+      "etag": "38c733b0071ed208657f9fff0da7a0cb",
       "modified": "",
       "errors": 0,
       "alerted": false
