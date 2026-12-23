@@ -1872,7 +1872,8 @@
     "https://vietnamnet.vn/tung-hoc-bo-tuc-nguoi-dan-ong-tro-thanh-giao-su-dai-hoc-o-tuoi-ngoai-50-2587180.html": 1797983181.1895914,
     "https://dantri.com.vn/giao-duc/nhung-vu-gian-lan-thi-cu-gay-xon-xao-du-luan-nam-2026-20261222111747428.htm": 1797983192.2427878,
     "https://dantri.com.vn/giao-duc/them-truong-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-nguyen-dan-den-37-ngay-20261222230654404.htm": 1797986761.1509326,
-    "https://dantri.com.vn/giao-duc/hanh-trinh-co-tich-cua-co-giao-tung-duoc-chu-tich-ha-noi-trich-luong-ho-tro-20261222133834408.htm": 1797986761.1509326
+    "https://dantri.com.vn/giao-duc/hanh-trinh-co-tich-cua-co-giao-tung-duoc-chu-tich-ha-noi-trich-luong-ho-tro-20261222133834408.htm": 1797986761.1509326,
+    "https://dantri.com.vn/giao-duc/tu-ky-su-cong-nghe-thong-tin-den-ky-su-ai-dinh-huong-dao-tao-thoi-dai-moi-20261222175739390.htm": 1797988563.5347776
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1894,25 +1895,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424613036904502\"",
+      "etag": "W/\"134424621362586869\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f57bfcd97592dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 00:37:55 GMT",
+      "etag": "\"3d3be5497992dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 01:02:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9ca8fa965815c52948dd3e73005724b4",
+      "etag": "23d75942d577f97f7c772cc06b81e9ad",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "42fb7b8f9c9c37b26cf11ec608e6434a",
+      "etag": "09a65cad1cfce57b039af0274fb7f028",
       "modified": "",
       "errors": 0,
       "alerted": false
