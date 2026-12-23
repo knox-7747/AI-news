@@ -1953,7 +1953,10 @@
     "https://tuoitre.vn/tphcm-ra-quan-thi-hoc-sinh-gioi-quoc-gia-voi-484-hoc-sinh-tu-nhieu-truong-100261223134209525.htm": 1798014697.3397791,
     "https://tuoitre.vn/vi-sao-bo-gd-dt-chon-toan-van-lam-hai-mon-thi-vao-lop-10-tu-nam-2028-100261223131016367.htm": 1798014697.3397791,
     "https://tuoitre.vn/tang-may-suoi-binh-nong-lanh-cho-diem-truong-co-tre-quan-chan-ngoi-hoc-100261223144508383.htm": 1798015561.0811543,
-    "https://thanhnien.vn/sv-dh-duy-tan-gianh-nhieu-giai-tai-olympic-tin-hoc-sinh-vien-viet-nam-2026-185261223152331144.htm": 1798015561.0811543
+    "https://thanhnien.vn/sv-dh-duy-tan-gianh-nhieu-giai-tai-olympic-tin-hoc-sinh-vien-viet-nam-2026-185261223152331144.htm": 1798015561.0811543,
+    "https://vnexpress.net/thu-khoa-hoc-y-khong-ton-tien-nha-dat-8-0-ielts-5158158.html": 1798016495.6892262,
+    "https://thanhnien.vn/484-hoc-sinh-gioi-duoc-lanh-dao-so-gd-dt-tphcm-nhan-nhu-dieu-gi-truoc-gio-g-185261223153559316.htm": 1798016509.236413,
+    "https://dantri.com.vn/giao-duc/vi-sao-thi-vao-lop-10-chi-con-2-mon-toan-van-tu-2028-20261223144451790.htm": 1798016509.236413
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1975,25 +1978,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424890625632804\"",
+      "etag": "W/\"134424900526429095\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"74b92324b392dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 07:56:39 GMT",
+      "etag": "\"418b10edb892dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 08:38:03 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "23839196b5845668992d3a0211afb2f5",
+      "etag": "e01f9861460502e7c4892baf1067115b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bc0205796f1c37185c8278fb10e8d13c",
+      "etag": "f6f67d50d2cac63123393e5c936a2d86",
       "modified": "",
       "errors": 0,
       "alerted": false
