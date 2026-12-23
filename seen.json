@@ -2000,7 +2000,8 @@
     "https://vietnamnet.vn/dai-hoc-duoc-tu-bo-nhiem-giao-su-pho-giao-su-tu-nam-2027-2587973.html": 1798035366.7910035,
     "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html": 1798036288.0128758,
     "https://tuoitre.vn/de-van-lop-12-o-khanh-hoa-duoc-khen-vi-cau-hoi-ve-cam-bay-tren-hanh-trinh-chinh-phuc-uoc-mo-100261223185704029.htm": 1798036288.0128758,
-    "https://dantri.com.vn/giao-duc/bo-gddt-siet-quy-trinh-xet-giao-su-pho-giao-su-20261223202904231.htm": 1798036288.0128758
+    "https://dantri.com.vn/giao-duc/bo-gddt-siet-quy-trinh-xet-giao-su-pho-giao-su-20261223202904231.htm": 1798036288.0128758,
+    "https://tienphong.vn/tu-nam-2027-truong-dai-hoc-duoc-toan-quyen-bo-nhiem-giao-su-pho-giao-su-post1905757.tpo": 1798037163.6210117
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2022,25 +2023,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425098643772694\"",
+      "etag": "W/\"134425107021377395\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7cbad58e892dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 14:17:30 GMT",
+      "etag": "\"8a5b5aae792dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 14:08:09 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "244ab18d0091063d7dfea84e7314a3f7",
+      "etag": "ac9e909f3c7dbf5f7e4c5bb97c11895c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c47e029e2136fd08e1dc51569af8b894",
+      "etag": "df070951cb4ba5756243f164c795f8d1",
       "modified": "",
       "errors": 0,
       "alerted": false
