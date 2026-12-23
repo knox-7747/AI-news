@@ -1992,7 +1992,9 @@
     "https://tuoitre.vn/quang-tri-lap-truong-van-hoa-cong-an-nhan-dan-tuyen-120-hoc-sinh-ngay-hoc-ky-ii-100261223173051597.htm": 1798029968.4507,
     "https://tuoitre.vn/phuong-dong-dan-nhat-tphcm-se-lay-dat-nghia-trang-xay-dung-thanh-2-truong-hoc-100261223172858356.htm": 1798029968.4507,
     "https://tienphong.vn/tphcm-cam-gui-danh-sach-hoc-sinh-len-nhom-zalo-facebook-post1905704.tpo": 1798030931.281188,
-    "https://dantri.com.vn/giao-duc/dia-phuong-dau-tien-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261223191128724.htm": 1798030931.281188
+    "https://dantri.com.vn/giao-duc/dia-phuong-dau-tien-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261223191128724.htm": 1798030931.281188,
+    "https://vnexpress.net/nxb-giao-duc-chi-ban-sach-giao-khoa-qua-truong-vap-phan-ung-5159261.html": 1798031765.843233,
+    "https://thanhnien.vn/chinh-thuc-trao-quyen-bo-nhiem-gs-pgs-cho-cac-truong-dh-tu-ngay-122027-185261223195342036.htm": 1798031765.843233
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2014,25 +2016,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425044897884154\"",
+      "etag": "W/\"134425053397898625\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"449a86f8da92dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 12:41:46 GMT",
+      "etag": "\"9e91e9c5db92dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 12:47:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1b1e0d5012118d74fe0cd08d5e5a7bd3",
+      "etag": "92ebc37f4b581d2ff7f4ee8a28885d2e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f3cc6119d8f024e0edf85e011d5c34aa",
+      "etag": "7c30a7b17c4af87998588396a6e590d5",
       "modified": "",
       "errors": 0,
       "alerted": false
