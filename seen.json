@@ -2008,7 +2008,9 @@
     "https://tuoitre.vn/nxb-giao-duc-viet-nam-ra-thong-bao-moi-ve-sach-giao-khoa-phu-huynh-duoc-mua-ngoai-truong-100261223221544945.htm": 1798043485.1249602,
     "https://tuoitre.vn/truong-dai-hoc-duoc-bo-nhiem-giao-su-pho-giao-su-theo-vi-tri-viec-lam-100261223203643356.htm": 1798043485.1249602,
     "https://vnexpress.net/mon-thu-ba-thi-lop-10-o-da-nang-2027-la-mon-nao-5159498.html": 1798044375.083733,
-    "https://vnexpress.net/nxb-giao-duc-rut-y-dinh-chi-ban-sach-giao-khoa-qua-truong-5159487.html": 1798051558.3583708
+    "https://vnexpress.net/nxb-giao-duc-rut-y-dinh-chi-ban-sach-giao-khoa-qua-truong-5159487.html": 1798051558.3583708,
+    "https://thanhnien.vn/nguoi-ban-hang-thoi-ai-vi-sao-livestream-lien-tuc-la-het-de-chot-don-185261223225800676.htm": 1798064166.4899004,
+    "https://vietnamnet.vn/xiem-la-la-ten-goi-cua-quoc-gia-dong-nam-a-nao-2587978.html": 1798064166.4899004
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2030,25 +2032,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425368747498320\"",
+      "etag": "W/\"134425376513266872\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7688ea4a2593dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 21:33:47 GMT",
+      "etag": "\"11ff5b9e2893dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 21:57:35 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "97d7dc0fc93ee9caec401d32e9de1b70",
+      "etag": "dd2c82f923a02f4cb9a1282bb0e435cc",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2712b0a3d28c8dafce3d403fafd033fb",
+      "etag": "63ce269f8580a0e5a968af3cf23307f0",
       "modified": "",
       "errors": 0,
       "alerted": false
