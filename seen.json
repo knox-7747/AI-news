@@ -1884,7 +1884,9 @@
     "https://tuoitre.vn/vi-sao-bai-thi-lop-10-chuyen-co-them-phan-doc-hieu-100261223073036947.htm": 1797992183.5306866,
     "https://tienphong.vn/dung-chi-lo-ai-thay-the-phai-hieu-hoc-gi-de-thich-ung-post1905491.tpo": 1797993083.4696007,
     "https://giaoducthoidai.vn/dieu-kien-duoc-huong-hoc-bong-thac-si-nganh-khoa-hoc-vu-tru-va-cong-nghe-ve-tinh-post803910.html": 1797993083.4696007,
-    "https://giaoducthoidai.vn/tu-chu-dai-hoc-va-bai-toan-su-dung-hieu-qua-nguon-nhan-luc-chat-luong-cao-post803832.html": 1797993083.4696007
+    "https://giaoducthoidai.vn/tu-chu-dai-hoc-va-bai-toan-su-dung-hieu-qua-nguon-nhan-luc-chat-luong-cao-post803832.html": 1797993083.4696007,
+    "https://vnexpress.net/hon-350-hoc-sinh-o-tp-hcm-thi-lai-mon-van-vi-nham-de-5159114.html": 1797993963.0950127,
+    "https://vietnamnet.vn/lich-nghi-tet-duong-lich-2027-cua-hoc-sinh-34-tinh-thanh-2587571.html": 1797993963.0950127
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1906,25 +1908,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424666802096664\"",
+      "etag": "W/\"134424675558530557\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"244dec48392dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 02:17:31 GMT",
+      "etag": "\"39a226ee8292dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 02:11:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "eb22583cabfa6fb3c2a2627702f6e894",
+      "etag": "6e8cacc7ded406fba6eaa4686c2c299d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5007cff2590108e115db8abad9f21f44",
+      "etag": "8e4983d5ba76d92ab715e14142ae91c7",
       "modified": "",
       "errors": 0,
       "alerted": false
