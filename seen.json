@@ -1956,7 +1956,8 @@
     "https://thanhnien.vn/sv-dh-duy-tan-gianh-nhieu-giai-tai-olympic-tin-hoc-sinh-vien-viet-nam-2026-185261223152331144.htm": 1798015561.0811543,
     "https://vnexpress.net/thu-khoa-hoc-y-khong-ton-tien-nha-dat-8-0-ielts-5158158.html": 1798016495.6892262,
     "https://thanhnien.vn/484-hoc-sinh-gioi-duoc-lanh-dao-so-gd-dt-tphcm-nhan-nhu-dieu-gi-truoc-gio-g-185261223153559316.htm": 1798016509.236413,
-    "https://dantri.com.vn/giao-duc/vi-sao-thi-vao-lop-10-chi-con-2-mon-toan-van-tu-2028-20261223144451790.htm": 1798016509.236413
+    "https://dantri.com.vn/giao-duc/vi-sao-thi-vao-lop-10-chi-con-2-mon-toan-van-tu-2028-20261223144451790.htm": 1798016509.236413,
+    "https://thanhnien.vn/lam-dong-chot-dang-ky-mua-sach-giao-khoa-truoc-ngay-2412-185261223155747301.htm": 1798018282.868668
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1978,25 +1979,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424908823164250\"",
+      "etag": "W/\"134424918431686733\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"73edf16db992dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 08:41:40 GMT",
+      "etag": "\"2270fc56bc92dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 09:02:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e5c6db9aae0ce779983c901a7ee5d8f6",
+      "etag": "eb6bd71e9bdc1221cfb2f00f643b1324",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bc214e11309c02147c059cc37b10749f",
+      "etag": "8de56021d009f2a98af6b8b79ec83cad",
       "modified": "",
       "errors": 0,
       "alerted": false
