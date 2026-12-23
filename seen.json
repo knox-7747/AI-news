@@ -1913,7 +1913,8 @@
     "https://tuoitre.vn/bac-si-y-khoa-y-hoc-co-truyen-se-lam-280-cau-hoi-de-duoc-danh-gia-nang-luc-100261223103241273.htm": 1798000319.430485,
     "https://giaoducthoidai.vn/dinh-huong-dao-tao-dai-hoc-truoc-yeu-cau-doi-moi-va-phat-trien-nguon-nhan-luc-post803923.html": 1798000319.430485,
     "https://thanhnien.vn/vu-thay-giao-nuoc-ngoai-dung-bao-luc-moi-tro-lai-viet-nam-phuc-vu-dieu-tra-185261223111656967.htm": 1798002103.8225205,
-    "https://vietnamnet.vn/hon-350-hoc-sinh-o-tphcm-phai-kiem-tra-lai-do-truong-phat-nham-de-2587778.html": 1798002103.8225205
+    "https://vietnamnet.vn/hon-350-hoc-sinh-o-tphcm-phai-kiem-tra-lai-do-truong-phat-nham-de-2587778.html": 1798002103.8225205,
+    "https://giaoducthoidai.vn/chinh-thuc-chot-phuong-an-thi-2-mon-toan-ngu-van-vao-lop-10-post803940.html": 1798002976.6419764
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1935,7 +1936,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424756139302825\"",
+      "etag": "W/\"134424765008141807\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1947,13 +1948,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b38464b749556039bd239d8f2320ccc5",
+      "etag": "741cff64a771b848ec412420cfda579e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2f9eadce2435c21b9f4b445458280178",
+      "etag": "52d2f7887cf79dc022dbec8d4f8a52cc",
       "modified": "",
       "errors": 0,
       "alerted": false
