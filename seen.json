@@ -1902,7 +1902,10 @@
     "https://vnexpress.net/bo-giao-duc-noi-gi-ve-de-xuat-thay-doi-cau-truc-de-thi-lop-10-chuyen-5159138.html": 1797996700.6784651,
     "https://thanhnien.vn/nguy-co-lo-thong-tin-hoc-sinh-phu-huynh-so-gd-dt-tphcm-chi-dao-khan-185261223095918719.htm": 1797996700.6784651,
     "https://dantri.com.vn/giao-duc/thi-vao-truong-cong-an-nam-2027-cac-gop-y-ve-diem-cong-ielts-20261223094248227.htm": 1797997565.314277,
-    "https://thanhnien.vn/cau-hoi-minh-hoa-kiem-tra-danh-gia-nang-luc-hanh-nghe-kham-chua-benh-185261223101540082.htm": 1797997583.12404
+    "https://thanhnien.vn/cau-hoi-minh-hoa-kiem-tra-danh-gia-nang-luc-hanh-nghe-kham-chua-benh-185261223101540082.htm": 1797997583.12404,
+    "https://vietnamnet.vn/giang-vien-bi-sa-thai-sau-khi-tat-sinh-vien-choi-game-2587665.html": 1797998503.7298496,
+    "https://tienphong.vn/doanh-nghiep-tinh-gon-nguoi-tre-nganh-tai-chinh-phai-gioi-nhu-ai-post1905491.tpo": 1797998503.7298496,
+    "https://giaoducthoidai.vn/thu-truong-nguyen-thi-quyen-thanh-lam-viec-voi-doi-tac-quoc-te-ve-du-an-cho-tre-em-dtts-tre-khuyet-tat-post803930.html": 1797998503.7298496
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1924,25 +1927,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424710247951096\"",
+      "etag": "W/\"134424720151476176\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f6f790e88c92dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 03:22:58 GMT",
+      "etag": "\"fd4dca818f92dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 03:41:34 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "6067a2282306e18340c1906a509c3030",
+      "etag": "e4f604e6aaea8b53f319eeb6c4c5b42f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c7e1385420dfda1ac590f76b7cac5937",
+      "etag": "33bf29bbc05f42b23dad461a763071ef",
       "modified": "",
       "errors": 0,
       "alerted": false
