@@ -1878,7 +1878,10 @@
     "https://tienphong.vn/sinh-vien-phai-lam-gi-giua-con-bao-ai-tan-cong-nganh-tai-chinh-post1905491.tpo": 1797990361.4333725,
     "https://thanhnien.vn/16000-ti-cho-khoa-hoc-cong-nghe-tphcm-nghien-cuu-de-dau-tu-thuc-chat-185261222221746833.htm": 1797991314.0860965,
     "https://vietnamnet.vn/bo-gd-dt-noi-ve-doi-moi-trong-cach-tuyen-sinh-vao-truong-chuyen-2587653.html": 1797991314.0860965,
-    "https://dantri.com.vn/giao-duc/ly-do-hoc-sinh-van-den-lop-du-gia-ret-5-6-do-c-co-dung-chan-quan-cho-tre-20261223081630147.htm": 1797991314.0860965
+    "https://dantri.com.vn/giao-duc/ly-do-hoc-sinh-van-den-lop-du-gia-ret-5-6-do-c-co-dung-chan-quan-cho-tre-20261223081630147.htm": 1797991314.0860965,
+    "https://thanhnien.vn/nhom-nganh-nao-duoc-tra-luong-cao-nhat-khi-co-duoi-mot-nam-kinh-nghiem-185261222220616491.htm": 1797992166.3113346,
+    "https://giaoducthoidai.vn/dak-lak-yeu-cau-bao-cao-tien-do-nang-chuan-giao-vien-truoc-ngay-2412-post803906.html": 1797992166.3113346,
+    "https://tuoitre.vn/vi-sao-bai-thi-lop-10-chuyen-co-them-phan-doc-hieu-100261223073036947.htm": 1797992183.5306866
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1900,25 +1903,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424648682291982\"",
+      "etag": "W/\"134424657404804286\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2a6c2c937f92dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 01:47:31 GMT",
+      "etag": "\"39a226ee8292dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 02:11:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "eec6a53bf2e2da71e417e9a9a658f1a6",
+      "etag": "62354e65c4c4a04c46e10ff658ca144d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e06e60749526f6465a8908be650bed9b",
+      "etag": "f3e65db40de28fc8de0fda3573e2999e",
       "modified": "",
       "errors": 0,
       "alerted": false
