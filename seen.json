@@ -1986,7 +1986,8 @@
     "https://giaoducthoidai.vn/tphcm-du-kien-chon-tieng-anh-lam-mon-thi-thu-ba-vao-lop-10-nam-2027-post803978.html": 1798026378.9778903,
     "https://tienphong.vn/tphcm-du-kien-chon-tieng-anh-la-mon-thi-thu-ba-vao-lop-10-post1905696.tpo": 1798026378.9778903,
     "https://dantri.com.vn/giao-duc/tphcm-du-kien-chon-tieng-anh-la-mon-thi-thu-ba-vao-lop-10-20261223175257230.htm": 1798026378.9778903,
-    "https://giaoducthoidai.vn/dien-bien-gap-mat-doi-tuyen-thi-chon-hoc-sinh-gioi-quoc-gia-post803979.html": 1798028167.1188853
+    "https://giaoducthoidai.vn/dien-bien-gap-mat-doi-tuyen-thi-chon-hoc-sinh-gioi-quoc-gia-post803979.html": 1798028167.1188853,
+    "https://giaoducthoidai.vn/ban-hanh-tieu-chuan-dieu-kien-va-quy-trinh-bo-nhiem-chuc-danh-giao-su-pho-giao-su-post803982.html": 1798029085.0369003
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2008,25 +2009,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425016256658639\"",
+      "etag": "W/\"134425026223434124\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"79fdd72cd492dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 11:53:07 GMT",
+      "etag": "\"e49d7e7cd592dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 12:02:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "41add210c09030f393ed17a4e56ad6f3",
+      "etag": "d3f3d7fdac5ff51203137a025eb6fe00",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "abdd00b09c6486dadf56a8c07e97822e",
+      "etag": "2211ace195399f2b89880fe80de205fe",
       "modified": "",
       "errors": 0,
       "alerted": false
