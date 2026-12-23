@@ -1938,7 +1938,10 @@
     "https://thanhnien.vn/truong-cd-ly-tu-trong-tphcm-co-hieu-truong-moi-sau-hon-2-nam-khuyet-vi-tri-1852612231237254.htm": 1798008381.3417542,
     "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html": 1798008381.3417542,
     "https://vietnamnet.vn/nam-hoc-2028-2029-thi-lop-10-chi-2-mon-toan-va-ngu-van-2587809.html": 1798009305.299495,
-    "https://tienphong.vn/bo-gddt-li-giai-viec-nam-toi-chua-thi-lop-10-hai-mon-post1905590.tpo": 1798009315.6866603
+    "https://tienphong.vn/bo-gddt-li-giai-viec-nam-toi-chua-thi-lop-10-hai-mon-post1905590.tpo": 1798009315.6866603,
+    "https://dantri.com.vn/giao-duc/lai-no-ro-chieu-lua-dao-hoc-bong-du-hoc-yeu-cau-sinh-vien-phai-co-49-ty-20261223121408418.htm": 1798010165.1583874,
+    "https://giaoducthoidai.vn/tphcm-484-hoc-sinh-tham-gia-ky-thi-chon-hoc-sinh-gioi-quoc-gia-post803948.html": 1798010178.9808156,
+    "https://giaoducthoidai.vn/so-gddt-tphcm-yeu-cau-cham-dut-chia-se-du-lieu-hoc-sinh-tren-zalo-facebook-post803950.html": 1798010178.9808156
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1960,25 +1963,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424828539188007\"",
+      "etag": "W/\"134424836883074154\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5e93bc62a792dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 06:32:30 GMT",
+      "etag": "\"8e92adc1aa92dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 06:56:38 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a186c64d30e953f7513d68e29214920c",
+      "etag": "dc7bd7360702da1bf45a43d6756948f4",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "32edb7509ebe3fe3d8247b7b0685e795",
+      "etag": "e7e636b932e6aaccd2d539b52844ffc9",
       "modified": "",
       "errors": 0,
       "alerted": false
