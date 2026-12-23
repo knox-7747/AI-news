@@ -1997,7 +1997,10 @@
     "https://thanhnien.vn/chinh-thuc-trao-quyen-bo-nhiem-gs-pgs-cho-cac-truong-dh-tu-ngay-122027-185261223195342036.htm": 1798031765.843233,
     "https://dantri.com.vn/giao-duc/truong-hoc-san-sang-cho-ai-yeu-cau-moi-doi-voi-lanh-dao-giao-duc-20261223194806633.htm": 1798033563.1353538,
     "https://vietnamnet.vn/giao-vien-nuoc-ngoai-danh-hoc-sinh-tro-lai-can-tho-phoi-hop-giai-quyet-vu-viec-2587704.html": 1798034497.6554255,
-    "https://vietnamnet.vn/dai-hoc-duoc-tu-bo-nhiem-giao-su-pho-giao-su-tu-nam-2027-2587973.html": 1798035366.7910035
+    "https://vietnamnet.vn/dai-hoc-duoc-tu-bo-nhiem-giao-su-pho-giao-su-tu-nam-2027-2587973.html": 1798035366.7910035,
+    "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html": 1798036288.0128758,
+    "https://tuoitre.vn/de-van-lop-12-o-khanh-hoa-duoc-khen-vi-cau-hoi-ve-cam-bay-tren-hanh-trinh-chinh-phuc-uoc-mo-100261223185704029.htm": 1798036288.0128758,
+    "https://dantri.com.vn/giao-duc/bo-gddt-siet-quy-trinh-xet-giao-su-pho-giao-su-20261223202904231.htm": 1798036288.0128758
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2019,25 +2022,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425088823355353\"",
+      "etag": "W/\"134425098643772694\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d213c1f1e492dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 13:53:09 GMT",
+      "etag": "\"7cbad58e892dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 14:17:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "02e84f7d5bff6e800a1ab171c2c377a4",
+      "etag": "244ab18d0091063d7dfea84e7314a3f7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "477bc6f8ba768645fcae63387578dd75",
+      "etag": "c47e029e2136fd08e1dc51569af8b894",
       "modified": "",
       "errors": 0,
       "alerted": false
