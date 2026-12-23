@@ -2003,7 +2003,10 @@
     "https://dantri.com.vn/giao-duc/bo-gddt-siet-quy-trinh-xet-giao-su-pho-giao-su-20261223202904231.htm": 1798036288.0128758,
     "https://tienphong.vn/tu-nam-2027-truong-dai-hoc-duoc-toan-quyen-bo-nhiem-giao-su-pho-giao-su-post1905757.tpo": 1798037163.6210117,
     "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm": 1798038963.0020776,
-    "https://vnexpress.net/nxb-giao-duc-se-cung-ung-sach-giao-khoa-ra-cua-hang-ban-le-5159487.html": 1798040766.3559725
+    "https://vnexpress.net/nxb-giao-duc-se-cung-ung-sach-giao-khoa-ra-cua-hang-ban-le-5159487.html": 1798040766.3559725,
+    "https://vnexpress.net/nha-xuat-ban-giao-duc-rut-lai-y-dinh-chi-ban-sach-giao-khoa-qua-truong-sau-khi-bi-chi-trich-5159487.html": 1798043485.1249602,
+    "https://tuoitre.vn/nxb-giao-duc-viet-nam-ra-thong-bao-moi-ve-sach-giao-khoa-phu-huynh-duoc-mua-ngoai-truong-100261223221544945.htm": 1798043485.1249602,
+    "https://tuoitre.vn/truong-dai-hoc-duoc-bo-nhiem-giao-su-pho-giao-su-theo-vi-tri-viec-lam-100261223203643356.htm": 1798043485.1249602
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2025,25 +2028,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425161152860078\"",
+      "etag": "W/\"134425168936643041\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e5a086b6f592dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 15:53:11 GMT",
+      "etag": "\"359df959f892dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 16:12:05 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3a281d18e2344c8e7370dafdb0ec8c63",
+      "etag": "06f07f45a8c3ef08174cb129602c9077",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "78c3459807a5b1baeccbf74bded2a94c",
+      "etag": "4f99115c9c099e29f96d831683877f77",
       "modified": "",
       "errors": 0,
       "alerted": false
