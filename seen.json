@@ -1926,7 +1926,10 @@
     "https://dantri.com.vn/giao-duc/chot-thi-lop-10-thpt-nam-2027-gom-3-mon-20261210211942188.htm": 1798004786.1990483,
     "https://tienphong.vn/chua-ap-dung-thi-tuyen-lop-10-hai-mon-trong-nam-2027-2028-post1905387.tpo": 1798005133.0074203,
     "https://vnexpress.net/thi-lop-10-nam-2027-voi-ba-mon-5153357.html": 1798005133.0074203,
-    "https://giaoducthoidai.vn/chinh-thuc-chot-phuong-an-thi-2-mon-toan-ngu-van-vao-lop-10-tu-nam-hoc-2028-2029-post803940.html": 1798005133.0074203
+    "https://giaoducthoidai.vn/chinh-thuc-chot-phuong-an-thi-2-mon-toan-ngu-van-vao-lop-10-tu-nam-hoc-2028-2029-post803940.html": 1798005133.0074203,
+    "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-thi-lop-10-ba-mon-100261120160354192.htm": 1798006566.6444993,
+    "https://tuoitre.vn/hieu-truong-truong-dh-y-khoa-pham-ngoc-thach-sinh-vien-y-viet-duc-can-nhac-ky-truoc-khi-sang-duc-100261223104403407.htm": 1798006566.6444993,
+    "https://tienphong.vn/giao-vien-thua-nhan-da-mo-hinh-anh-kinh-di-de-hu-doa-tre-trong-gio-an-post1905516.tpo": 1798006566.6444993
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1948,7 +1951,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424792566612882\"",
+      "etag": "W/\"134424799792098043\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -1960,13 +1963,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9f4a6d6638d23a7436971d82c451507c",
+      "etag": "3ad8aedf4c6a9c19be88547b7c5aeec1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c6eb3d3e67274973e4dbc26c8f0d3ad7",
+      "etag": "c21e25b9203215177f8e9f09ea50f2d1",
       "modified": "",
       "errors": 0,
       "alerted": false
