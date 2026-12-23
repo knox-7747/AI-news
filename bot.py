@@ -23,6 +23,7 @@ MAX_SEND_PER_RUN = 5
 MAX_NO_DATE_PER_RUN = 3
 PRUNE_DAYS = 60
 ERROR_ALERT_THRESHOLD = 12
+IDLE_NOTIFY_SECONDS = 6 * 3600 - 300  # ~6 tiếng (trừ 5 phút để không bị trễ sang chu kỳ kế tiếp)
 REQUEST_TIMEOUT = 15
 
 GEMINI_MODEL = "gemini-3.5-flash-lite"
@@ -165,12 +166,13 @@ def parse_pub_timestamp(entry: dict) -> float | None:
 def load_state(path: str = STATE_FILE) -> tuple[dict, bool]:
     """Đọc seen.json. Trả về (state_dict, is_first_run)."""
     if not os.path.exists(path):
-        return {"seen": {}, "feeds": {}, "last_heartbeat": ""}, True
+        return {"seen": {}, "feeds": {}, "last_heartbeat": "", "last_idle_notify": 0}, True
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
     data.setdefault("seen", {})
     data.setdefault("feeds", {})
     data.setdefault("last_heartbeat", "")
+    data.setdefault("last_idle_notify", 0)
     return data, False
 
 
@@ -386,6 +388,20 @@ def handle_source_alerts(state: dict, tg_token: str, tg_chat_id: str, dry_run: b
                 meta["alerted"] = True
 
 
+def handle_idle_notify(state: dict, tg_token: str, tg_chat_id: str, now_ts: float, dry_run: bool) -> None:
+    """Khi không có tin mới, chỉ gửi thông báo 'Không có tin tức mới liên quan.' mỗi ~6 tiếng 1 lần."""
+    last_ts = float(state.get("last_idle_notify", 0) or 0)
+    if now_ts - last_ts < IDLE_NOTIFY_SECONDS:
+        print("[IDLE] Chưa đủ 6 tiếng từ lần báo trước, bỏ qua gửi tin trống.")
+        return
+    no_news_msg = "Không có tin tức mới liên quan."
+    if dry_run:
+        print(f"[DRY-RUN SẼ GỬI] {no_news_msg}")
+        state["last_idle_notify"] = now_ts
+    elif send_telegram(tg_token, tg_chat_id, no_news_msg):
+        state["last_idle_notify"] = now_ts
+
+
 def main() -> None:
     dry_run = "--dry-run" in sys.argv
     state, is_first_run = load_state()
@@ -414,11 +430,7 @@ def main() -> None:
         state["seen"][item["link"]] = now_ts
 
     if not ready_to_send:
-        no_news_msg = "Không có tin tức mới liên quan."
-        if dry_run:
-            print(f"[DRY-RUN SẼ GỬI] {no_news_msg}")
-        else:
-            send_telegram(tg_token, tg_chat_id, no_news_msg)
+        handle_idle_notify(state, tg_token, tg_chat_id, now_ts, dry_run)
     else:
         for item in ready_to_send:
             msg = format_news_message(item)
