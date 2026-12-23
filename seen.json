@@ -1968,7 +1968,9 @@
     "https://giaoducthoidai.vn/thanh-hoa-khong-xet-tuyen-bo-sung-giao-vien-nam-2026-post803966.html": 1798021897.940112,
     "https://vietnamnet.vn/tphcm-du-kien-chon-tieng-anh-la-mon-thi-thu-ba-vao-lop-10-2587913.html": 1798021897.940112,
     "https://tuoitre.vn/so-gd-dt-tphcm-du-kien-chon-tieng-anh-lam-mon-thi-thu-ba-vao-lop-10-100261223153359795.htm": 1798021897.940112,
-    "https://tuoitre.vn/tphcm-yeu-cau-truong-hoc-cham-dut-gui-danh-sach-hoc-sinh-len-nhom-zalo-facebook-100261223142550165.htm": 1798021897.940112
+    "https://tuoitre.vn/tphcm-yeu-cau-truong-hoc-cham-dut-gui-danh-sach-hoc-sinh-len-nhom-zalo-facebook-100261223142550165.htm": 1798021897.940112,
+    "https://vietnamnet.vn/diem-truong-co-tre-duoc-co-giao-quan-chan-giua-ret-6-do-c-don-tin-vui-2587906.html": 1798022764.1613715,
+    "https://tienphong.vn/van-thi-3-mon-tuyen-sinh-vao-lop-10-nam-2027-post1905387.tpo": 1798022777.6005409
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1990,25 +1992,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424954481595323\"",
+      "etag": "W/\"134424962960501907\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"656f811c692dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 10:11:41 GMT",
+      "etag": "W/\"9d8dd9b1c992dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 10:38:06 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "729e7644645280787a02e0711c2d6df2",
+      "etag": "04955a2e96a37110e7ef73df1692609e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8d5ca482d0b6ce9387262ea932251098",
+      "etag": "fa3fb7711841c97da503718e6741031d",
       "modified": "",
       "errors": 0,
       "alerted": false
