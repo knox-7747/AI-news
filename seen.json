@@ -2015,7 +2015,8 @@
     "https://thanhnien.vn/nam-cuoi-thi-3-mon-vao-lop-10-luu-y-gi-cho-nhung-nam-sau-185261223224425866.htm": 1798066910.7350655,
     "https://vnexpress.net/chang-trai-mo-coi-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-5158967.html": 1798067760.4031882,
     "https://tienphong.vn/chinh-sua-chuong-trinh-giao-duc-tranh-lap-lai-bat-cap-cu-post1905731.tpo": 1798067760.4031882,
-    "https://vietnamnet.vn/tranh-cai-viec-giam-thi-cat-long-mi-thi-sinh-truoc-ky-thi-2587874.html": 1798067778.7957327
+    "https://vietnamnet.vn/tranh-cai-viec-giam-thi-cat-long-mi-thi-sinh-truoc-ky-thi-2587874.html": 1798067778.7957327,
+    "https://dantri.com.vn/giao-duc/kien-nghi-cong-bo-mon-thi-thu-3-vao-lop-10-ngay-khi-ket-thuc-hoc-ky-i-20261223190711843.htm": 1798068692.8842041
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2037,25 +2038,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425413365917500\"",
+      "etag": "W/\"134425422092407002\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"926c0c72f93dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 22:48:50 GMT",
+      "etag": "\"ad3ba5f83393dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 23:18:51 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c0bd2433c1803478ca212797426a172a",
+      "etag": "49c344dcee7a05f93c00fec93237ccad",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c6d96612d3fa8fde6f9b0e4ae4548ba4",
+      "etag": "9ae65447b3bb4a76fb1a25765a94bde2",
       "modified": "",
       "errors": 0,
       "alerted": false
