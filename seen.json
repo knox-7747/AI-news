@@ -1996,7 +1996,8 @@
     "https://vnexpress.net/nxb-giao-duc-chi-ban-sach-giao-khoa-qua-truong-vap-phan-ung-5159261.html": 1798031765.843233,
     "https://thanhnien.vn/chinh-thuc-trao-quyen-bo-nhiem-gs-pgs-cho-cac-truong-dh-tu-ngay-122027-185261223195342036.htm": 1798031765.843233,
     "https://dantri.com.vn/giao-duc/truong-hoc-san-sang-cho-ai-yeu-cau-moi-doi-voi-lanh-dao-giao-duc-20261223194806633.htm": 1798033563.1353538,
-    "https://vietnamnet.vn/giao-vien-nuoc-ngoai-danh-hoc-sinh-tro-lai-can-tho-phoi-hop-giai-quyet-vu-viec-2587704.html": 1798034497.6554255
+    "https://vietnamnet.vn/giao-vien-nuoc-ngoai-danh-hoc-sinh-tro-lai-can-tho-phoi-hop-giai-quyet-vu-viec-2587704.html": 1798034497.6554255,
+    "https://vietnamnet.vn/dai-hoc-duoc-tu-bo-nhiem-giao-su-pho-giao-su-tu-nam-2027-2587973.html": 1798035366.7910035
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2018,7 +2019,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425080877214100\"",
+      "etag": "W/\"134425088823355353\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2030,13 +2031,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "796c9bd2c1acfe004a3d6a244354400a",
+      "etag": "02e84f7d5bff6e800a1ab171c2c377a4",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "07b43c7109b24d279f109c843029df81",
+      "etag": "477bc6f8ba768645fcae63387578dd75",
       "modified": "",
       "errors": 0,
       "alerted": false
