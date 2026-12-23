@@ -1961,7 +1961,9 @@
     "https://vietnamnet.vn/25-sinh-vien-dai-hoc-quoc-te-hong-bang-nhan-hoc-bong-db-global-dream-leader-2587895.html": 1798019158.3014069,
     "https://thanhnien.vn/ngoai-le-co-dieu-kien-trong-tuyen-sinh-lop-6-185261223153951487.htm": 1798020098.1536467,
     "https://dantri.com.vn/giao-duc/chuyen-gia-hoi-dong-anh-doi-moi-day-tieng-anh-phai-bat-dau-tu-giao-vien-20261223151924580.htm": 1798020098.1536467,
-    "https://tienphong.vn/cach-xin-viec-giup-sinh-vien-vuot-mat-ai-post1905660.tpo": 1798020098.1536467
+    "https://tienphong.vn/cach-xin-viec-giup-sinh-vien-vuot-mat-ai-post1905660.tpo": 1798020098.1536467,
+    "https://giaoducthoidai.vn/mo-rong-co-hoi-phat-trien-cho-hoc-sinh-truong-chuyen-post803968.html": 1798020970.484151,
+    "https://vnexpress.net/tp-hcm-du-kien-chon-tieng-anh-la-mon-thu-3-thi-lop-10-5159419.html": 1798020981.024378
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -1983,25 +1985,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134424936462881821\"",
+      "etag": "W/\"134424944995739293\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"54dd50d0c192dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 09:41:41 GMT",
+      "etag": "\"bdf066a0c292dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 09:47:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9ebb2741934e1824e93b329dd7f434d9",
+      "etag": "a6b26a74c8ca90788e8b67de71e63d3f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ea431b575193618fd5607d9e63ad0e19",
+      "etag": "9e21f5e329bba4071a5737314098ee47",
       "modified": "",
       "errors": 0,
       "alerted": false
