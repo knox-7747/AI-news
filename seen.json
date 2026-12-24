@@ -2050,7 +2050,8 @@
     "https://dantri.com.vn/giao-duc/bo-gddt-cat-giam-toi-da-cac-khau-trung-gian-phat-hanh-sach-giao-khoa-20261224094517260.htm": 1798083079.2922957,
     "https://giaoducthoidai.vn/ha-noi-danh-gan-26000-ty-dong-dau-tu-phat-trien-giao-duc-giai-doan-2026-2030-post804050.html": 1798083079.2922957,
     "https://giaoducthoidai.vn/thanh-hoa-chu-dong-giai-bai-toan-thieu-giao-vien-post804048.html": 1798083079.2922957,
-    "https://giaoducthoidai.vn/dak-lak-thieu-khoang-2440-giao-vien-so-voi-dinh-muc-post804041.html": 1798083079.2922957
+    "https://giaoducthoidai.vn/dak-lak-thieu-khoang-2440-giao-vien-so-voi-dinh-muc-post804041.html": 1798083079.2922957,
+    "https://tienphong.vn/thong-bao-lua-chon-doi-tac-chuyen-mon-to-chuc-va-van-hanh-giai-tranh-bien-tieng-anh-toan-quoc-cup-tien-phong-post1905848.tpo": 1798083957.2332568
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2072,25 +2073,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425566394341201\"",
+      "etag": "W/\"134425575363468063\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ce2179b05493dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 03:13:03 GMT",
+      "etag": "\"62748a9e5793dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 03:34:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0433d5de2c6b8bab38cdf8b2cfd05658",
+      "etag": "a19f8a9b9451871e1c19927e43188a4f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0a40e1d8f5fce56334e0ae5075e7897b",
+      "etag": "ac5487d42731b95cfcd82212b310db43",
       "modified": "",
       "errors": 0,
       "alerted": false
