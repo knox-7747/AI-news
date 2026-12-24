@@ -2064,7 +2064,9 @@
     "https://giaoducthoidai.vn/dien-bien-de-xuat-go-nhung-diem-nghen-trong-giao-duc-vung-bien-post804058.html": 1798087558.204083,
     "https://tuoitre.vn/bo-truong-hoang-minh-son-noi-ve-5-chuyen-bien-cua-nganh-giao-duc-100261224101149571.htm": 1798088500.7157917,
     "https://thanhnien.vn/quang-tri-thanh-lap-truong-noi-tru-van-hoa-cong-an-nhan-dan-x-185261224110502155.htm": 1798088500.7157917,
-    "https://thanhnien.vn/truong-dh-y-duoc-can-tho-tuyen-sinh-2027-bang-cac-phuong-thuc-nao-185261224110852756.htm": 1798088514.8241906
+    "https://thanhnien.vn/truong-dh-y-duoc-can-tho-tuyen-sinh-2027-bang-cac-phuong-thuc-nao-185261224110852756.htm": 1798088514.8241906,
+    "https://giaoducthoidai.vn/188-hoc-sinh-thpt-can-tho-xuat-quan-tham-gia-ky-thi-chon-hsg-quoc-gia-post804053.html": 1798089363.8263464,
+    "https://giaoducthoidai.vn/thanh-hoa-ly-giai-viec-giao-vien-hang-iii-chua-duoc-bo-nhiem-len-hang-ii-post804066.html": 1798089363.8263464
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2086,25 +2088,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425620611222431\"",
+      "etag": "W/\"134425629034542948\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bd379b6b5c93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 04:08:24 GMT",
+      "etag": "\"6464f4476193dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 04:43:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1296aa741604febd13d368cecd0fc654",
+      "etag": "c58720578fc002b3dec9c0049700d0fd",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "89f999268677b9ef13d169900be65002",
+      "etag": "6128166d0c6a7a01b880ea873a41d0c0",
       "modified": "",
       "errors": 0,
       "alerted": false
