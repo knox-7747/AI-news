@@ -2133,7 +2133,10 @@
     "https://vietnamnet.vn/10-hoc-sinh-o-phu-tho-nhap-vien-sau-khi-an-day-ky-ninh-theo-trao-luu-tiktok-2588325.html": 1798112759.187416,
     "https://giaoducthoidai.vn/hung-yen-chon-tieng-anh-la-mon-thi-thu-ba-trong-tuyen-sinh-lop-10-nam-2027-post804096.html": 1798112773.1772652,
     "https://vietnamnet.vn/danh-sach-91-nganh-nghe-duoc-mien-100-hoc-phi-2588328.html": 1798115502.5680337,
-    "https://tuoitre.vn/ha-noi-chon-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-cong-lap-100261223155224074.htm": 1798115516.1670055
+    "https://tuoitre.vn/ha-noi-chon-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-cong-lap-100261223155224074.htm": 1798115516.1670055,
+    "https://vnexpress.net/huy-lich-thi-lai-mon-van-lop-6-cua-hon-350-hoc-sinh-5159581.html": 1798116374.2449048,
+    "https://dantri.com.vn/giao-duc/tam-dung-thi-lai-mon-van-cho-351-hoc-sinh-sau-su-co-nham-de-20261224191420173.htm": 1798116374.2449048,
+    "https://dantri.com.vn/giao-duc/scg-sharing-the-dream-gan-20-nam-chap-canh-uoc-mo-tiep-suc-the-he-tre-viet-nam-20261224150639527.htm": 1798116374.2449048
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2155,25 +2158,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425890233272249\"",
+      "etag": "W/\"134425899107155013\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1f62b5d09c93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 11:49:21 GMT",
+      "etag": "\"324341ba393dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 12:34:23 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "df56e1eab70651a203fbe1b3dd3f1538",
+      "etag": "337cb1b711ff6a3847e7ba43ddc1a298",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d906898ac672fa34a1f3fc7b07751c93",
+      "etag": "1bec0d7551151edc34044e013cfaca8e",
       "modified": "",
       "errors": 0,
       "alerted": false
