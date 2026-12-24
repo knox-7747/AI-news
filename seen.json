@@ -2126,7 +2126,9 @@
     "https://tienphong.vn/dieu-gi-khien-nguoi-tre-co-xu-huong-chi-tieu-nhieu-hon-post1905995.tpo": 1798110115.4512405,
     "https://tienphong.vn/tphcm-se-thi-lop-10-vao-ngay-1-va-262027-post1906030.tpo": 1798110130.6506197,
     "https://vietnamnet.vn/nhieu-tinh-chot-mon-thi-thu-ba-vao-lop-10-nam-2027-2588309.html": 1798110130.6506197,
-    "https://thanhnien.vn/chot-mon-thi-thu-3-vao-lop-10-la-ngoai-ngu-hoc-sinh-quang-ninh-co-3-lua-chon-185261224175656896.htm": 1798110975.1929927
+    "https://thanhnien.vn/chot-mon-thi-thu-3-vao-lop-10-la-ngoai-ngu-hoc-sinh-quang-ninh-co-3-lua-chon-185261224175656896.htm": 1798110975.1929927,
+    "https://giaoducthoidai.vn/ha-noi-cong-bo-mon-thi-thu-3-tuyen-sinh-vao-lop-10-nam-2027-post804099.html": 1798111897.2672186,
+    "https://giaoducthoidai.vn/tuyen-sinh-lop-10-doi-moi-phuong-thuc-giam-ap-luc-bao-dam-chat-luong-giao-duc-post804006.html": 1798111897.2672186
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2148,7 +2150,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425845111096114\"",
+      "etag": "W/\"134425854066223660\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2160,13 +2162,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "df98f18b0e4648defae8ab4ed90a7f9e",
+      "etag": "214c4c26a6cf75979c5de6cd88ef20f6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "60147e01fc02e53558701ce4df7b31aa",
+      "etag": "68a628306f9db0d94cb7bad277e3cde4",
       "modified": "",
       "errors": 0,
       "alerted": false
