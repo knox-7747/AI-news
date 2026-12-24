@@ -2078,7 +2078,10 @@
     "https://thanhnien.vn/so-giao-vien-bo-nghe-giam-suc-hut-nghe-giao-duoc-cai-thien-185261224132204518.htm": 1798094765.8956966,
     "https://thanhnien.vn/tphcm-cho-hoc-sinh-muon-sach-giao-khoa-mien-phi-nam-hoc-2027-2028-185261224130011169.htm": 1798094765.8956966,
     "https://vietnamnet.vn/pho-thu-tuong-yeu-cau-tra-loi-cac-em-dat-giai-hoc-sinh-gioi-dang-o-dau-2588170.html": 1798094765.8956966,
-    "https://vietnamnet.vn/hoc-vien-bao-chi-va-tuyen-truyen-doi-thanh-truong-dai-hoc-bao-chi-va-tuyen-truyen-2588182.html": 1798094765.8956966
+    "https://vietnamnet.vn/hoc-vien-bao-chi-va-tuyen-truyen-doi-thanh-truong-dai-hoc-bao-chi-va-tuyen-truyen-2588182.html": 1798094765.8956966,
+    "https://thanhnien.vn/hoc-sinh-o-da-nang-duoc-nghi-tet-nguyen-dan-2027-may-ngay-185261224123952547.htm": 1798095706.8047032,
+    "https://tienphong.vn/sinh-vien-dh-duy-tan-gianh-giai-ba-cuoc-thi-lam-phim-hoat-hinh-giang-sinh-bang-ai-post1905922.tpo": 1798095706.8047032,
+    "https://thanhnien.vn/them-mot-tinh-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-185261224133005253.htm": 1798095718.0084977
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2100,25 +2103,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425683195551498\"",
+      "etag": "W/\"134425692992628768\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"933fbff86f93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 06:28:21 GMT",
+      "etag": "\"395c8d617193dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 06:38:26 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "6fad82f4fb3573b1d852a0c2f496318a",
+      "etag": "4500b23eeefcc91f0be6799ac75a4c27",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "05c9f0373a5bed43b7548f3eb41fbd24",
+      "etag": "2363ad1c8b87d049b1da0538126a8b2e",
       "modified": "",
       "errors": 0,
       "alerted": false
