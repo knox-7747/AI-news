@@ -2161,14 +2161,14 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425933412430201\"",
+      "etag": "W/\"134425935017892554\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7e1ebbf9a993dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 13:23:33 GMT",
+      "etag": "\"84bf22e1a793dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 13:08:33 GMT",
       "errors": 0,
       "alerted": false
     },
