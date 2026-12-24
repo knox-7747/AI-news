@@ -2142,7 +2142,8 @@
     "https://vnexpress.net/huy-lich-thi-lai-mon-van-lop-6-voi-hon-350-hoc-sinh-5159581.html": 1798119793.3676865,
     "https://thanhnien.vn/vi-sao-hoc-vien-dung-thu-23-ve-diem-so-la-thu-khoa-tot-nghiep-hoc-vien-ky-thuat-quan-su-18526122419491072.htm": 1798120897.0751393,
     "https://giaoducthoidai.vn/trien-khai-ket-luan-107-kltw-doi-moi-tu-cach-van-hanh-nha-truong-post804009.html": 1798122683.0112607,
-    "https://tienphong.vn/hung-yen-chot-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-post1906081.tpo": 1798124513.713586
+    "https://tienphong.vn/hung-yen-chot-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-post1906081.tpo": 1798124513.713586,
+    "https://dantri.com.vn/giao-duc/hung-yen-quang-ninh-chot-mon-thi-thu-ba-vao-lop-10-20261224202324482.htm": 1798126299.4932342
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2164,25 +2165,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425989070890161\"",
+      "etag": "W/\"134425998005478180\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"4fafd1f6b493dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 14:42:13 GMT",
+      "etag": "\"6082622cba93dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 15:19:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e52ae46401241fc4e0b7f2d5002797e8",
+      "etag": "3aaeadae89ac588dc2c3054f8d7d3f17",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "cc25d6b4f79518d20d39265654f66494",
+      "etag": "814b83d1e64c68935a05dccfb7c27d12",
       "modified": "",
       "errors": 0,
       "alerted": false
