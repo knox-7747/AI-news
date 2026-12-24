@@ -2106,7 +2106,8 @@
     "https://dantri.com.vn/giao-duc/tphcm-du-kien-thi-lop-10-vao-hai-ngay-dau-thang-62027-20261224144102183.htm": 1798101095.2243266,
     "https://tuoitre.vn/cac-dia-phuong-da-tuyen-dung-hon-16000-giao-vien-mam-non-pho-thong-cong-lap-100261224135622409.htm": 1798101961.971383,
     "https://vietnamnet.vn/ca-si-hay-ca-sy-tu-nao-dung-chinh-ta-tieng-viet-2586497.html": 1798101961.971383,
-    "https://giaoducthoidai.vn/ket-qua-cua-nganh-giao-duc-gop-phan-vao-thanh-tuu-chung-cua-dat-nuoc-post804075.html": 1798101961.971383
+    "https://giaoducthoidai.vn/ket-qua-cua-nganh-giao-duc-gop-phan-vao-thanh-tuu-chung-cua-dat-nuoc-post804075.html": 1798101961.971383,
+    "https://thanhnien.vn/giao-vien-kiet-suc-vi-ap-luc-kep-tu-mang-xa-hoi-va-camera-giam-sat-1852612241502091.htm": 1798102895.5138178
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2128,25 +2129,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425755082671211\"",
+      "etag": "W/\"134425764101397394\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c020265d7d93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 08:04:13 GMT",
+      "etag": "\"53543dc8293dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 08:43:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "65d33807c2658e62b0246b0ba4b13e88",
+      "etag": "47dfd3cc8b2d140f1fec3223875dae8e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9b715c1b6a1d19e7d6330d0fa872f43c",
+      "etag": "7d303436ed42ab0d7e9ff5ec6fff0bd0",
       "modified": "",
       "errors": 0,
       "alerted": false
