@@ -2145,7 +2145,8 @@
     "https://tienphong.vn/hung-yen-chot-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-post1906081.tpo": 1798124513.713586,
     "https://dantri.com.vn/giao-duc/hung-yen-quang-ninh-chot-mon-thi-thu-ba-vao-lop-10-20261224202324482.htm": 1798126299.4932342,
     "https://vnexpress.net/91-nganh-nghe-duoc-mien-100-hoc-phi-5159842.html": 1798128096.3019054,
-    "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html": 1798133480.3380558
+    "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html": 1798133480.3380558,
+    "https://vietnamnet.vn/quoc-gia-chau-au-nao-khong-co-thu-do-chinh-thuc-2586891.html": 1798150563.8602545
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2167,25 +2168,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426231483201899\"",
+      "etag": "W/\"134426241334266042\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5c2f6fa7ef93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 21:42:20 GMT",
+      "etag": "\"1712dec0f293dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 22:04:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7162601b387dd5f06560f77b5b53eaa8",
+      "etag": "273d4a34c9693d1f4d278b9c87f92418",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bffd23366df2f1331a7bc7dac1199dc0",
+      "etag": "4d1dc679da46a2f67ef87af0fb9eb6a3",
       "modified": "",
       "errors": 0,
       "alerted": false
