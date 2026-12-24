@@ -2090,7 +2090,8 @@
     "https://thanhnien.vn/lan-dau-tien-ban-hanh-chuan-chuong-trinh-dao-tao-linh-vuc-bao-chi-va-thong-tin-185261224124807587.htm": 1798098357.3946495,
     "https://dantri.com.vn/giao-duc/90-phu-huynh-chat-vat-voi-tieng-viet-lop-1-bo-me-hoc-cao-cung-ap-luc-20261224093013324.htm": 1798098357.3946495,
     "https://tienphong.vn/hai-dia-phuong-dau-tien-cong-bo-mon-thi-thu-ba-vao-lop-10-nam-post1905940.tpo": 1798098370.2552605,
-    "https://dantri.com.vn/giao-duc/ninh-binh-cong-bo-mon-thi-thu-ba-vao-lop-10-thpt-nam-hoc-2027-2028-20261224135007612.htm": 1798098370.2552605
+    "https://dantri.com.vn/giao-duc/ninh-binh-cong-bo-mon-thi-thu-ba-vao-lop-10-thpt-nam-hoc-2027-2028-20261224135007612.htm": 1798098370.2552605,
+    "https://thanhnien.vn/phu-huynh-tphcm-mua-muon-sach-giao-khoa-nam-2027-2028-tai-truong-theo-tinh-than-tu-nguyen-185261224133555223.htm": 1798099325.4873066
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2112,30 +2113,30 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425718994784195\"",
+      "etag": "W/\"134425727547819497\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"11e53ab7793dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 07:23:27 GMT",
+      "etag": "\"22b4eac37993dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 07:38:27 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0071776aed797b86f88c2eb5d7988688",
+      "etag": "a3602e9e7e89cfd30d3ae73ee1624598",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "559e5cab4a40b7c694811454ae506693",
+      "etag": "b348a24328dbe7d11b610490e2ead795",
       "modified": "",
       "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798076772.7715874
+  "last_idle_notify": 1798099335.8830209
 }
