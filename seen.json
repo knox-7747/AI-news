@@ -2116,7 +2116,9 @@
     "https://thanhnien.vn/hai-hoc-vien-doi-ten-thanh-truong-dai-hoc-185261224160810147.htm": 1798104689.342969,
     "https://tienphong.vn/ha-noi-chon-ngoai-ngu-lam-mon-thi-thu-ba-vao-lop-10-post1906014.tpo": 1798106517.1228175,
     "https://vietnamnet.vn/ha-noi-chot-mon-thi-thu-ba-vao-lop-10-la-ngoai-ngu-2588293.html": 1798106517.1228175,
-    "https://thanhnien.vn/ha-noi-chot-mon-thi-thu-3-vao-lop-10-185261224170455532.htm": 1798107375.2944565
+    "https://thanhnien.vn/ha-noi-chot-mon-thi-thu-3-vao-lop-10-185261224170455532.htm": 1798107375.2944565,
+    "https://giaoducthoidai.vn/ky-thi-tuyen-sinh-lop-10-o-tphcm-du-kien-dien-ra-ngay-1-va-262027-post804085.html": 1798108314.093369,
+    "https://giaoducthoidai.vn/hai-hoa-nen-tang-va-chuyen-sau-post804088.html": 1798108314.093369
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2138,25 +2140,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425808863147804\"",
+      "etag": "W/\"134425818507027989\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8d1c71a8c93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 09:49:17 GMT",
+      "etag": "\"957bd7b98e93dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 10:08:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f7e96fdd043e0131b7c0d08274c59c2a",
+      "etag": "f169b7b563107bb4fe3b742b2a68a56a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d50129c8ae3cd67e68a798821b0427f8",
+      "etag": "782bc705c8748a57a8e308daed610274",
       "modified": "",
       "errors": 0,
       "alerted": false
