@@ -2125,7 +2125,8 @@
     "https://tienphong.vn/con-hon-11000-giao-vien-tieng-anh-khong-dat-chuan-post1905937.tpo": 1798110115.4512405,
     "https://tienphong.vn/dieu-gi-khien-nguoi-tre-co-xu-huong-chi-tieu-nhieu-hon-post1905995.tpo": 1798110115.4512405,
     "https://tienphong.vn/tphcm-se-thi-lop-10-vao-ngay-1-va-262027-post1906030.tpo": 1798110130.6506197,
-    "https://vietnamnet.vn/nhieu-tinh-chot-mon-thi-thu-ba-vao-lop-10-nam-2027-2588309.html": 1798110130.6506197
+    "https://vietnamnet.vn/nhieu-tinh-chot-mon-thi-thu-ba-vao-lop-10-nam-2027-2588309.html": 1798110130.6506197,
+    "https://thanhnien.vn/chot-mon-thi-thu-3-vao-lop-10-la-ngoai-ngu-hoc-sinh-quang-ninh-co-3-lua-chon-185261224175656896.htm": 1798110975.1929927
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2147,25 +2148,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425836692284619\"",
+      "etag": "W/\"134425845111096114\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f4baeb9293dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 10:38:30 GMT",
+      "etag": "\"9d6c45bf9593dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 10:58:45 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9c1be6962ab68e1cba38798fe3b77697",
+      "etag": "df98f18b0e4648defae8ab4ed90a7f9e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a0d310c61fef9385146784da9025de3b",
+      "etag": "60147e01fc02e53558701ce4df7b31aa",
       "modified": "",
       "errors": 0,
       "alerted": false
