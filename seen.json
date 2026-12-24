@@ -2022,7 +2022,8 @@
     "https://vnexpress.net/giao-su-pho-giao-su-khong-con-la-danh-vi-suot-doi-5159481.html": 1798070502.9920511,
     "https://tuoitre.vn/du-hoc-nam-2027-co-gi-moi-ve-visa-hoc-phi-viec-lam-100261223113224513.htm": 1798070502.9920511,
     "https://giaoducthoidai.vn/giao-duc-mui-nhon-tphcm-tu-thanh-tich-olympic-den-khat-vong-phat-trien-nhan-tai-post803972.html": 1798070502.9920511,
-    "https://dantri.com.vn/giao-duc/nha-xuat-ban-giao-duc-bat-ngo-rut-y-dinh-chi-ban-sgk-qua-truong-hoc-20261224065015695.htm": 1798071368.122
+    "https://dantri.com.vn/giao-duc/nha-xuat-ban-giao-duc-bat-ngo-rut-y-dinh-chi-ban-sgk-qua-truong-hoc-20261224065015695.htm": 1798071368.122,
+    "https://dantri.com.vn/giao-duc/nu-sinh-lop-9-nhan-huan-chuong-lao-dong-hang-ba-20261222225435879.htm": 1798072283.168272
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2044,25 +2045,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425448969076835\"",
+      "etag": "W/\"134425457629767304\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5ea53c683993dd1:0\"",
-      "modified": "Wed, 23 Dec 2026 23:57:46 GMT",
+      "etag": "\"e1d0f55b3c93dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 00:18:54 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7cc9af8187a81444818a8332dbf1e0bf",
+      "etag": "df81fa76b2bf22feae36904c1674e0df",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d740132fb4bc9b06fd355899d9d50282",
+      "etag": "f7c5c990cd38fef6e4d945a7417e1db5",
       "modified": "",
       "errors": 0,
       "alerted": false
