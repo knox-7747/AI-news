@@ -2139,7 +2139,8 @@
     "https://dantri.com.vn/giao-duc/scg-sharing-the-dream-gan-20-nam-chap-canh-uoc-mo-tiep-suc-the-he-tre-viet-nam-20261224150639527.htm": 1798116374.2449048,
     "https://vietnamnet.vn/giao-vien-tuyen-bo-khong-nghi-viec-sau-khi-noi-gian-voi-hoc-sinh-2588310.html": 1798119100.1499102,
     "https://vnexpress.net/thu-do-nuoc-nao-co-quang-truong-mang-ten-phi-cong-goc-viet-5159454.html": 1798119793.3676865,
-    "https://vnexpress.net/huy-lich-thi-lai-mon-van-lop-6-voi-hon-350-hoc-sinh-5159581.html": 1798119793.3676865
+    "https://vnexpress.net/huy-lich-thi-lai-mon-van-lop-6-voi-hon-350-hoc-sinh-5159581.html": 1798119793.3676865,
+    "https://thanhnien.vn/vi-sao-hoc-vien-dung-thu-23-ve-diem-so-la-thu-khoa-tot-nghiep-hoc-vien-ky-thuat-quan-su-18526122419491072.htm": 1798120897.0751393
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2161,30 +2162,30 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425935017892554\"",
+      "etag": "W/\"134425944682188133\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"84bf22e1a793dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 13:08:33 GMT",
+      "etag": "\"22a3877eab93dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 13:34:26 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c579ee3e5e219569aa4a544bc637469b",
+      "etag": "a44fe014c7ac25dfe6d7a6d5b4aaf1b4",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3fc68e6b562e501f31992fe0d4d48e6a",
+      "etag": "948422db1544870c1fe2f36c560f95ae",
       "modified": "",
       "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798099335.8830209
+  "last_idle_notify": 1798120912.6464899
 }
