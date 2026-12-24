@@ -2042,7 +2042,8 @@
     "https://vnexpress.net/giai-tranh-bien-harvard-2027-lan-dau-co-vong-loai-tai-viet-nam-5159458.html": 1798080360.6444662,
     "https://vnexpress.net/dau-an-4-mua-herbalife-dong-hanh-sinh-vien-the-he-moi-5159444.html": 1798080360.6444662,
     "https://tienphong.vn/nha-xuat-ban-giao-duc-viet-nam-rut-y-dinh-chi-ban-sach-giao-khoa-qua-truong-post1905775.tpo": 1798080360.6444662,
-    "https://giaoducthoidai.vn/10-chuyen-bien-tich-cuc-va-10-nhiem-vu-trong-tam-cua-nganh-giao-duc-post804046.html": 1798080360.6444662
+    "https://giaoducthoidai.vn/10-chuyen-bien-tich-cuc-va-10-nhiem-vu-trong-tam-cua-nganh-giao-duc-post804046.html": 1798080360.6444662,
+    "https://dantri.com.vn/giao-duc/bo-truong-hoang-minh-son-neu-huong-giai-quyet-tinh-trang-thieu-cho-hoc-20261224091738958.htm": 1798081298.6472795
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2064,25 +2065,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425539081369067\"",
+      "etag": "W/\"134425548448974582\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bb5ebd644e93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 02:27:59 GMT",
+      "etag": "\"c21d3c545193dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 02:49:00 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7e2abef3c12191e1fb45cd7e7d6eb27d",
+      "etag": "ebcb732804c78e8f379848e0e924e9f0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ae12d67c4b82c9fc3b4a4f4ea0dda104",
+      "etag": "376c377e798486e2cb68705a64cf5e52",
       "modified": "",
       "errors": 0,
       "alerted": false
