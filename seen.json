@@ -2146,7 +2146,9 @@
     "https://dantri.com.vn/giao-duc/hung-yen-quang-ninh-chot-mon-thi-thu-ba-vao-lop-10-20261224202324482.htm": 1798126299.4932342,
     "https://vnexpress.net/91-nganh-nghe-duoc-mien-100-hoc-phi-5159842.html": 1798128096.3019054,
     "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html": 1798133480.3380558,
-    "https://vietnamnet.vn/quoc-gia-chau-au-nao-khong-co-thu-do-chinh-thuc-2586891.html": 1798150563.8602545
+    "https://vietnamnet.vn/quoc-gia-chau-au-nao-khong-co-thu-do-chinh-thuc-2586891.html": 1798150563.8602545,
+    "https://thanhnien.vn/phai-dam-bao-du-cho-hoc-du-giao-vien-185261224213859043.htm": 1798152358.0148156,
+    "https://vietnamnet.vn/co-giao-bam-diem-truong-mua-dong-nao-cung-quan-chan-cho-tre-2588102.html": 1798152358.0148156
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2168,25 +2170,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426250566190736\"",
+      "etag": "W/\"134426258342688333\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ef11a1d8f393dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 22:12:21 GMT",
+      "etag": "\"306a3af1f593dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 22:27:21 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "73dcfd5b2dc394b94194f09ecab71354",
+      "etag": "857c1297a68e58c151d9c199143e8791",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "70edb591a7734a8bc2d4a17d72bca8a8",
+      "etag": "7fcc8bd0be2c89c70cb8a488d2fa7d59",
       "modified": "",
       "errors": 0,
       "alerted": false
