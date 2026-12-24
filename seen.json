@@ -2024,7 +2024,10 @@
     "https://giaoducthoidai.vn/giao-duc-mui-nhon-tphcm-tu-thanh-tich-olympic-den-khat-vong-phat-trien-nhan-tai-post803972.html": 1798070502.9920511,
     "https://dantri.com.vn/giao-duc/nha-xuat-ban-giao-duc-bat-ngo-rut-y-dinh-chi-ban-sgk-qua-truong-hoc-20261224065015695.htm": 1798071368.122,
     "https://dantri.com.vn/giao-duc/nu-sinh-lop-9-nhan-huan-chuong-lao-dong-hang-ba-20261222225435879.htm": 1798072283.168272,
-    "https://giaoducthoidai.vn/bo-gddt-tong-ket-cong-tac-nam-2026-trien-khai-nhiem-vu-nam-2027-cua-nganh-gd-post804011.html": 1798073162.6900723
+    "https://giaoducthoidai.vn/bo-gddt-tong-ket-cong-tac-nam-2026-trien-khai-nhiem-vu-nam-2027-cua-nganh-gd-post804011.html": 1798073162.6900723,
+    "https://dantri.com.vn/giao-duc/tam-su-cua-co-giao-quan-chan-giu-am-cho-tre-ngay-gia-ret-5-6-do-c-20261224070717930.htm": 1798074960.9946914,
+    "https://tienphong.vn/thanh-doan-bac-ninh-cham-lo-bao-ve-va-chap-canh-uoc-mo-cho-thieu-nhi-post1905792.tpo": 1798074960.9946914,
+    "https://tienphong.vn/nhung-chiec-la-yeu-thuong-nang-buoc-uoc-mo-tre-tho-post1905791.tpo": 1798074960.9946914
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2046,25 +2049,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425476741625856\"",
+      "etag": "W/\"134425484928775493\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"50e1bd9a3d93dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 00:27:48 GMT",
+      "etag": "\"baa2998d4093dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 00:48:55 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7f56da8a8940b1019304004a01257087",
+      "etag": "16bfb41b5b7822ac1eb4d1efb36e7c45",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1e6ae9542f95d972380ce6e9d21c396e",
+      "etag": "b573e4762f343a546d472f8d30bf676e",
       "modified": "",
       "errors": 0,
       "alerted": false
