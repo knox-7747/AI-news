@@ -2028,7 +2028,8 @@
     "https://dantri.com.vn/giao-duc/tam-su-cua-co-giao-quan-chan-giu-am-cho-tre-ngay-gia-ret-5-6-do-c-20261224070717930.htm": 1798074960.9946914,
     "https://tienphong.vn/thanh-doan-bac-ninh-cham-lo-bao-ve-va-chap-canh-uoc-mo-cho-thieu-nhi-post1905792.tpo": 1798074960.9946914,
     "https://tienphong.vn/nhung-chiec-la-yeu-thuong-nang-buoc-uoc-mo-tre-tho-post1905791.tpo": 1798074960.9946914,
-    "https://dantri.com.vn/giao-duc/gioi-ly-thuyet-thieu-thuc-te-sinh-vien-bi-doanh-nghiep-loai-thang-20261223085015806.htm": 1798075880.5410535
+    "https://dantri.com.vn/giao-duc/gioi-ly-thuyet-thieu-thuc-te-sinh-vien-bi-doanh-nghiep-loai-thang-20261223085015806.htm": 1798075880.5410535,
+    "https://vietnamnet.vn/lop-hoc-dac-biet-tren-dao-tien-tieu-1-thay-giao-3-hoc-sinh-2587754.html": 1798076761.917936
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2050,30 +2051,30 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425494361400882\"",
+      "etag": "W/\"134425502500517911\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"52abf55c4593dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 01:23:21 GMT",
+      "etag": "\"b95496754793dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 01:38:21 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "182d7a2f97f4949dc051d022bfb76331",
+      "etag": "1d2e2cfce036d4f4c2473cbb32f12bf9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ac858c009aa45f846a90c63ea2f496ca",
+      "etag": "4761c1b483c64d04ad1a43af780eba94",
       "modified": "",
       "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798055174.8254437
+  "last_idle_notify": 1798076772.7715874
 }
