@@ -2103,7 +2103,10 @@
     "https://dantri.com.vn/giao-duc/hoc-sinh-da-nang-duoc-nghi-tet-nguyen-dan-10-ngay-20261224142111450.htm": 1798101078.4439461,
     "https://giaoducthoidai.vn/thay-tro-phia-dong-dak-lak-tang-toc-on-tap-cuoi-hoc-ky-i-post804067.html": 1798101078.4439461,
     "https://giaoducthoidai.vn/trien-khai-nhiem-vu-nam-2026-dau-an-nganh-giao-duc-va-yeu-cau-tu-thuc-tien-post804072.html": 1798101078.4439461,
-    "https://dantri.com.vn/giao-duc/tphcm-du-kien-thi-lop-10-vao-hai-ngay-dau-thang-62027-20261224144102183.htm": 1798101095.2243266
+    "https://dantri.com.vn/giao-duc/tphcm-du-kien-thi-lop-10-vao-hai-ngay-dau-thang-62027-20261224144102183.htm": 1798101095.2243266,
+    "https://tuoitre.vn/cac-dia-phuong-da-tuyen-dung-hon-16000-giao-vien-mam-non-pho-thong-cong-lap-100261224135622409.htm": 1798101961.971383,
+    "https://vietnamnet.vn/ca-si-hay-ca-sy-tu-nao-dung-chinh-ta-tieng-viet-2586497.html": 1798101961.971383,
+    "https://giaoducthoidai.vn/ket-qua-cua-nganh-giao-duc-gop-phan-vao-thanh-tuu-chung-cua-dat-nuoc-post804075.html": 1798101961.971383
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2125,7 +2128,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425746514481342\"",
+      "etag": "W/\"134425755082671211\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2137,13 +2140,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e2c0890c43ea43f372346eec09aab683",
+      "etag": "65d33807c2658e62b0246b0ba4b13e88",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "658b44299f07cb5de21020a888c4c7e8",
+      "etag": "9b715c1b6a1d19e7d6330d0fa872f43c",
       "modified": "",
       "errors": 0,
       "alerted": false
