@@ -2067,7 +2067,8 @@
     "https://thanhnien.vn/truong-dh-y-duoc-can-tho-tuyen-sinh-2027-bang-cac-phuong-thuc-nao-185261224110852756.htm": 1798088514.8241906,
     "https://giaoducthoidai.vn/188-hoc-sinh-thpt-can-tho-xuat-quan-tham-gia-ky-thi-chon-hsg-quoc-gia-post804053.html": 1798089363.8263464,
     "https://giaoducthoidai.vn/thanh-hoa-ly-giai-viec-giao-vien-hang-iii-chua-duoc-bo-nhiem-len-hang-ii-post804066.html": 1798089363.8263464,
-    "https://thanhnien.vn/tong-lanh-su-hungary-luu-y-thi-sinh-viet-nam-ve-hoc-bong-stipendium-hungaricum-185261224105945978.htm": 1798091158.03466
+    "https://thanhnien.vn/tong-lanh-su-hungary-luu-y-thi-sinh-viet-nam-ve-hoc-bong-stipendium-hungaricum-185261224105945978.htm": 1798091158.03466,
+    "https://thanhnien.vn/su-dung-ai-trong-hoc-tap-lam-sao-de-khong-danh-mat-tu-duy-phan-bien-185261223215022953.htm": 1798091786.9577026
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2089,25 +2090,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134425646970243743\"",
+      "etag": "W/\"134425653734910003\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"74e02f616393dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 04:58:13 GMT",
+      "etag": "\"d511a1e66693dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 05:23:25 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0e7c471a3f14ff4573f8bc9ac0d64aa1",
+      "etag": "746b8415cca7af099dd58cc89b822885",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5e596d943135170c9f3a8bc36c72e022",
+      "etag": "73b3f93190c4b5426703d2a931ee61a4",
       "modified": "",
       "errors": 0,
       "alerted": false
