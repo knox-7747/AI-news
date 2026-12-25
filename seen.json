@@ -2179,14 +2179,14 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426358382622000\"",
+      "etag": "W/\"134426367026448636\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7879c7ffc94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 01:12:24 GMT",
+      "etag": "\"d58c6018f94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 01:27:24 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -2197,7 +2197,7 @@
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c3ca3b273b67a41c2411194830915dde",
+      "etag": "3042407996b46b43230c70c6e58997de",
       "modified": "",
       "errors": 0,
       "alerted": false
