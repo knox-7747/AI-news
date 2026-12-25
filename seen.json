@@ -2185,7 +2185,8 @@
     "https://vnexpress.net/truong-o-tp-hcm-cho-nghi-tet-16-ngay-5160118.html": 1798177560.0486426,
     "https://vietnamnet.vn/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-2588486.html": 1798177573.6101568,
     "https://thanhnien.vn/tuyen-sinh-lop-10-tphcm-nam-2027-nhung-truong-nao-co-the-khong-to-chuc-thi-185261225122103086.htm": 1798177573.6101568,
-    "https://tuoitre.vn/them-nhieu-dia-phuong-cong-bo-mon-thi-thu-ba-vao-lop-10-100261225101810039.htm": 1798177573.6101568
+    "https://tuoitre.vn/them-nhieu-dia-phuong-cong-bo-mon-thi-thu-ba-vao-lop-10-100261225101810039.htm": 1798177573.6101568,
+    "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm": 1798177881.37768
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2207,25 +2208,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426511343824018\"",
+      "etag": "W/\"134426513515433736\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e891c4702c94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 04:57:28 GMT",
+      "etag": "\"68379d9d3194dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 05:34:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "5d6c7238f7bc390d0a84d20dedeb97f3",
+      "etag": "46e8ba05be0c720d46af2c767741628f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "12f47c8f26b34b85e4e8acfdfe604e27",
+      "etag": "4881547ea820b0b78d3a39dcbe6386a7",
       "modified": "",
       "errors": 0,
       "alerted": false
