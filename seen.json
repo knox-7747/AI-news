@@ -2175,7 +2175,10 @@
     "https://giaoducthoidai.vn/bo-gddt-cong-bo-10-ket-qua-noi-bat-cua-nganh-giao-duc-trong-nam-2026-post804164.html": 1798169483.7271764,
     "https://vietnamnet.vn/gian-lan-thi-cu-o-tuyen-quang-va-ky-thi-lai-chua-tung-co-tien-le-2585333.html": 1798171301.4948661,
     "https://tienphong.vn/davipharm-cung-sinh-vien-hutech-lan-toa-thong-diep-dong-hanh-cung-nguoi-than-cai-thuoc-la-post1906206.tpo": 1798171301.4948661,
-    "https://thanhnien.vn/co-nen-bat-dau-chuan-bi-thi-danh-gia-nang-luc-tu-lop-11-185261225100242485.htm": 1798171315.6426795
+    "https://thanhnien.vn/co-nen-bat-dau-chuan-bi-thi-danh-gia-nang-luc-tu-lop-11-185261225100242485.htm": 1798171315.6426795,
+    "https://dantri.com.vn/giao-duc/mot-truong-cong-lap-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-20261225105748614.htm": 1798173081.515163,
+    "https://dantri.com.vn/giao-duc/truong-hoc-cu-nguoi-ghi-hinh-o-to-vi-pham-giao-thong-chuyen-canh-sat-xu-ly-20261224200921266.htm": 1798173081.515163,
+    "https://thanhnien.vn/hai-phong-cong-bo-mon-thi-thu-3-vao-lop-10-185261225105500107.htm": 1798173093.4293962
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2197,25 +2200,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426457296599369\"",
+      "etag": "W/\"134426466672582185\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f9b67eda2094dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 03:34:31 GMT",
+      "etag": "\"817e3eb2594dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 04:04:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8f999576c7d7afcaa8ef91b30a48fb4a",
+      "etag": "1fb517d485e2f5547f0bab6d0ba873ac",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0e732e903100f1a15747c602d10a3d68",
+      "etag": "75f51acc51db6187906c64fd3540d6fa",
       "modified": "",
       "errors": 0,
       "alerted": false
