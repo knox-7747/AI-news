@@ -2211,7 +2211,9 @@
     "https://vietnamnet.vn/5-doi-ghi-dau-an-tai-chung-ket-hackathon-erp-tren-nen-tang-1c-2588569.html": 1798190165.508647,
     "https://vietnamnet.vn/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-nam-2026-2588567.html": 1798190176.0338383,
     "https://vietnamnet.vn/3-nhom-truong-cong-lap-o-tphcm-du-kien-xet-tuyen-lop-10-nam-2027-2588570.html": 1798190176.0338383,
-    "https://tuoitre.vn/bo-gd-dt-cong-bo-10-ket-qua-noi-bat-cua-nganh-giao-duc-trong-nam-2026-100261225144943014.htm": 1798191086.6707091
+    "https://tuoitre.vn/bo-gd-dt-cong-bo-10-ket-qua-noi-bat-cua-nganh-giao-duc-trong-nam-2026-100261225144943014.htm": 1798191086.6707091,
+    "https://vnexpress.net/tra-lai-san-choi-khoa-hoc-ky-thuat-cho-hoc-sinh-pho-thong-5160207.html": 1798191960.2147176,
+    "https://vnexpress.net/truong-dai-hoc-su-pham-ky-thuat-gianh-giai-nhat-sinh-vien-the-he-moi-2026-5160201.html": 1798191960.2147176
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2233,25 +2235,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426646014749968\"",
+      "etag": "W/\"134426654943791390\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f6f827b5194dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 09:19:29 GMT",
+      "etag": "\"84f0dca85194dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 09:23:53 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9e80a3312eadfec973df51848d55b792",
+      "etag": "818aa410dc79e9506ce574827d066ee7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8ab50631d9cb85cb6ce6683f7ea69be7",
+      "etag": "3da43c6d1c5e0482ed2350f75761355d",
       "modified": "",
       "errors": 0,
       "alerted": false
