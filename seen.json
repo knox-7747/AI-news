@@ -2157,7 +2157,8 @@
     "https://dantri.com.vn/giao-duc/chu-dong-de-xuat-chinh-sach-tien-luong-giao-vien-theo-luat-nha-giao-20261224232517632.htm": 1798158678.5421898,
     "https://tuoitre.vn/hoc-sinh-lop-9-tang-manh-tphcm-mo-rong-xet-tuyen-lop-10-de-giam-ap-luc-thi-cu-10026122506433805.htm": 1798159578.5032883,
     "https://tienphong.vn/quy-toyota-viet-nam-nhin-lai-20-nam-ben-bi-hanh-trinh-vi-cong-dong-post1905552.tpo": 1798160498.572233,
-    "https://dantri.com.vn/giao-duc/ong-bo-4-con-viet-phan-mem-tri-tre-me-tivi-dien-thoai-tang-mien-phi-20261224232240545.htm": 1798162280.097717
+    "https://dantri.com.vn/giao-duc/ong-bo-4-con-viet-phan-mem-tri-tre-me-tivi-dien-thoai-tang-mien-phi-20261224232240545.htm": 1798162280.097717,
+    "https://vnexpress.net/ca-nuoc-giam-140-truong-cao-dang-trung-cap-sau-sap-nhap-5159544.html": 1798164106.764083
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2179,30 +2180,30 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426367026448636\"",
+      "etag": "W/\"134426376553147898\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d58c6018f94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 01:27:24 GMT",
+      "etag": "\"45caf9301194dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 01:42:24 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f7194949db7cb8a70b530d75e8c15c44",
+      "etag": "1932a7e43081decdba1e8f03990776fa",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3042407996b46b43230c70c6e58997de",
+      "etag": "8a847ed6dd2e4501f9094ccb50340f44",
       "modified": "",
       "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798142501.3521807
+  "last_idle_notify": 1798164117.5599775
 }
