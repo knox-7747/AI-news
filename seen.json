@@ -2237,7 +2237,8 @@
     "https://thanhnien.vn/gan-den-han-cuoi-truong-nao-da-cong-bo-phuong-thuc-xet-tuyen-dh-2027-185261218124513453.htm": 1798209979.740015,
     "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html": 1798221698.702789,
     "https://vietnamnet.vn/phu-tang-la-ten-goi-chi-dat-nuoc-nao-2588599.html": 1798236962.68734,
-    "https://vietnamnet.vn/nu-sinh-ha-noi-trung-tuyen-som-vao-truong-ivy-league-2588338.html": 1798237886.5018575
+    "https://vietnamnet.vn/nu-sinh-ha-noi-trung-tuyen-som-vao-truong-ivy-league-2588338.html": 1798237886.5018575,
+    "https://thanhnien.vn/doa-cho-tre-so-he-luy-cua-giao-duc-lam-content-185261225212246687.htm": 1798238759.1485908
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2259,25 +2260,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427114690586250\"",
+      "etag": "W/\"134427123626110117\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"9c6d816bc94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 22:05:44 GMT",
+      "etag": "\"bb36ddf8b894dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 21:43:26 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "51fa54184045180dcc35bc040c5650b8",
+      "etag": "3aafb5a47cf43c312ff43321ac693a31",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e4d8b0e4ff8eedeb049b929e27563832",
+      "etag": "73fb5b0c9cfc63a173b5859fecce1acd",
       "modified": "",
       "errors": 0,
       "alerted": false
