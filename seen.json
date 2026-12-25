@@ -2239,7 +2239,8 @@
     "https://vietnamnet.vn/phu-tang-la-ten-goi-chi-dat-nuoc-nao-2588599.html": 1798236962.68734,
     "https://vietnamnet.vn/nu-sinh-ha-noi-trung-tuyen-som-vao-truong-ivy-league-2588338.html": 1798237886.5018575,
     "https://thanhnien.vn/doa-cho-tre-so-he-luy-cua-giao-duc-lam-content-185261225212246687.htm": 1798238759.1485908,
-    "https://thanhnien.vn/thay-giao-truyen-cam-hung-sang-tao-tu-nhung-gio-hoc-hoa-185261225212637237.htm": 1798239699.9318554
+    "https://thanhnien.vn/thay-giao-truyen-cam-hung-sang-tao-tu-nhung-gio-hoc-hoa-185261225212637237.htm": 1798239699.9318554,
+    "https://vietnamnet.vn/giao-su-dung-chieu-dac-biet-phat-hien-120-sinh-vien-gian-lan-bang-ai-2588490.html": 1798241490.8401754
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2261,25 +2262,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427141373041021\"",
+      "etag": "W/\"134427149883653550\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"67614d61c294dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 22:50:46 GMT",
+      "etag": "\"9e2f7ea9c794dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 23:28:35 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "39124709c9b833c2db701bd23b258b17",
+      "etag": "4130feead97f616b79729171417f4676",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5b7a98151317a97e933c02419cc3792c",
+      "etag": "9f8545f4bfb0be97c272f18a6e900376",
       "modified": "",
       "errors": 0,
       "alerted": false
