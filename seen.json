@@ -2229,7 +2229,9 @@
     "https://dantri.com.vn/giao-duc/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-nam-2026-20261225170143743.htm": 1798195573.7801774,
     "https://vietnamnet.vn/ban-giao-truong-trung-cap-nghe-van-ninh-ve-bo-cong-an-2588571.html": 1798196498.376763,
     "https://tienphong.vn/hoa-hau-ha-truc-linh-thay-doi-cach-quan-ly-tien-post1906314.tpo": 1798196498.376763,
-    "https://thanhnien.vn/truong-dh-tai-chinh-marketing-du-kien-mo-5-nganh-moi-8-dot-thi-v-sat-185261225172323407.htm": 1798196512.1800911
+    "https://thanhnien.vn/truong-dh-tai-chinh-marketing-du-kien-mo-5-nganh-moi-8-dot-thi-v-sat-185261225172323407.htm": 1798196512.1800911,
+    "https://dantri.com.vn/giao-duc/truong-dh-tai-chinh-marketing-du-kien-tuyen-9700-chi-tieu-diem-san-tu-16-20261225173947150.htm": 1798197379.8386807,
+    "https://tuoitre.vn/truong-dai-hoc-tai-chinh-marketing-tuyen-9700-chi-tieu-nam-2027-mo-5-nganh-moi-100261225171455863.htm": 1798197379.8386807
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2251,25 +2253,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426701008463950\"",
+      "etag": "W/\"134426708905306868\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e6181855b94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 10:34:28 GMT",
+      "etag": "\"76d5673c5e94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 10:53:55 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1f9aa26147d797bbb7ca379e2068f82d",
+      "etag": "0c864c94d8cdee7da762faccf235359c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "eb33e6c0af07bf7fdbdc2ad5c6efcd10",
+      "etag": "7362f7abd1c3a7d24542905af6fc5343",
       "modified": "",
       "errors": 0,
       "alerted": false
