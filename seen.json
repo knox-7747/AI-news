@@ -2186,7 +2186,10 @@
     "https://vietnamnet.vn/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-2588486.html": 1798177573.6101568,
     "https://thanhnien.vn/tuyen-sinh-lop-10-tphcm-nam-2027-nhung-truong-nao-co-the-khong-to-chuc-thi-185261225122103086.htm": 1798177573.6101568,
     "https://tuoitre.vn/them-nhieu-dia-phuong-cong-bo-mon-thi-thu-ba-vao-lop-10-100261225101810039.htm": 1798177573.6101568,
-    "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm": 1798177881.37768
+    "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm": 1798177881.37768,
+    "https://tuoitre.vn/dh-bach-khoa-da-nang-co-44-nganh-xet-hoc-bong-stem-cao-nhat-55-trieu-dong-thang-100261225112632947.htm": 1798180277.8936002,
+    "https://tuoitre.vn/vu-phat-nham-hai-de-van-o-tphcm-truong-de-xuat-khong-kiem-tra-lai-353-hoc-sinh-lop-6-100261225115759049.htm": 1798180277.8936002,
+    "https://tienphong.vn/pho-thu-tuong-le-tien-chau-yeu-cau-danh-gia-hieu-qua-boi-duong-hoc-sinh-gioi-post1905893.tpo": 1798180277.8936002
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2208,25 +2211,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426529058473563\"",
+      "etag": "W/\"134426538548353907\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e3d5b3503494dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 05:53:50 GMT",
+      "etag": "\"2c66c5eb3694dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 06:12:29 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2ea9b66b17559bea731ad65fe77b8440",
+      "etag": "2e931e580de0843b9238857e86cacbf5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ebfc3a43af4e6803e04e50969153a65b",
+      "etag": "3a7e36a61639d1c9a83e101270eebe78",
       "modified": "",
       "errors": 0,
       "alerted": false
