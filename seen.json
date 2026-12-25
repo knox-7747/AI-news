@@ -2204,7 +2204,8 @@
     "https://tuoitre.vn/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-10026122515020702.htm": 1798187501.694085,
     "https://giaoducthoidai.vn/quang-ninh-cong-bo-mon-thi-thu-ba-vao-lop-10-nam-hoc-2027-2028-post804148.html": 1798187501.694085,
     "https://dantri.com.vn/giao-duc/nha-truong-phai-day-hoc-sinh-cach-xu-ly-khi-bi-de-doa-doi-tien-20261225144807334.htm": 1798187501.694085,
-    "https://tuoitre.vn/hoc-vien-bao-chi-va-tuyen-truyen-duy-tri-xet-hoc-ba-quy-doi-ielts-60-bang-9-diem-100261225123528144.htm": 1798187501.694085
+    "https://tuoitre.vn/hoc-vien-bao-chi-va-tuyen-truyen-duy-tri-xet-hoc-ba-quy-doi-ielts-60-bang-9-diem-100261225123528144.htm": 1798187501.694085,
+    "https://thanhnien.vn/sau-khi-biet-ket-qua-thang-hang-giao-vien-can-luu-ygi-185261225151942246.htm": 1798188386.4620569
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2226,25 +2227,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426610350415222\"",
+      "etag": "W/\"134426619463557360\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1e44d914694dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 08:04:29 GMT",
+      "etag": "\"60391c5f4b94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 08:38:53 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "317e5e343a65eb9c1942adec15855253",
+      "etag": "531f3f7cfd1c9541ca458cabebc4aafd",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "94a0cc097d91eba77b26324fd788d003",
+      "etag": "6a04721156f25959e8ce1ed0b99d11b8",
       "modified": "",
       "errors": 0,
       "alerted": false
