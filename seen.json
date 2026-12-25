@@ -2234,7 +2234,8 @@
     "https://tuoitre.vn/truong-dai-hoc-tai-chinh-marketing-tuyen-9700-chi-tieu-nam-2027-mo-5-nganh-moi-100261225171455863.htm": 1798197379.8386807,
     "https://vietnamnet.vn/hoc-vien-ngan-hang-bo-xet-tuyen-hoc-ba-doc-lap-2588612.html": 1798204574.4781952,
     "https://vnexpress.net/vi-sao-han-chot-duoc-goi-la-deadline-5160116.html": 1798205479.6830535,
-    "https://thanhnien.vn/gan-den-han-cuoi-truong-nao-da-cong-bo-phuong-thuc-xet-tuyen-dh-2027-185261218124513453.htm": 1798209979.740015
+    "https://thanhnien.vn/gan-den-han-cuoi-truong-nao-da-cong-bo-phuong-thuc-xet-tuyen-dh-2027-185261218124513453.htm": 1798209979.740015,
+    "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html": 1798221698.702789
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2256,25 +2257,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426942994984883\"",
+      "etag": "W/\"134426952499249182\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8bedbc329394dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 17:13:02 GMT",
+      "etag": "\"99714bd49694dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 17:39:01 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d34b221c1ed42a3d89f0e327d2ef9b3a",
+      "etag": "c066c16aa30a21ea574a1e8cadb0a5cb",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7c1ce4c3a134f46ab3de2e6d71815a1e",
+      "etag": "7dc7095ab9316b9f60aa029223d14bd0",
       "modified": "",
       "errors": 0,
       "alerted": false
