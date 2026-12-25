@@ -2156,7 +2156,8 @@
     "https://dantri.com.vn/giao-duc/hang-loat-tinh-thanh-cong-bo-tuyen-sinh-lop-10-nam-2027-20261225062409199.htm": 1798156916.1968913,
     "https://dantri.com.vn/giao-duc/chu-dong-de-xuat-chinh-sach-tien-luong-giao-vien-theo-luat-nha-giao-20261224232517632.htm": 1798158678.5421898,
     "https://tuoitre.vn/hoc-sinh-lop-9-tang-manh-tphcm-mo-rong-xet-tuyen-lop-10-de-giam-ap-luc-thi-cu-10026122506433805.htm": 1798159578.5032883,
-    "https://tienphong.vn/quy-toyota-viet-nam-nhin-lai-20-nam-ben-bi-hanh-trinh-vi-cong-dong-post1905552.tpo": 1798160498.572233
+    "https://tienphong.vn/quy-toyota-viet-nam-nhin-lai-20-nam-ben-bi-hanh-trinh-vi-cong-dong-post1905552.tpo": 1798160498.572233,
+    "https://dantri.com.vn/giao-duc/ong-bo-4-con-viet-phan-mem-tri-tre-me-tivi-dien-thoai-tang-mien-phi-20261224232240545.htm": 1798162280.097717
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2178,25 +2179,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426349016164519\"",
+      "etag": "W/\"134426358382622000\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"29af4c894dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 00:38:44 GMT",
+      "etag": "\"7879c7ffc94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 01:12:24 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3d3356c77a6d27e61f7eaabe619b818d",
+      "etag": "f7194949db7cb8a70b530d75e8c15c44",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1f1e74793908caa30c57f9cc951efbbf",
+      "etag": "c3ca3b273b67a41c2411194830915dde",
       "modified": "",
       "errors": 0,
       "alerted": false
