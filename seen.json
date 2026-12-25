@@ -2189,7 +2189,8 @@
     "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm": 1798177881.37768,
     "https://tuoitre.vn/dh-bach-khoa-da-nang-co-44-nganh-xet-hoc-bong-stem-cao-nhat-55-trieu-dong-thang-100261225112632947.htm": 1798180277.8936002,
     "https://tuoitre.vn/vu-phat-nham-hai-de-van-o-tphcm-truong-de-xuat-khong-kiem-tra-lai-353-hoc-sinh-lop-6-100261225115759049.htm": 1798180277.8936002,
-    "https://tienphong.vn/pho-thu-tuong-le-tien-chau-yeu-cau-danh-gia-hieu-qua-boi-duong-hoc-sinh-gioi-post1905893.tpo": 1798180277.8936002
+    "https://tienphong.vn/pho-thu-tuong-le-tien-chau-yeu-cau-danh-gia-hieu-qua-boi-duong-hoc-sinh-gioi-post1905893.tpo": 1798180277.8936002,
+    "https://thanhnien.vn/hoc-sinh-lam-dong-nghi-tet-nguyen-dan-2027-lien-tuc-10-ngay-185261225133107471.htm": 1798182095.609121
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2211,25 +2212,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426546975434859\"",
+      "etag": "W/\"134426556470115860\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2c66c5eb3694dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 06:12:29 GMT",
+      "etag": "\"56686143994dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 06:27:29 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "032f80e29f02ee2066237ce7437daac7",
+      "etag": "7c6f38cc7ec08638c7d0ab3211d82e22",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "091518128c03b07a285c52b5ed088edb",
+      "etag": "6f31625cd001e813cbd1744166656ffb",
       "modified": "",
       "errors": 0,
       "alerted": false
