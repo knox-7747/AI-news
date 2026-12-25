@@ -2179,7 +2179,8 @@
     "https://dantri.com.vn/giao-duc/mot-truong-cong-lap-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-20261225105748614.htm": 1798173081.515163,
     "https://dantri.com.vn/giao-duc/truong-hoc-cu-nguoi-ghi-hinh-o-to-vi-pham-giao-thong-chuyen-canh-sat-xu-ly-20261224200921266.htm": 1798173081.515163,
     "https://thanhnien.vn/hai-phong-cong-bo-mon-thi-thu-3-vao-lop-10-185261225105500107.htm": 1798173093.4293962,
-    "https://tuoitre.vn/hoc-sinh-truong-tieu-hoc-thcs-nguyen-van-bua-tphcm-duoc-nghi-tet-16-ngay-mung-10-di-hoc-lai-100261225104351018.htm": 1798173985.996017
+    "https://tuoitre.vn/hoc-sinh-truong-tieu-hoc-thcs-nguyen-van-bua-tphcm-duoc-nghi-tet-16-ngay-mung-10-di-hoc-lai-100261225104351018.htm": 1798173985.996017,
+    "https://dantri.com.vn/giao-duc/hai-phong-cong-bo-mon-thi-thu-ba-vao-lop-10-20261225113040583.htm": 1798175777.5410326
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2201,25 +2202,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426484266200450\"",
+      "etag": "W/\"134426492751503678\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"58f0fa3b2994dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 04:34:31 GMT",
+      "etag": "\"e891c4702c94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 04:57:28 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "476df030a3f6261e97484a2e81995679",
+      "etag": "b8bc522cdb902386a0e06793cdca2dc5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "dee81a706bb0449974dceab17b962773",
+      "etag": "306941db0e3ed98096f50333195c9d10",
       "modified": "",
       "errors": 0,
       "alerted": false
