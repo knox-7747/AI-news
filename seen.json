@@ -2224,7 +2224,9 @@
     "https://tuoitre.vn/truong-trung-cap-nghe-van-ninh-tinh-khanh-hoa-duoc-ban-giao-ve-bo-cong-an-100261225162620912.htm": 1798194680.3527832,
     "https://tuoitre.vn/chuan-co-so-giao-duc-dai-hoc-moi-giu-6-tieu-chuan-nhung-giam-tieu-chi-100261225154136558.htm": 1798194680.3527832,
     "https://vietnamnet.vn/mot-dai-hoc-li-xi-moi-sinh-vien-100-000-dong-dip-tet-2588584.html": 1798194680.3527832,
-    "https://tuoitre.vn/vi-sao-truong-con-chi-tieu-thang-hang-nhung-giao-vien-tphcm-van-khong-trung-tuyen-100261225161321543.htm": 1798194691.931486
+    "https://tuoitre.vn/vi-sao-truong-con-chi-tieu-thang-hang-nhung-giao-vien-tphcm-van-khong-trung-tuyen-100261225161321543.htm": 1798194691.931486,
+    "https://giaoducthoidai.vn/dau-an-nghi-quyet-71-va-buoc-chuyen-minh-cua-giao-duc-ca-mau-post804214.html": 1798195559.7243123,
+    "https://dantri.com.vn/giao-duc/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-nam-2026-20261225170143743.htm": 1798195573.7801774
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2246,25 +2248,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426682078371131\"",
+      "etag": "W/\"134426690906354798\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7fe48b755894dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 10:12:34 GMT",
+      "etag": "\"c87536b5a94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 10:23:54 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "29a2029ff1c09655516f9c80d6700ec9",
+      "etag": "c88d97e69027b6d36437e13fb4298eb7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "dd55d84763f5ee6c9672adb9cfc90ecf",
+      "etag": "10ba97d07b167e92a515d070d0feac27",
       "modified": "",
       "errors": 0,
       "alerted": false
