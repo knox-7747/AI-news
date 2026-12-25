@@ -2167,7 +2167,10 @@
     "https://tuoitre.vn/truong-dai-hoc-cong-lap-thu-hai-tai-tphcm-cong-bo-phuong-thuc-xet-tuyen-nam-2027-100261225090535828.htm": 1798165894.0367002,
     "https://thanhnien.vn/quy-dinh-moi-bo-nhiem-gs-pgs-tu-quan-ly-nhan-su-den-quan-tri-hoc-thuat-18526122509372276.htm": 1798166769.4400883,
     "https://dantri.com.vn/giao-duc/vi-sao-dai-hoc-su-pham-hue-thao-bo-hon-100m-tuong-rao-mat-tien-20261224222118962.htm": 1798166769.4400883,
-    "https://tienphong.vn/10-hoc-sinh-nhap-vien-sau-khi-an-day-ky-ninh-theo-video-tren-tiktok-post1906113.tpo": 1798167700.7103117
+    "https://tienphong.vn/10-hoc-sinh-nhap-vien-sau-khi-an-day-ky-ninh-theo-video-tren-tiktok-post1906113.tpo": 1798167700.7103117,
+    "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-khanh-hoa-keo-dai-13-ngay-185261225093813638.htm": 1798168558.8992953,
+    "https://thanhnien.vn/mot-truong-cong-lap-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-18526122407190912.htm": 1798168558.8992953,
+    "https://tienphong.vn/sinh-ton-giua-lan-song-cat-giam-nhan-su-dip-can-tet-post1906151.tpo": 1798168558.8992953
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2189,25 +2192,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426412209792386\"",
+      "etag": "W/\"134426420580962471\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c23379911a94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 02:49:32 GMT",
+      "etag": "\"fb4e9aae1094dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 01:38:46 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3d1ba35fe69e8b756327238d69a251e8",
+      "etag": "d3573d03089b2d9284cc6064ed1d96f9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "cf26dde1373ec688d316d4c5cf72be76",
+      "etag": "e4dcdf7fbd13d104aba8bea2335c0cd9",
       "modified": "",
       "errors": 0,
       "alerted": false
