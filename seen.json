@@ -2170,7 +2170,9 @@
     "https://tienphong.vn/10-hoc-sinh-nhap-vien-sau-khi-an-day-ky-ninh-theo-video-tren-tiktok-post1906113.tpo": 1798167700.7103117,
     "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-khanh-hoa-keo-dai-13-ngay-185261225093813638.htm": 1798168558.8992953,
     "https://thanhnien.vn/mot-truong-cong-lap-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-18526122407190912.htm": 1798168558.8992953,
-    "https://tienphong.vn/sinh-ton-giua-lan-song-cat-giam-nhan-su-dip-can-tet-post1906151.tpo": 1798168558.8992953
+    "https://tienphong.vn/sinh-ton-giua-lan-song-cat-giam-nhan-su-dip-can-tet-post1906151.tpo": 1798168558.8992953,
+    "https://vietnamnet.vn/co-giao-tu-choi-thoi-viec-sau-tranh-cai-ve-tien-mua-do-dung-lop-hoc-2588310.html": 1798169483.7271764,
+    "https://giaoducthoidai.vn/bo-gddt-cong-bo-10-ket-qua-noi-bat-cua-nganh-giao-duc-trong-nam-2026-post804164.html": 1798169483.7271764
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2192,25 +2194,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426420580962471\"",
+      "etag": "W/\"134426430648322372\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"fb4e9aae1094dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 01:38:46 GMT",
+      "etag": "\"30d129421d94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 03:08:47 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d3573d03089b2d9284cc6064ed1d96f9",
+      "etag": "6371a78f1576dd29190d50ad532b796f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e4dcdf7fbd13d104aba8bea2335c0cd9",
+      "etag": "20c11ea896dd68a6bb47e61ac19d068d",
       "modified": "",
       "errors": 0,
       "alerted": false
