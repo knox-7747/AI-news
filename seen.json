@@ -2153,7 +2153,8 @@
     "https://tienphong.vn/thi-tot-nghiep-thpt-2027-siet-quy-dinh-chong-gian-lan-post1906079.tpo": 1798153309.7740228,
     "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html": 1798155080.4037368,
     "https://dantri.com.vn/giao-duc/thi-lop-10-o-tphcm-10-nam-qua-mot-lan-bo-thi-doi-moi-cach-ra-de-20261224092451610.htm": 1798155093.5105214,
-    "https://dantri.com.vn/giao-duc/hang-loat-tinh-thanh-cong-bo-tuyen-sinh-lop-10-nam-2027-20261225062409199.htm": 1798156916.1968913
+    "https://dantri.com.vn/giao-duc/hang-loat-tinh-thanh-cong-bo-tuyen-sinh-lop-10-nam-2027-20261225062409199.htm": 1798156916.1968913,
+    "https://dantri.com.vn/giao-duc/chu-dong-de-xuat-chinh-sach-tien-luong-giao-vien-theo-luat-nha-giao-20261224232517632.htm": 1798158678.5421898
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2175,25 +2176,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426311892112586\"",
+      "etag": "W/\"134426322494674578\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3aca1c6c194dd1:0\"",
-      "modified": "Thu, 24 Dec 2026 23:49:32 GMT",
+      "etag": "\"7b498d84394dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 00:04:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b72529a357841816d3f2387327f11a96",
+      "etag": "84d01670e197774e50e72e8a68320284",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "934d75f50055f6dfe3f42dceb7450b3b",
+      "etag": "52b64139cf31d4f860b0d48eade47286",
       "modified": "",
       "errors": 0,
       "alerted": false
