@@ -2226,7 +2226,10 @@
     "https://vietnamnet.vn/mot-dai-hoc-li-xi-moi-sinh-vien-100-000-dong-dip-tet-2588584.html": 1798194680.3527832,
     "https://tuoitre.vn/vi-sao-truong-con-chi-tieu-thang-hang-nhung-giao-vien-tphcm-van-khong-trung-tuyen-100261225161321543.htm": 1798194691.931486,
     "https://giaoducthoidai.vn/dau-an-nghi-quyet-71-va-buoc-chuyen-minh-cua-giao-duc-ca-mau-post804214.html": 1798195559.7243123,
-    "https://dantri.com.vn/giao-duc/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-nam-2026-20261225170143743.htm": 1798195573.7801774
+    "https://dantri.com.vn/giao-duc/tphcm-cong-bo-ket-qua-xet-thang-hang-giao-vien-nam-2026-20261225170143743.htm": 1798195573.7801774,
+    "https://vietnamnet.vn/ban-giao-truong-trung-cap-nghe-van-ninh-ve-bo-cong-an-2588571.html": 1798196498.376763,
+    "https://tienphong.vn/hoa-hau-ha-truc-linh-thay-doi-cach-quan-ly-tien-post1906314.tpo": 1798196498.376763,
+    "https://thanhnien.vn/truong-dh-tai-chinh-marketing-du-kien-mo-5-nganh-moi-8-dot-thi-v-sat-185261225172323407.htm": 1798196512.1800911
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2248,25 +2251,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134426690906354798\"",
+      "etag": "W/\"134426701008463950\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c87536b5a94dd1:0\"",
-      "modified": "Fri, 25 Dec 2026 10:23:54 GMT",
+      "etag": "\"e6181855b94dd1:0\"",
+      "modified": "Fri, 25 Dec 2026 10:34:28 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c88d97e69027b6d36437e13fb4298eb7",
+      "etag": "1f9aa26147d797bbb7ca379e2068f82d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "10ba97d07b167e92a515d070d0feac27",
+      "etag": "eb33e6c0af07bf7fdbdc2ad5c6efcd10",
       "modified": "",
       "errors": 0,
       "alerted": false
