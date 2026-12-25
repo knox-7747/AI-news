@@ -2240,7 +2240,8 @@
     "https://vietnamnet.vn/nu-sinh-ha-noi-trung-tuyen-som-vao-truong-ivy-league-2588338.html": 1798237886.5018575,
     "https://thanhnien.vn/doa-cho-tre-so-he-luy-cua-giao-duc-lam-content-185261225212246687.htm": 1798238759.1485908,
     "https://thanhnien.vn/thay-giao-truyen-cam-hung-sang-tao-tu-nhung-gio-hoc-hoa-185261225212637237.htm": 1798239699.9318554,
-    "https://vietnamnet.vn/giao-su-dung-chieu-dac-biet-phat-hien-120-sinh-vien-gian-lan-bang-ai-2588490.html": 1798241490.8401754
+    "https://vietnamnet.vn/giao-su-dung-chieu-dac-biet-phat-hien-120-sinh-vien-gian-lan-bang-ai-2588490.html": 1798241490.8401754,
+    "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html": 1798242359.2273984
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2262,7 +2263,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427149883653550\"",
+      "etag": "W/\"134427159018220747\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2274,13 +2275,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4130feead97f616b79729171417f4676",
+      "etag": "a9419522eecc05f59c5986230e96fb70",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9f8545f4bfb0be97c272f18a6e900376",
+      "etag": "d68ee0f83284036b1d17160f31bcc652",
       "modified": "",
       "errors": 0,
       "alerted": false
