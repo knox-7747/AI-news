@@ -2623,7 +2623,10 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSEFmcExSaTJKekVRQ0hHZnl2dTc4dGFfWXpRRkcxUXJucjZheUJMV2dLMzJyUWZMcFJKeXo0Vk5TQWJQVGZrY1BQQ1hhaVMxdXZSM1RB": 1798307161.3594787,
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQUY2cDRHLXhXTWZrSlZic2Z4ckxTdWZKZGN4Unhfb1NfYlZmandqcFh3cUkzRUNjNHB1UTdlSUhFTjRvX2lMYkt5RGdEYXNzWDBGanNfYzBkaHpiUVN4SnpIcy16OVp0bWJDbFV4d2NvR0ptSWRJTUZTS2h2LXJFQkpQX3c2ZlFNR29pZDk0MlVoS0lRZDZXRm1UblpSb2ZoU2pObDVsX20zcC13dURMOWFTNExzeUY5NE5qV2FYNkdaekJZVGtJOXAwMkdUUExsUHc": 1798311700.7505186,
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkw4RUpPUkM2OG40MG1QZmU5ZzRVUjZQTW5hZW1YeXdKMXZTZTBLTnA3aXBiemxCNUpOUnZreExIczlZbnBfb1VCdXVOS2pNZkVvNmVYZ3kwdmJCX2RRSm4tZW5pYlE4R1ZUYTFqTnBHZDVVQmhiazdxU3c0NnNkQVB6cHFpS2s5VGpnTlBiQXpfSVpfc0YzbmZjbUMwUWs5NklCeVRfTThXNnVwRmc": 1798318899.3499763,
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QYnh1NkhKeTlRakx0dWt2VFdOQXV0d2toanBWUndINVB5YS1LZTJJbTZPSlJVUHU2dm9rN1AwNUR4d3VMV3Iwd1J6TWZfT3g1VV9mZTFPalNVdzI5UFBjek1CQlQ0T3E4cGtqU2d6dWp2dG9ta1Z3SGVn": 1798321371.8384674
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QYnh1NkhKeTlRakx0dWt2VFdOQXV0d2toanBWUndINVB5YS1LZTJJbTZPSlJVUHU2dm9rN1AwNUR4d3VMV3Iwd1J6TWZfT3g1VV9mZTFPalNVdzI5UFBjek1CQlQ0T3E4cGtqU2d6dWp2dG9ta1Z3SGVn": 1798321371.8384674,
+    "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeTRuVnlxb1JWTVRkNzViS2Q5LUVQMlctcUItR1Z1dGU2NTNOUDhIY085d1k1eW04SkZOQkRJMUstdXFRRkx5U1psSHktdlo4bk15SGxTT0dybUZubEZnNVJaR24zbEFSQ0pDMkdMRHljZ3IxVUpJX1BIQUM5Q2IzWm52UmdwZWE5YVlFM1puY3RXcm1IZ0phMElyNEdCZ0pQVVR5bGNaUTUzVGhEQnVmX1lqeGNpTWZ6c1VhYVFHODFtQS0yaWhud3d0RU5zQzk2cG1mZldtWVJUNC1IMnRRbVhjdjEzQ3RQcTZNc051c18yQU94X0YxUWN5d0RNSTNWRzNlTFhzdUJPdnZJSjE5U29PMA": 1798321560.4392657,
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zTXRXRVhmd2Y1RXJBUGxOajlUcjl4OVBTSC16Tzd0M1ctRHJTRk1SRHBMbXc2T29ScV9KQk8tOXljMnNJSkFUYUNLYnhLQldKbExkQTNkV3NPSVlWZC1WV3k3NHk2Yzg": 1798321560.4392657,
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN044bUxoVFNMcENoU0xSZm1xYjRhYjg3WnlrdnJjM2szLUNNNU0yV1VBWGVvbmhZdXpXcUpXZzBid19XV2dOZzg2R2x1aUVESFVwcjRmZXFnVE40Z0MtekF1dHlqbGo4bXNYdUlmS2QtOWJJbkdHSDI5Wk5lRWxvQ0dhY2p2ZDdXaTlCdjlsZGpoNjg1SnVPRU42SGxvanpXNHRJNmljS1hjS2pYdEVfcll2M2h6clVPNlE1UHdyQkQwTVA0eWE3bG1n": 1798321560.4392657
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2645,7 +2648,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427949658134291\"",
+      "etag": "W/\"134427950894853180\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2657,13 +2660,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8bce1138dbf62f7dda627c3611d3da28",
+      "etag": "b78a8c330e90bf5c91445f0128dd524d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "55f5baa65bdc81b2f3626f8c54b05fcf",
+      "etag": "e0c68e4e7095c14d89aa5837a3133e98",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2671,7 +2674,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 51,
+      "errors": 52,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
@@ -2695,7 +2698,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
