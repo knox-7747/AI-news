@@ -2619,25 +2619,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427554542079351\"",
+      "etag": "W/\"134427564822773454\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"a917c1432395dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 10:24:18 GMT",
+      "etag": "\"89df37192695dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 10:44:35 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e0333ac37191e1864d5cbeca5074fbf2",
+      "etag": "fa5620fcf6898522ce54445a43c97862",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a624a687cda8fbfe37d144245366304b",
+      "etag": "7e46467791eb59bef1a078f3d3351edb",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2645,7 +2645,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 6,
+      "errors": 7,
       "alerted": false
     },
     "https://ulis.vnu.edu.vn/feed/": {
