@@ -47,14 +47,22 @@ SOURCES = [
     ("Dân Trí", "https://dantri.com.vn/rss/giao-duc.rss"),
     ("Tiền Phong", "https://tienphong.vn/rss/giao-duc.rss"),
     ("Giáo Dục & Thời Đại", "https://giaoducthoidai.vn/rss/giao-duc.rss"),
-    ("ĐHQG Hà Nội (Google News)", "https://news.google.com/rss/search?q=site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
-    ("ĐHQG TP.HCM (Google News)", "https://news.google.com/rss/search?q=site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
+    # RSS trực tiếp của các trường ĐH
+    ("ĐH Công nghệ ĐHQG-HN", "https://uet.vnu.edu.vn/feed/"),
+    ("ĐH Ngoại ngữ ĐHQG-HN", "https://ulis.vnu.edu.vn/feed/"),
+    ("ĐH Kinh tế Quốc dân", "https://neu.edu.vn/feed/"),
+    ("Học viện BCVT (PTIT)", "https://ptit.edu.vn/feed/"),
+    # Google News RSS (trong 24h) phủ toàn khối ĐHQG & các ĐH top
+    ("ĐHQG Hà Nội (Toàn khối)", "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
+    ("ĐHQG TP.HCM (Toàn khối)", "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
+    ("Các ĐH Top Việt Nam", "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
 ]
 
 # Các trang web chính thức không có RSS (cần parse nhẹ)
 SPECIAL_SOURCES = [
     ("Khảo thí ĐHQG-HN", "https://khaothi.vnu.edu.vn/", "nextjs"),
     ("IQA ĐHQG-HN (HSA)", "https://iqa.vnu.edu.vn/tin-tuc/tin-tuc-hsa", "iqa"),
+    ("ĐH KHTN ĐHQG-HCM", "https://hcmus.edu.vn/wp-json/wp/v2/posts?per_page=10", "wpjson"),
 ]
 
 INCLUDE_KEYWORDS = [
@@ -288,6 +296,17 @@ def fetch_source_entries(source_name: str, url: str, state: dict, is_first_run: 
         return feedparser.parse(resp.content).entries
     if mode == "iqa":
         return _parse_iqa_entries(resp.text)
+    if mode == "wpjson":
+        return [
+            {
+                "title": p.get("title", {}).get("rendered", ""),
+                "link": p.get("link", ""),
+                "summary": p.get("excerpt", {}).get("rendered", ""),
+                "published": p.get("date", ""),
+            }
+            for p in resp.json()
+            if isinstance(p, dict) and p.get("link")
+        ]
 
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text, re.S)
     if not m:
