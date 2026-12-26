@@ -2244,7 +2244,8 @@
     "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html": 1798242359.2273984,
     "https://tuoitre.vn/hoc-vien-ngan-hang-bo-xet-diem-danh-gia-nang-luc-hsa-sat-act-100261225215855779.htm": 1798245108.3107948,
     "https://dantri.com.vn/giao-duc/bo-gddt-chinh-sua-sach-giao-khoa-khong-gay-qua-tai-xao-tron-20261225222754466.htm": 1798245970.926625,
-    "https://dantri.com.vn/giao-duc/yeu-cau-ban-hanh-quy-che-thi-tot-nghiep-thpt-2027-trong-thang-1-20261225093843503.htm": 1798245980.8190846
+    "https://dantri.com.vn/giao-duc/yeu-cau-ban-hanh-quy-che-thi-tot-nghiep-thpt-2027-trong-thang-1-20261225093843503.htm": 1798245980.8190846,
+    "https://thanhnien.vn/them-nhieu-noi-dung-xuyen-tac-trong-de-ngu-van-lop-12-gia-mao-o-dong-nai-185261226002036828.htm": 1798248682.2716477
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2266,25 +2267,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427213451381954\"",
+      "etag": "W/\"134427222040277998\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ac95f440d494dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 00:58:43 GMT",
+      "etag": "\"9dc3cab5d594dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 01:09:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2df99b95b21bf5e7ecabf1279243f584",
+      "etag": "7266627bbe25ac4e171b7da00d4748a1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ee785cc9b7e66b41eebad02ac4a18374",
+      "etag": "54773db70bf96fbd339e3601df6d39cc",
       "modified": "",
       "errors": 0,
       "alerted": false
