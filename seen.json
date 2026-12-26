@@ -2261,7 +2261,8 @@
     "https://tuoitre.vn/hang-tram-truong-o-tphcm-co-hoc-sinh-sinh-vien-vi-pham-giao-thong-loi-tai-truong-hay-phu-huynh-100261226093802093.htm": 1798259503.675299,
     "https://vnexpress.net/lich-thi-lop-10-tp-hcm-nam-2027-chi-tiet-tung-mon-5160239.html": 1798261306.532393,
     "https://dantri.com.vn/giao-duc/tieng-anh-la-mon-thi-thu-ba-vao-lop-10-o-tphcm-20261226111610534.htm": 1798261318.096143,
-    "https://dantri.com.vn/giao-duc/tieng-anh-la-mon-thi-thu-ba-vao-lop-o-tphcm-20261226111610534.htm": 1798262176.5973406
+    "https://dantri.com.vn/giao-duc/tieng-anh-la-mon-thi-thu-ba-vao-lop-o-tphcm-20261226111610534.htm": 1798262176.5973406,
+    "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-giam-dot-thi-danh-gia-nang-luc-5160486.html": 1798263856.4747007
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2283,25 +2284,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427366585342171\"",
+      "etag": "W/\"134427373963956486\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2a74603ff794dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 05:09:13 GMT",
+      "etag": "\"c834f557f994dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 05:24:13 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "fc9d25869745bcf7e2c7fdf786359249",
+      "etag": "57fec7d61de7c1bb00cb3023216d3afc",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "884251daf8438b0ba4f8fc79f2d24327",
+      "etag": "62f6813614bd5566524f423094e318b2",
       "modified": "",
       "errors": 0,
       "alerted": false
