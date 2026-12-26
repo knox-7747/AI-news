@@ -2632,7 +2632,8 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlNwLUNTdFlXdjNnbWZydHZ2b09kYUdQLWgxeTRSd3h5eWJPR2xhdW1WdHRvdmZMRDZJTVFDV1hxbHhWeVRJclVKdTZSazFFWHlLUWNTeUJqNHY4amhka0VfcVZDQTZNdElHWjFyS18zVTUxNWc": 1798325163.8736918,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSHdrdklHZTZjXzRVNFl1blMyNDNHbmNtU0Y0SmRHdkE4ZC1yOXY5RWhQYURtMnd0QjhJUGxFN1IxNWMtZmthNGRHeWNpUE9ULVp0b2pRLW96cVptSEFqcHFSazllWUZPckNlWjUxdmp6UUpUMHc": 1798325163.8736918,
     "https://vietnamnet.vn/truong-dai-hoc-bi-phan-doi-vi-nghi-uu-ai-con-gai-nghi-si-khi-tuyen-giang-vien-2588777.html": 1798326964.8198886,
-    "https://giaoducthoidai.vn/minh-bach-diem-so-danh-gia-dung-nang-luc-post804118.html": 1798326964.8198886
+    "https://giaoducthoidai.vn/minh-bach-diem-so-danh-gia-dung-nang-luc-post804118.html": 1798326964.8198886,
+    "https://dantri.com.vn/giao-duc/nhieu-de-xuat-dang-chu-y-ve-thu-tuc-chuyen-truong-cho-hoc-sinh-tu-2027-20261226170016720.htm": 1798327878.4730723
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2654,25 +2655,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428004474553258\"",
+      "etag": "W/\"134428014296938790\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"cd79cd38c95dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 22:59:56 GMT",
+      "etag": "\"75eaf4d8f95dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 23:17:40 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d069d8ecf932b6f4159307e15d43363d",
+      "etag": "d2d673c54ec8570c42a28bbf974a1b03",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bdb11dee21686da127665fc595bbf35f",
+      "etag": "d58b3f855404cb1f92d3c1b6c1aef560",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2680,7 +2681,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 58,
+      "errors": 59,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
