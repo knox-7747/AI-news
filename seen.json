@@ -2579,7 +2579,8 @@
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTFXWm9IalJucnE3elpBdGU0d3dCZUVNMU1iLXFXNGFwUC1HdFI2VWFKSGVxYk1XY3BLSzVIakIzQi1kQ1lrSk1LSndETjRvUXpfMDJTc3VIVFoyWDBSQ1QxUXVxT2VLbmdKZS11V2ZGOXlmbHJuSDlCVVhaaWEyRTBB": 1798279293.2618494,
     "https://dantri.com.vn/giao-duc/186000-rong-vang-2012-khoc-liet-cuoc-dua-vao-lop-10-o-tphcm-20261226123258854.htm": 1798279320.281049,
     "https://tuoitre.vn/tphcm-chinh-thuc-chon-ngoai-ngu-la-mon-thu-ba-trong-ky-thi-lop-10-100261226153957672.htm": 1798280164.397138,
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNW9oVWZWRHBKUktPU1Y2WjBlcTNIQVNMNWxNNW43S0x2c1VLbTdKTjR1bVNBR21tVUwxZUdKMDFYeFlOSmN5RDRTa0JpVUJmdUtIeHU3Sm5kWWpwTkx6M3pJLUtrejgx": 1798280164.397138
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNW9oVWZWRHBKUktPU1Y2WjBlcTNIQVNMNWxNNW43S0x2c1VLbTdKTjR1bVNBR21tVUwxZUdKMDFYeFlOSmN5RDRTa0JpVUJmdUtIeHU3Sm5kWWpwTkx6M3pJLUtrejgx": 1798280164.397138,
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekNieWs3ZXNsNHlIeTFjaU5QYlR1dzhWSWp4aVhRU3ByV2JqdHAzMDhHSmZxTnVENTNQNnNPaThHbV9zTW4yeFd2Y1BOUzhGb1BBaVM0QmJSQkl1RWxDdE40clFsOUthdTBDUVJpcmJzc0w5QUloSG9nV2U0MFlkNnNIUV9xdmZnd2hv": 1798281085.3530488
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2601,25 +2602,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427536422660397\"",
+      "etag": "W/\"134427545419181130\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"703c4bb41d95dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 09:44:30 GMT",
+      "etag": "\"d784cbc2095dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 10:06:12 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e08dc328c73efd1e268899609d395176",
+      "etag": "294b8da7bafe2194b4a2c35045079589",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1b66b12a027002fc3bad75980c0ba51e",
+      "etag": "d0691cd7afdb2fc691cbc632f7c099c2",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2627,7 +2628,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 4,
+      "errors": 5,
       "alerted": false
     },
     "https://ulis.vnu.edu.vn/feed/": {
@@ -2675,7 +2676,7 @@
     "https://iqa.vnu.edu.vn/tin-tuc/tin-tuc-hsa": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://hcmus.edu.vn/wp-json/wp/v2/posts?per_page=10": {
