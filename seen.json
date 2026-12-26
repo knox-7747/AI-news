@@ -2253,7 +2253,10 @@
     "https://tuoitre.vn/tphcm-moi-truong-pho-thong-phai-ke-khai-bep-an-don-vi-cung-cap-bua-an-hoc-duong-100261226090339688.htm": 1798253161.6604726,
     "https://tuoitre.vn/chan-tin-dung-den-hoc-duong-tphcm-tuyt-coi-chuyen-truong-tu-xu-ly-noi-bo-100261226084120684.htm": 1798253179.2291143,
     "https://dantri.com.vn/giao-duc/nhieu-giao-vien-bi-cham-tra-hang-tram-trieu-dong-khoan-thu-lao-day-ban-dem-20261226085118533.htm": 1798254101.4568021,
-    "https://dantri.com.vn/giao-duc/nguoi-hoc-co-the-tra-cuu-hoc-ba-bang-cap-tren-vneid-20261225224510786.htm": 1798256761.210667
+    "https://dantri.com.vn/giao-duc/nguoi-hoc-co-the-tra-cuu-hoc-ba-bang-cap-tren-vneid-20261225224510786.htm": 1798256761.210667,
+    "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm": 1798257697.4286141,
+    "https://giaoducthoidai.vn/tphcm-de-xuat-ban-hanh-co-che-dai-ngo-giao-vien-cac-mon-kho-tuyen-post804221.html": 1798257697.4286141,
+    "https://giaoducthoidai.vn/kiem-tra-tren-may-tinh-nhan-dien-diem-nghen-post804116.html": 1798257697.4286141
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2275,25 +2278,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427302529027685\"",
+      "etag": "W/\"134427312358274112\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8da9563de994dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 03:28:56 GMT",
+      "etag": "\"e4953793e894dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 03:24:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ed6249f5883cd17b0d35c422da681d86",
+      "etag": "b9153db759e7d575f5f9ee39909c99f2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2e64bcbff982925fded00ad025fc5f4c",
+      "etag": "653934b072bfc19c6df8bc11d7736d94",
       "modified": "",
       "errors": 0,
       "alerted": false
