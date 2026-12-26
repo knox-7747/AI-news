@@ -2252,7 +2252,8 @@
     "https://vietnamnet.vn/ftu-dao-tao-mba-va-emba-gan-voi-thuc-tien-qua-mo-hinh-hop-tac-3-nha-2588672.html": 1798252281.950658,
     "https://tuoitre.vn/tphcm-moi-truong-pho-thong-phai-ke-khai-bep-an-don-vi-cung-cap-bua-an-hoc-duong-100261226090339688.htm": 1798253161.6604726,
     "https://tuoitre.vn/chan-tin-dung-den-hoc-duong-tphcm-tuyt-coi-chuyen-truong-tu-xu-ly-noi-bo-100261226084120684.htm": 1798253179.2291143,
-    "https://dantri.com.vn/giao-duc/nhieu-giao-vien-bi-cham-tra-hang-tram-trieu-dong-khoan-thu-lao-day-ban-dem-20261226085118533.htm": 1798254101.4568021
+    "https://dantri.com.vn/giao-duc/nhieu-giao-vien-bi-cham-tra-hang-tram-trieu-dong-khoan-thu-lao-day-ban-dem-20261226085118533.htm": 1798254101.4568021,
+    "https://dantri.com.vn/giao-duc/nguoi-hoc-co-the-tra-cuu-hoc-ba-bang-cap-tren-vneid-20261225224510786.htm": 1798256761.210667
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2274,25 +2275,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427294099236952\"",
+      "etag": "W/\"134427302529027685\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1aefa62e494dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 02:54:10 GMT",
+      "etag": "\"8da9563de994dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 03:28:56 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c6a01f68d44488c66e837fb8d007e5f1",
+      "etag": "ed6249f5883cd17b0d35c422da681d86",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e870a56df03542f8cbfb2fae55b4f114",
+      "etag": "2e64bcbff982925fded00ad025fc5f4c",
       "modified": "",
       "errors": 0,
       "alerted": false
