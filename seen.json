@@ -2262,7 +2262,9 @@
     "https://vnexpress.net/lich-thi-lop-10-tp-hcm-nam-2027-chi-tiet-tung-mon-5160239.html": 1798261306.532393,
     "https://dantri.com.vn/giao-duc/tieng-anh-la-mon-thi-thu-ba-vao-lop-10-o-tphcm-20261226111610534.htm": 1798261318.096143,
     "https://dantri.com.vn/giao-duc/tieng-anh-la-mon-thi-thu-ba-vao-lop-o-tphcm-20261226111610534.htm": 1798262176.5973406,
-    "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-giam-dot-thi-danh-gia-nang-luc-5160486.html": 1798263856.4747007
+    "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-giam-dot-thi-danh-gia-nang-luc-5160486.html": 1798263856.4747007,
+    "https://thanhnien.vn/mot-truong-pho-thong-lien-cap-cho-hoc-sinh-nghi-tet-nguyen-dan-16-ngay-185261226122725345.htm": 1798264916.9739044,
+    "https://giaoducthoidai.vn/vung-tam-the-truoc-ky-thi-chon-hoc-sinh-gioi-quoc-gia-post804268.html": 1798264916.9739044
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2284,25 +2286,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427375328782330\"",
+      "etag": "W/\"134427384462703854\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c834f557f994dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 05:24:13 GMT",
+      "etag": "\"5717e6f894dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 05:21:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "629c9e7f5fd162c005b9bfee98eb9aa2",
+      "etag": "9b3b12fba2ea852477830c2c4ec823b8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "62f6813614bd5566524f423094e318b2",
+      "etag": "52e446837c9cbb17b1b68a3169ea2023",
       "modified": "",
       "errors": 0,
       "alerted": false
