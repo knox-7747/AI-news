@@ -2644,7 +2644,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427924480822922\"",
+      "etag": "W/\"134427933412749528\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2656,13 +2656,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f2f0def12561c97f6689c50099b03f99",
+      "etag": "ce1dbaf5b1c7c23ab186eaa0918902ad",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b8fee8e9b8562ab258c31d68f1c4107b",
+      "etag": "1205c410df2b6499fd0348921a245d49",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2670,7 +2670,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 48,
+      "errors": 49,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
@@ -2700,7 +2700,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -2729,7 +2729,7 @@
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798298188.8858654,
+  "last_idle_notify": 1798319785.3518558,
   "recent_titles": [
     {
       "title": "THÔNG BÁO VỀ THỜI GIAN ĐĂNG KÝ TÀI KHOẢN, ĐĂNG KÝ CA THI HSA 2027",
