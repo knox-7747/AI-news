@@ -2284,7 +2284,10 @@
     "https://tuoitre.vn/bo-nhiem-giao-su-pho-giao-su-theo-quy-dinh-moi-can-dap-ung-nhung-tieu-chuan-nao-100261226101509688.htm": 1798273899.7199237,
     "https://tuoitre.vn/sinh-vien-hoa-sen-hoc-tu-duy-phan-bien-tai-bao-tuoi-tre-100261226135714153.htm": 1798273899.7199237,
     "https://tienphong.vn/hai-truong-o-tphcm-cho-hoc-sinh-nghi-tet-nguyen-dan-16-ngay-post1906526.tpo": 1798273899.7199237,
-    "https://dantri.com.vn/giao-duc/48-sinh-vien-khoac-ao-blouse-trang-trong-ngay-dac-biet-20261226150813645.htm": 1798274761.544888
+    "https://dantri.com.vn/giao-duc/48-sinh-vien-khoac-ao-blouse-trang-trong-ngay-dac-biet-20261226150813645.htm": 1798274761.544888,
+    "https://giaoducthoidai.vn/truong-dai-hoc-luat-tphcm-trao-bang-cho-428-tan-tien-si-thac-si-post804276.html": 1798275699.419027,
+    "https://giaoducthoidai.vn/kiem-tra-chung-cap-tinh-thong-nhat-nhung-khong-cao-bang-post804117.html": 1798275715.6722405,
+    "https://giaoducthoidai.vn/tphcm-chon-ngoai-ngu-lam-mon-thi-thu-ba-vao-lop-10-nam-2027-post804282.html": 1798275715.6722405
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2306,25 +2309,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427482968785948\"",
+      "etag": "W/\"134427492269296498\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"aaf519361395dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 08:29:23 GMT",
+      "etag": "\"be51d9271495dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 08:36:09 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c52f9ce9c94ab7a3796229ee47561c8e",
+      "etag": "0a6bf13b77a895a81a6ee38cd3f601ea",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "520f4e33fda83108f2e898c508824d09",
+      "etag": "e14bcc16172fb06c931ab7801d3ee369",
       "modified": "",
       "errors": 0,
       "alerted": false
