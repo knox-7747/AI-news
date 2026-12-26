@@ -2273,7 +2273,9 @@
     "https://dantri.com.vn/giao-duc/dai-hoc-quoc-gia-ha-noi-dieu-chinh-lich-thi-danh-gia-nang-luc-giam-le-phi-20261226125753232.htm": 1798266704.4490654,
     "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-giam-le-phi-bot-dot-thi-danh-gia-nang-luc-hsa-100261226123606772.htm": 1798266704.4490654,
     "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html": 1798266704.4490654,
-    "https://thanhnien.vn/tuyen-sinh-2027-truong-dh-gia-dinh-du-kien-mo-6-nganh-hoc-moi-185261226131256597.htm": 1798267589.223215
+    "https://thanhnien.vn/tuyen-sinh-2027-truong-dh-gia-dinh-du-kien-mo-6-nganh-hoc-moi-185261226131256597.htm": 1798267589.223215,
+    "https://tuoitre.vn/con-6-ngay-nua-sinh-vien-kho-khan-duoc-vay-toi-da-8-trieu-dong-thang-can-lam-gi-de-kip-giai-ngan-100261226104324814.htm": 1798272111.4692433,
+    "https://giaoducthoidai.vn/thu-hep-khoang-cach-giua-kien-thuc-va-thuc-tien-trong-dao-tao-thac-si-post804274.html": 1798272111.4692433
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2295,25 +2297,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427447387264087\"",
+      "etag": "W/\"134427456313597517\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7bfe36ac995dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 07:21:06 GMT",
+      "etag": "\"68c2b4a1ff94dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 06:09:14 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "32498ad0a4d977edd7ec6128b8ab5b25",
+      "etag": "f646c3f7073c5b4ee44ebd5ee5ff170e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5d56eab836786e7389638ccd213ece67",
+      "etag": "30fe40e5f29c247496f36e109fa3d985",
       "modified": "",
       "errors": 0,
       "alerted": false
