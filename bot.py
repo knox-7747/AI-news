@@ -22,6 +22,7 @@ MAX_AGE_HOURS = 6
 MAX_SEND_PER_RUN = 5
 MAX_NO_DATE_PER_RUN = 3
 PRUNE_DAYS = 60
+TITLE_DEDUP_HOURS = 48
 ERROR_ALERT_THRESHOLD = 12
 IDLE_NOTIFY_SECONDS = 6 * 3600 - 300  # ~6 tiếng (trừ 5 phút để không bị trễ sang chu kỳ kế tiếp)
 REQUEST_TIMEOUT = 15
@@ -44,6 +45,13 @@ SOURCES = [
     ("Dân Trí", "https://dantri.com.vn/rss/giao-duc.rss"),
     ("Tiền Phong", "https://tienphong.vn/rss/giao-duc.rss"),
     ("Giáo Dục & Thời Đại", "https://giaoducthoidai.vn/rss/giao-duc.rss"),
+    ("ĐHQG Hà Nội (Google News)", "https://news.google.com/rss/search?q=site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
+    ("ĐHQG TP.HCM (Google News)", "https://news.google.com/rss/search?q=site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
+]
+
+# Các trang web chính thức dùng Next.js (__NEXT_DATA__) không có RSS
+NEXTJS_SOURCES = [
+    ("Khảo thí ĐHQG-HN", "https://khaothi.vnu.edu.vn/"),
 ]
 
 INCLUDE_KEYWORDS = [
@@ -154,7 +162,7 @@ def parse_pub_timestamp(entry: dict) -> float | None:
         return dt.timestamp()
     except Exception:
         pass
-    for fmt in ("%m/%d/%Y %I:%M:%S %p", "%d/%m/%Y %H:%M:%S", "%Y-%m-%d %H:%M:%S"):
+    for fmt in ("%Y-%m-%dT%H:%M:%S", "%m/%d/%Y %I:%M:%S %p", "%d/%m/%Y %H:%M:%S", "%Y-%m-%d %H:%M:%S"):
         try:
             dt = datetime.strptime(raw, fmt).replace(tzinfo=VN_TZ)
             return dt.timestamp()
@@ -163,63 +171,131 @@ def parse_pub_timestamp(entry: dict) -> float | None:
     return None
 
 
+STOPWORDS = {
+    "cua", "va", "la", "cho", "ve", "trong", "tai", "voi", "cac", "nhung",
+    "mot", "duoc", "bi", "tu", "den", "sau", "khi", "da", "se", "dang",
+    "theo", "qua", "tren", "duoi", "nhu", "nay", "do", "de", "ra", "vao",
+    "nhieu", "moi", "nam", "thong", "bao", "tin", "chinh", "thuc",
+}
+
+
+def title_tokens(title: str) -> set[str]:
+    """Chuẩn hóa tiêu đề thành tập từ khóa có nghĩa để phát hiện tin trùng nội dung giữa các báo."""
+    norm = normalize_text(title)
+    norm = norm.replace("dai hoc quoc gia", "dhqg").replace("tp.hcm", "tphcm").replace("tp hcm", "tphcm")
+    norm = norm.replace("ha noi", "hanoi").replace("gd&dt", "gddt").replace("gd-dt", "gddt")
+    words = re.findall(r"[a-z0-9]+", norm)
+    return {w for w in words if len(w) >= 2 and w not in STOPWORDS}
+
+
+def is_duplicate_title(title: str, recent_titles: list[dict]) -> str | None:
+    """Trả về tiêu đề đã gửi trước đó nếu độ tương đồng từ khóa đủ cao (trùng sự kiện)."""
+    tokens = title_tokens(title)
+    if len(tokens) < 4:
+        return None
+    for prev in recent_titles:
+        prev_tokens = set(prev.get("tokens", []))
+        if len(prev_tokens) < 4:
+            continue
+        inter = len(tokens & prev_tokens)
+        if inter < 4:
+            continue
+        jaccard = inter / len(tokens | prev_tokens)
+        overlap = inter / min(len(tokens), len(prev_tokens))
+        if jaccard >= 0.50 or overlap >= 0.65:
+            return prev.get("title", "")
+    return None
+
+
 def load_state(path: str = STATE_FILE) -> tuple[dict, bool]:
     """Đọc seen.json. Trả về (state_dict, is_first_run)."""
     if not os.path.exists(path):
-        return {"seen": {}, "feeds": {}, "last_heartbeat": "", "last_idle_notify": 0}, True
+        return {"seen": {}, "feeds": {}, "last_heartbeat": "", "last_idle_notify": 0, "recent_titles": []}, True
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
     data.setdefault("seen", {})
     data.setdefault("feeds", {})
     data.setdefault("last_heartbeat", "")
     data.setdefault("last_idle_notify", 0)
+    data.setdefault("recent_titles", [])
     return data, False
 
 
 def save_state(state: dict, path: str = STATE_FILE) -> None:
-    cutoff = time.time() - PRUNE_DAYS * 86400
+    now = time.time()
+    cutoff = now - PRUNE_DAYS * 86400
     state["seen"] = {u: ts for u, ts in state["seen"].items() if ts >= cutoff}
+    title_cutoff = now - TITLE_DEDUP_HOURS * 3600
+    state["recent_titles"] = [t for t in state.get("recent_titles", []) if t.get("ts", 0) >= title_cutoff]
     with open(path, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
-def fetch_and_filter(state: dict, is_first_run: bool, now_ts: float | None = None) -> tuple[list[dict], dict]:
-    """Quét 7 nguồn RSS, lọc từ khóa và chống trùng/tin cũ. Trả về (ds_ứng_viên, thống_kê)."""
-    now_ts = now_ts or time.time()
-    min_ts = now_ts - MAX_AGE_HOURS * 3600
-    seen = state["seen"]
-    stats = {"read": 0, "matched": 0, "sent": 0, "ai_calls": 0}
-    candidates = []
-    no_date_count = 0
-
-    for source_name, url in SOURCES:
-        feed_meta = state["feeds"].setdefault(url, {"etag": "", "modified": "", "errors": 0, "alerted": False})
-        req_headers = dict(HEADERS)
-        if not is_first_run:
-            if feed_meta.get("etag"):
-                req_headers["If-None-Match"] = feed_meta["etag"]
-            if feed_meta.get("modified"):
-                req_headers["If-Modified-Since"] = feed_meta["modified"]
-        try:
-            resp = requests.get(url, headers=req_headers, timeout=REQUEST_TIMEOUT)
-            if resp.status_code == 304:
-                feed_meta["errors"] = 0
-                feed_meta["alerted"] = False
-                continue
-            resp.raise_for_status()
+def fetch_source_entries(source_name: str, url: str, state: dict, is_first_run: bool, is_nextjs: bool = False) -> list[dict] | None:
+    """Lấy danh sách bài từ nguồn RSS hoặc trang Next.js (__NEXT_DATA__)."""
+    feed_meta = state["feeds"].setdefault(url, {"etag": "", "modified": "", "errors": 0, "alerted": False})
+    req_headers = dict(HEADERS)
+    if not is_first_run and not is_nextjs:
+        if feed_meta.get("etag"):
+            req_headers["If-None-Match"] = feed_meta["etag"]
+        if feed_meta.get("modified"):
+            req_headers["If-Modified-Since"] = feed_meta["modified"]
+    try:
+        resp = requests.get(url, headers=req_headers, timeout=REQUEST_TIMEOUT)
+        if resp.status_code == 304:
             feed_meta["errors"] = 0
             feed_meta["alerted"] = False
+            return None
+        resp.raise_for_status()
+        feed_meta["errors"] = 0
+        feed_meta["alerted"] = False
+        if not is_nextjs:
             if resp.headers.get("ETag"):
                 feed_meta["etag"] = resp.headers["ETag"]
             if resp.headers.get("Last-Modified"):
                 feed_meta["modified"] = resp.headers["Last-Modified"]
-        except Exception as exc:
-            feed_meta["errors"] = feed_meta.get("errors", 0) + 1
-            print(f"[LỖI NGUỒN] {source_name} (lần {feed_meta['errors']}): {exc}")
-            continue
+    except Exception as exc:
+        feed_meta["errors"] = feed_meta.get("errors", 0) + 1
+        print(f"[LỖI NGUỒN] {source_name} (lần {feed_meta['errors']}): {exc}")
+        return None
 
-        feed = feedparser.parse(resp.content)
-        for entry in feed.entries:
+    if not is_nextjs:
+        return feedparser.parse(resp.content).entries
+
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text, re.S)
+    if not m:
+        return []
+    data = json.loads(m.group(1))
+    posts = data.get("props", {}).get("pageProps", {}).get("postData", [])
+    base = url.rstrip("/")
+    return [
+        {
+            "title": p.get("title", ""),
+            "link": f"{base}/bai-dang/{p['id']}",
+            "summary": p.get("description", ""),
+            "published": p.get("publishedAt") or p.get("updatedAt") or p.get("createdAt") or "",
+        }
+        for p in posts
+        if p.get("id") and p.get("status", True)
+    ]
+
+
+def fetch_and_filter(state: dict, is_first_run: bool, now_ts: float | None = None) -> tuple[list[dict], dict]:
+    """Quét RSS & trang chính thức ĐHQG, lọc từ khóa và chống trùng URL/nội dung/tin cũ."""
+    now_ts = now_ts or time.time()
+    min_ts = now_ts - MAX_AGE_HOURS * 3600
+    seen = state["seen"]
+    recent_titles = state["recent_titles"]
+    stats = {"read": 0, "matched": 0, "sent": 0, "ai_calls": 0}
+    candidates = []
+    no_date_count = 0
+
+    all_sources = [(n, u, False) for n, u in SOURCES] + [(n, u, True) for n, u in NEXTJS_SOURCES]
+    for source_name, url, is_nextjs in all_sources:
+        entries = fetch_source_entries(source_name, url, state, is_first_run, is_nextjs)
+        if entries is None:
+            continue
+        for entry in entries:
             stats["read"] += 1
             canon = canonicalize_url(entry.get("link", ""))
             if not canon or canon in seen:
@@ -251,6 +327,12 @@ def fetch_and_filter(state: dict, is_first_run: bool, now_ts: float | None = Non
                 continue
             else:
                 pub_ts_sort = pub_ts
+
+            dup_of = is_duplicate_title(title, recent_titles)
+            if dup_of:
+                print(f"[TRÙNG NỘI DUNG] Bỏ qua '{title}' (trùng '{dup_of}')")
+                seen[canon] = now_ts
+                continue
 
             candidates.append({
                 "source": source_name,
@@ -378,7 +460,7 @@ def handle_weekly_heartbeat(state: dict, tg_token: str, tg_chat_id: str, dry_run
 
 def handle_source_alerts(state: dict, tg_token: str, tg_chat_id: str, dry_run: bool) -> None:
     """Nếu một nguồn lỗi liên tiếp >= 12 lần, gửi cảnh báo Telegram đúng 1 lần."""
-    for source_name, url in SOURCES:
+    for source_name, url in SOURCES + NEXTJS_SOURCES:
         meta = state["feeds"].get(url, {})
         if meta.get("errors", 0) >= ERROR_ALERT_THRESHOLD and not meta.get("alerted"):
             msg = f"⚠️ Nguồn RSS <b>{html.escape(source_name)}</b> đã lỗi liên tiếp {meta['errors']} lần chạy."
@@ -433,12 +515,19 @@ def main() -> None:
         handle_idle_notify(state, tg_token, tg_chat_id, now_ts, dry_run)
     else:
         for item in ready_to_send:
+            dup_of = is_duplicate_title(item["title"], state["recent_titles"])
+            if dup_of:
+                print(f"[TRÙNG NỘI DUNG] Bỏ qua '{item['title']}' (trùng '{dup_of}')")
+                state["seen"][item["link"]] = now_ts
+                continue
             msg = format_news_message(item)
             if dry_run:
                 print(f"[DRY-RUN SẼ GỬI]\n{msg}\n")
+                state["recent_titles"].append({"title": item["title"], "tokens": sorted(title_tokens(item["title"])), "ts": now_ts})
                 continue
             if send_telegram(tg_token, tg_chat_id, msg):
                 state["seen"][item["link"]] = now_ts
+                state["recent_titles"].append({"title": item["title"], "tokens": sorted(title_tokens(item["title"])), "ts": now_ts})
                 stats["sent"] += 1
             else:
                 print(f"[BỎ QUA SEEN] Gửi Telegram thất bại, giữ lại để thử lần sau: {item['link']}")
