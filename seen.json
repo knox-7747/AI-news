@@ -2249,7 +2249,9 @@
     "https://dantri.com.vn/giao-duc/bo-me-di-lam-ve-lai-vao-ca-day-con-hoc-tre-vui-moi-tuan-khai-giang-20261226072201276.htm": 1798250497.1221623,
     "https://tienphong.vn/tuyen-sinh-lop-10-khoc-cuoi-chuyen-mon-thi-thu-ba-post1906392.tpo": 1798250510.3695803,
     "https://tuoitre.vn/cam-kiem-tra-phan-loai-tuyen-chon-tre-em-vao-lop-1-10026122608022787.htm": 1798252281.950658,
-    "https://vietnamnet.vn/ftu-dao-tao-mba-va-emba-gan-voi-thuc-tien-qua-mo-hinh-hop-tac-3-nha-2588672.html": 1798252281.950658
+    "https://vietnamnet.vn/ftu-dao-tao-mba-va-emba-gan-voi-thuc-tien-qua-mo-hinh-hop-tac-3-nha-2588672.html": 1798252281.950658,
+    "https://tuoitre.vn/tphcm-moi-truong-pho-thong-phai-ke-khai-bep-an-don-vi-cung-cap-bua-an-hoc-duong-100261226090339688.htm": 1798253161.6604726,
+    "https://tuoitre.vn/chan-tin-dung-den-hoc-duong-tphcm-tuyt-coi-chuyen-truong-tu-xu-ly-noi-bo-100261226084120684.htm": 1798253179.2291143
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2271,25 +2273,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427258739305770\"",
+      "etag": "W/\"134427266936485553\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"db74b1a3dd94dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 02:05:54 GMT",
+      "etag": "\"d5ce4018de94dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 02:09:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2136e5783ff85022eba04b82f478c981",
+      "etag": "58a62c476a52e94abae39f0473e4b023",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b17151d27c77b8290d96f74aa3aeb245",
+      "etag": "80ef04fea6d0cea26fe130f2c8812eaa",
       "modified": "",
       "errors": 0,
       "alerted": false
