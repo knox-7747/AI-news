@@ -2251,7 +2251,8 @@
     "https://tuoitre.vn/cam-kiem-tra-phan-loai-tuyen-chon-tre-em-vao-lop-1-10026122608022787.htm": 1798252281.950658,
     "https://vietnamnet.vn/ftu-dao-tao-mba-va-emba-gan-voi-thuc-tien-qua-mo-hinh-hop-tac-3-nha-2588672.html": 1798252281.950658,
     "https://tuoitre.vn/tphcm-moi-truong-pho-thong-phai-ke-khai-bep-an-don-vi-cung-cap-bua-an-hoc-duong-100261226090339688.htm": 1798253161.6604726,
-    "https://tuoitre.vn/chan-tin-dung-den-hoc-duong-tphcm-tuyt-coi-chuyen-truong-tu-xu-ly-noi-bo-100261226084120684.htm": 1798253179.2291143
+    "https://tuoitre.vn/chan-tin-dung-den-hoc-duong-tphcm-tuyt-coi-chuyen-truong-tu-xu-ly-noi-bo-100261226084120684.htm": 1798253179.2291143,
+    "https://dantri.com.vn/giao-duc/nhieu-giao-vien-bi-cham-tra-hang-tram-trieu-dong-khoan-thu-lao-day-ban-dem-20261226085118533.htm": 1798254101.4568021
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2273,30 +2274,30 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427266936485553\"",
+      "etag": "W/\"134427276205486509\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d5ce4018de94dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 02:09:10 GMT",
+      "etag": "\"4afa9df1e294dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 02:43:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "58a62c476a52e94abae39f0473e4b023",
+      "etag": "0a2605420788560bc7e5677799f3be2b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "80ef04fea6d0cea26fe130f2c8812eaa",
+      "etag": "a913d09ab7126484275048b31029f915",
       "modified": "",
       "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798232515.185619
+  "last_idle_notify": 1798254112.2212913
 }
