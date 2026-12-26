@@ -2614,7 +2614,9 @@
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjdHWlI4RU5PdHhOSGFuWXRFZjN2TVFmdGQ0T2JGY25hQUE3Y1hkMVRLU2lnVGp3YmFOV0lIZ3luYmsxd1FzMmluVDYweHl4UDQ1OUlENFdPSmU3N3JRRVFJWFpLTHBfNC1YSlYyR3dqcDNtMFI0T1d0ZFFtcGVIZ2dFdk1RWHM1RWRPX2RlbVpOdmp2Rm5RVFBveXdwQmlfQzNfUFJrWmtKZjdSMmNTMWU4bmNmVkN2WFowRHQzaDJZd1dfYkVidFlHWXRfNy1fTHc": 1798291887.0817313,
     "https://vietnamnet.vn/anh-trai-lam-nhieu-nghe-nuoi-em-tot-nghiep-thu-khoa-dai-hoc-2588874.html": 1798292760.4614975,
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QZzkwZVF3ekhFN3dZODlaTFFBOS1pZHF2eFRpdGhlWlVwSHJJYTZFTUlmMWZVb3VLZGtHTk9NLVlEeTJIcjgtdFZZSDkwVy1CV0FDR2FB": 1798294564.8538482,
-    "https://thanhnien.vn/ha-tang-thong-tin-va-he-thong-5g-6g-cho-duong-sat-toc-do-cao-185261226211308354.htm": 1798296373.8761477
+    "https://thanhnien.vn/ha-tang-thong-tin-va-he-thong-5g-6g-cho-duong-sat-toc-do-cao-185261226211308354.htm": 1798296373.8761477,
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUZPTlhYR1RmQzRwUFBTUnFLUjU3VTNfdE5nTVlrZDk2Qmlaai1qalQxc3htYTA2dzFCLV9HSTR2ZnFQczVFSEE1M3NhUjZmVzJuQlh4VXRaTmo1TTYwbXE5UXpBcHk0WlhkQXNlT1h4VUdMTDk5Z3ZwWDNEcDFkNw": 1798300900.420627,
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXAwUXYtNjlKek5iREtxYXhmZUhEdjJmSE92cjVOVXltUk1vX0h3enFWdVc1RVlYYWp2eDRXcnY2bXVJajhDYW53QXpXQlMwT2l1aE1ualp3aVU3U3RDdnNYUjUtdXl1N1ZGUFAtZERrRlVsM1ItWjZuTU1fS052dVVLUE9PTlhhUkFzblBQWGM5T1hrVk1ZNmhaN2M1U2R0bUJzS1pIY1U": 1798300900.420627
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2636,25 +2638,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427734471527787\"",
+      "etag": "W/\"134427744076229914\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c936b0ea4d95dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 15:29:37 GMT",
+      "etag": "\"2f671c6c5095dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 15:47:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b5560d8bbede26f3349654b21d15bc64",
+      "etag": "c39e90bf8720699cf4fc485a5c829f39",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5f2337cb31daaa312ccd367a790440fa",
+      "etag": "f49a5df87465205cd8aff444fae2a10f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2662,7 +2664,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 27,
+      "errors": 28,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
