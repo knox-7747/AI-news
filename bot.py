@@ -34,7 +34,9 @@ HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    )
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "vi-VN,vi;q=0.9,en;q=0.8",
 }
 
 SOURCES = [
@@ -45,13 +47,14 @@ SOURCES = [
     ("Dân Trí", "https://dantri.com.vn/rss/giao-duc.rss"),
     ("Tiền Phong", "https://tienphong.vn/rss/giao-duc.rss"),
     ("Giáo Dục & Thời Đại", "https://giaoducthoidai.vn/rss/giao-duc.rss"),
-    ("ĐHQG Hà Nội (Google News)", "https://news.google.com/rss/search?q=site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
+    ("ĐHQG Hà Nội (Google News)", "https://news.google.com/rss/search?q=site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
     ("ĐHQG TP.HCM (Google News)", "https://news.google.com/rss/search?q=site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn&hl=vi&gl=VN&ceid=VN:vi"),
 ]
 
-# Các trang web chính thức dùng Next.js (__NEXT_DATA__) không có RSS
-NEXTJS_SOURCES = [
-    ("Khảo thí ĐHQG-HN", "https://khaothi.vnu.edu.vn/"),
+# Các trang web chính thức không có RSS (cần parse nhẹ)
+SPECIAL_SOURCES = [
+    ("Khảo thí ĐHQG-HN", "https://khaothi.vnu.edu.vn/", "nextjs"),
+    ("IQA ĐHQG-HN (HSA)", "https://iqa.vnu.edu.vn/tin-tuc/tin-tuc-hsa", "iqa"),
 ]
 
 INCLUDE_KEYWORDS = [
@@ -231,11 +234,33 @@ def save_state(state: dict, path: str = STATE_FILE) -> None:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
-def fetch_source_entries(source_name: str, url: str, state: dict, is_first_run: bool, is_nextjs: bool = False) -> list[dict] | None:
-    """Lấy danh sách bài từ nguồn RSS hoặc trang Next.js (__NEXT_DATA__)."""
+def _parse_iqa_entries(html_text: str) -> list[dict]:
+    """Trích xuất danh sách bài viết từ trang tin tức của iqa.vnu.edu.vn."""
+    today_vn = datetime.now(VN_TZ).strftime("%d/%m/%Y")
+    items, seen_href = [], set()
+    for href, raw_t in re.findall(r'<a[^>]+href=["\']([^"\']*tin-tuc-hsa/[^"\']+)["\'][^>]*>(.*?)</a>', html_text, re.S | re.I):
+        full_url = href if href.startswith("http") else f"https://iqa.vnu.edu.vn{href}"
+        if full_url in seen_href:
+            continue
+        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(raw_t))).strip()
+        if len(txt) < 15:
+            continue
+        seen_href.add(full_url)
+        m_date = re.search(r"(\d{2})[-/](\d{2})[-/](\d{4})", txt)
+        pub_str = ""
+        if m_date:
+            date_dmy = f"{m_date.group(1)}/{m_date.group(2)}/{m_date.group(3)}"
+            pub_str = "" if date_dmy == today_vn else f"{date_dmy} 00:00:00"
+            txt = txt[:m_date.start()].strip(" -|")
+        items.append({"title": txt, "link": full_url, "summary": txt, "published": pub_str})
+    return items
+
+
+def fetch_source_entries(source_name: str, url: str, state: dict, is_first_run: bool, mode: str = "rss") -> list[dict] | None:
+    """Lấy danh sách bài từ nguồn RSS, Next.js (__NEXT_DATA__) hoặc trang HTML IQA."""
     feed_meta = state["feeds"].setdefault(url, {"etag": "", "modified": "", "errors": 0, "alerted": False})
     req_headers = dict(HEADERS)
-    if not is_first_run and not is_nextjs:
+    if not is_first_run and mode == "rss":
         if feed_meta.get("etag"):
             req_headers["If-None-Match"] = feed_meta["etag"]
         if feed_meta.get("modified"):
@@ -249,7 +274,7 @@ def fetch_source_entries(source_name: str, url: str, state: dict, is_first_run: 
         resp.raise_for_status()
         feed_meta["errors"] = 0
         feed_meta["alerted"] = False
-        if not is_nextjs:
+        if mode == "rss":
             if resp.headers.get("ETag"):
                 feed_meta["etag"] = resp.headers["ETag"]
             if resp.headers.get("Last-Modified"):
@@ -259,8 +284,10 @@ def fetch_source_entries(source_name: str, url: str, state: dict, is_first_run: 
         print(f"[LỖI NGUỒN] {source_name} (lần {feed_meta['errors']}): {exc}")
         return None
 
-    if not is_nextjs:
+    if mode == "rss":
         return feedparser.parse(resp.content).entries
+    if mode == "iqa":
+        return _parse_iqa_entries(resp.text)
 
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text, re.S)
     if not m:
@@ -290,9 +317,9 @@ def fetch_and_filter(state: dict, is_first_run: bool, now_ts: float | None = Non
     candidates = []
     no_date_count = 0
 
-    all_sources = [(n, u, False) for n, u in SOURCES] + [(n, u, True) for n, u in NEXTJS_SOURCES]
-    for source_name, url, is_nextjs in all_sources:
-        entries = fetch_source_entries(source_name, url, state, is_first_run, is_nextjs)
+    all_sources = [(n, u, "rss") for n, u in SOURCES] + SPECIAL_SOURCES
+    for source_name, url, mode in all_sources:
+        entries = fetch_source_entries(source_name, url, state, is_first_run, mode)
         if entries is None:
             continue
         for entry in entries:
@@ -460,7 +487,7 @@ def handle_weekly_heartbeat(state: dict, tg_token: str, tg_chat_id: str, dry_run
 
 def handle_source_alerts(state: dict, tg_token: str, tg_chat_id: str, dry_run: bool) -> None:
     """Nếu một nguồn lỗi liên tiếp >= 12 lần, gửi cảnh báo Telegram đúng 1 lần."""
-    for source_name, url in SOURCES + NEXTJS_SOURCES:
+    for source_name, url in SOURCES + [(n, u) for n, u, _ in SPECIAL_SOURCES]:
         meta = state["feeds"].get(url, {})
         if meta.get("errors", 0) >= ERROR_ALERT_THRESHOLD and not meta.get("alerted"):
             msg = f"⚠️ Nguồn RSS <b>{html.escape(source_name)}</b> đã lỗi liên tiếp {meta['errors']} lần chạy."
