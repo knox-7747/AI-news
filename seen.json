@@ -2256,7 +2256,9 @@
     "https://dantri.com.vn/giao-duc/nguoi-hoc-co-the-tra-cuu-hoc-ba-bang-cap-tren-vneid-20261225224510786.htm": 1798256761.210667,
     "https://tuoitre.vn/ngoi-truong-nam-lot-thom-giua-rung-o-da-nang-chu-thau-phai-do-tho-moi-co-the-xay-xong-100261225225819591.htm": 1798257697.4286141,
     "https://giaoducthoidai.vn/tphcm-de-xuat-ban-hanh-co-che-dai-ngo-giao-vien-cac-mon-kho-tuyen-post804221.html": 1798257697.4286141,
-    "https://giaoducthoidai.vn/kiem-tra-tren-may-tinh-nhan-dien-diem-nghen-post804116.html": 1798257697.4286141
+    "https://giaoducthoidai.vn/kiem-tra-tren-may-tinh-nhan-dien-diem-nghen-post804116.html": 1798257697.4286141,
+    "https://tuoitre.vn/gan-3600-hoc-sinh-mot-truong-cong-lap-o-tphcm-duoc-nghi-tet-2-tuan-100261226102457222.htm": 1798259489.189107,
+    "https://tuoitre.vn/hang-tram-truong-o-tphcm-co-hoc-sinh-sinh-vien-vi-pham-giao-thong-loi-tai-truong-hay-phu-huynh-100261226093802093.htm": 1798259503.675299
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2278,25 +2280,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427321080585914\"",
+      "etag": "W/\"134427329140485630\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7a9c62c4ec94dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 03:54:11 GMT",
+      "etag": "\"ce10a81fe894dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 03:20:57 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2911b52070744b9f0f3e96ea776e4d5e",
+      "etag": "33c69486824e09b9dc5cd29b05f382cc",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7f8e01c45817203769b71784ebe153ba",
+      "etag": "dcc781f33940d3ba1612df1cfc621cc3",
       "modified": "",
       "errors": 0,
       "alerted": false
