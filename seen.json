@@ -2272,7 +2272,8 @@
     "https://dantri.com.vn/giao-duc/them-tinh-phia-bac-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261226121130725.htm": 1798266704.4490654,
     "https://dantri.com.vn/giao-duc/dai-hoc-quoc-gia-ha-noi-dieu-chinh-lich-thi-danh-gia-nang-luc-giam-le-phi-20261226125753232.htm": 1798266704.4490654,
     "https://tuoitre.vn/dai-hoc-quoc-gia-ha-noi-giam-le-phi-bot-dot-thi-danh-gia-nang-luc-hsa-100261226123606772.htm": 1798266704.4490654,
-    "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html": 1798266704.4490654
+    "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html": 1798266704.4490654,
+    "https://thanhnien.vn/tuyen-sinh-2027-truong-dh-gia-dinh-du-kien-mo-6-nganh-hoc-moi-185261226131256597.htm": 1798267589.223215
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2294,25 +2295,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427401942601656\"",
+      "etag": "W/\"134427411021561076\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"af55fa52095dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 06:14:11 GMT",
+      "etag": "\"7cde3849195dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 06:21:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4aaa435a37dafda1633c8c039a3fcfdf",
+      "etag": "c9a5709b1195a478b34dfd13adf3883b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9634470b2ff7bb409b1c871eef54d482",
+      "etag": "cb54b8f041aec18992f8244a4bb002d9",
       "modified": "",
       "errors": 0,
       "alerted": false
