@@ -2636,25 +2636,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134427708710019658\"",
+      "etag": "W/\"134427717008205987\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1f8d576d4395dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 14:14:32 GMT",
+      "etag": "\"89319b94995dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 14:59:36 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "bf795fcfcfaa05bce5c1f6440a905fdb",
+      "etag": "e0f3c3b978e380c565b5b7eb162ab264",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "50c26b8f5be63405f959e7dc266ee844",
+      "etag": "ef7be3d0b4d8fc6908b51dd5bf53889c",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2662,7 +2662,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 24,
+      "errors": 25,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
@@ -2721,7 +2721,7 @@
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798276572.8955412,
+  "last_idle_notify": 1798298188.8858654,
   "recent_titles": [
     {
       "title": "THÔNG BÁO VỀ THỜI GIAN ĐĂNG KÝ TÀI KHOẢN, ĐĂNG KÝ CA THI HSA 2027",
