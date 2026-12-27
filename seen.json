@@ -2717,7 +2717,8 @@
     "https://tuoitre.vn/sinh-vien-dh-duy-tan-dat-giai-nhi-giong-hat-tre-toan-quoc-2026-100261227140859085.htm": 1798383699.0235455,
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRjBfekFZVEdPamZnMWJzWG4wVXNPOE0xbk1yYzJsVU1LTVlUYU13Q2p4amhCMEI4SnRQRGRUODB6Mm96SlExZHBLd3d4WUZDejF0NnduaXB4UktVZGdmZWxjU0dXMW9MNFhz": 1798384573.6351533,
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZFZDRldXUjBkSFJ2SWNmencwZmIyYkdiZlZhZjg4bFdKRXh3Y0dfMlU2bnNra0xoUVpKQV91VS1nZ1BaaHBnVTNacXRsUzA": 1798384573.6351533,
-    "https://dantri.com.vn/giao-duc/cong-bo-sinh-vien-5-tot-cap-trung-uong-va-sao-thang-gieng-2026-20261227205406144.htm": 1798388164.814608
+    "https://dantri.com.vn/giao-duc/cong-bo-sinh-vien-5-tot-cap-trung-uong-va-sao-thang-gieng-2026-20261227205406144.htm": 1798388164.814608,
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxanV4NUItQ2hkUFBhVXM4TnJybWhmeEhXNjdHMkZweHpMOWxXX2lBNFJQNFVlMHNhYkR1VzhleHhkbU9uSUhBMkxqRWdxaHVtQ2xZVWdUcWo": 1798389082.4274986
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2739,25 +2740,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428617289568026\"",
+      "etag": "W/\"134428626016225395\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f5da87671b96dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 16:00:33 GMT",
+      "etag": "\"f89158bd1b96dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 16:02:57 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2ce893462ecb910772ca1975a34938ef",
+      "etag": "e87f7cf3fd50953bb8c526b98ef9f7ef",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0ab3af3e4a019b439c726b776bffd1b8",
+      "etag": "9929f3e4d1d7de79256d7c85bde9c5f8",
       "modified": "",
       "errors": 0,
       "alerted": false
