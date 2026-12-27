@@ -2634,7 +2634,9 @@
     "https://vietnamnet.vn/truong-dai-hoc-bi-phan-doi-vi-nghi-uu-ai-con-gai-nghi-si-khi-tuyen-giang-vien-2588777.html": 1798326964.8198886,
     "https://giaoducthoidai.vn/minh-bach-diem-so-danh-gia-dung-nang-luc-post804118.html": 1798326964.8198886,
     "https://dantri.com.vn/giao-duc/nhieu-de-xuat-dang-chu-y-ve-thu-tuc-chuyen-truong-cho-hoc-sinh-tu-2027-20261226170016720.htm": 1798327878.4730723,
-    "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html": 1798328758.2386312
+    "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html": 1798328758.2386312,
+    "https://dantri.com.vn/giao-duc/loat-truong-hoc-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-20261226223952098.htm": 1798329705.343812,
+    "https://tienphong.vn/hoc-sinh-lop-1-ap-luc-vi-duoc-giao-nhiem-vu-vuot-qua-yeu-cau-sach-giao-khoa-post1906546.tpo": 1798329705.343812
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2656,25 +2658,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428022445658434\"",
+      "etag": "W/\"134428033069234460\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"394f70ec8e95dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 23:14:57 GMT",
+      "etag": "\"ba2edd7e9395dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 23:47:41 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "74db44ff1f25f67040a821db88c7618a",
+      "etag": "d3c5055db0089efdee109c302dddd906",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e48f5164ceab9570b9ea2515f9418298",
+      "etag": "918529ed4757c9dc2d0f75a1c9ea71bf",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2682,7 +2684,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 60,
+      "errors": 61,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
