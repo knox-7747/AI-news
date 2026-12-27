@@ -2651,7 +2651,8 @@
     "https://thanhnien.vn/tac-dong-cua-kiem-tra-hoc-ky-theo-de-chung-voi-hoc-sinh-cuoi-cap-18526122709463258.htm": 1798340545.2818992,
     "https://dantri.com.vn/giao-duc/hon-30-truong-dai-hoc-cong-bo-phuong-thuc-xet-tuyen-nam-2027-20261226211514780.htm": 1798343190.604324,
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LRExMdXZtRTNOWGo2RVdIbGNNd3g3Q21DNE1vRlZCZ3pzYUpGWTd4aVJXdTRsdXg5QjdCLUFGdm5KTG9sUGZBd21vQXNUb2lMb3hGTkRoRXVOTTRId2poRjFlQ25HNThfWVE": 1798344095.270748,
-    "https://vnexpress.net/nguoi-hoc-tien-si-tang-vot-dai-hoc-van-chua-lap-day-chi-tieu-5159600.html": 1798344961.9927106
+    "https://vnexpress.net/nguoi-hoc-tien-si-tang-vot-dai-hoc-van-chua-lap-day-chi-tieu-5159600.html": 1798344961.9927106,
+    "https://hcmus.edu.vn/thong-bao-nghi-tet-duong-lich-nam-2027-doi-voi-sinh-vien-trinh-do-dai-hoc-he-chinh-quy": 1798345881.0298042
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2673,25 +2674,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428184873243018\"",
+      "etag": "W/\"134428194765495303\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f677e6a9b495dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 03:45:06 GMT",
+      "etag": "\"5b708539b995dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 04:17:45 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4c32f7904b5aa7e21de4e0ba4c4acaec",
+      "etag": "bd8eaf7660f66e862c3736646d0c112b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b664eed0efaa4d06e28c715efd496eef",
+      "etag": "7a05007acade1366d10e519b2edd0fff",
       "modified": "",
       "errors": 0,
       "alerted": false
