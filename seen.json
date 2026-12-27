@@ -2695,7 +2695,8 @@
     "https://vietnamnet.vn/ngoi-truong-co-9-hoc-sinh-duoc-tang-huan-chuong-nam-2026-2589032.html": 1798369300.3619077,
     "https://dantri.com.vn/giao-duc/nhat-duoc-50-trieu-dong-khi-di-gia-su-ve-nu-sinh-vien-trinh-bao-cong-an-20261227171045239.htm": 1798369300.3619077,
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vWVUtZjZYMm1CX0VWLU45cG11bE5QdG5waVlxbFo1bFVKVS1yZGxQcUN2NVFuY1dSeHVlalZyQV9DT205UzlkdElObVM4X0EtUzQ5UVdR": 1798371089.411597,
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3bE42MG9rTGhjRUdKUDJGRHNjSkFjc3FZTmQwQWlueGczcmQtRTh0VWdfQ2VZb0FvdmxuV3BBV2g3TUxuVmNoTUFwNTFERFRmS0JMNVZn": 1798371089.411597
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3bE42MG9rTGhjRUdKUDJGRHNjSkFjc3FZTmQwQWlueGczcmQtRTh0VWdfQ2VZb0FvdmxuV3BBV2g3TUxuVmNoTUFwNTFERFRmS0JMNVZn": 1798371089.411597,
+    "https://tienphong.vn/kinh-ngu-nguyen-huu-kim-son-cua-dh-duy-tan-gianh-5-huy-chuong-vang-bac-dong-post1906824.tpo": 1798372899.5251594
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2717,25 +2718,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428454784858647\"",
+      "etag": "W/\"134428464245459186\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"38541ba9f595dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 11:30:22 GMT",
+      "etag": "\"961dd067f795dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 11:42:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "016917ec1ffd287e574ce18033b2fdc3",
+      "etag": "a70283d70b7e3c72b420601beb065b82",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3e6b2ed8be471997b1e9644ce020249c",
+      "etag": "27a1582d6cce2ed267b01984560e8093",
       "modified": "",
       "errors": 0,
       "alerted": false
