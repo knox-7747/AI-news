@@ -2670,7 +2670,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428148351141601\"",
+      "etag": "W/\"134428158510286691\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2682,13 +2682,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f30ee3204ef7eb43f900813b76c33526",
+      "etag": "86debe7984f7e59da0cd6fc7a1d1c381",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4e839848445af1b908466686caab5289",
+      "etag": "cbc58c8c64bbb328f62140851c864cf4",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2696,7 +2696,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 74,
+      "errors": 75,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
