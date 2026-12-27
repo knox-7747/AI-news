@@ -2645,7 +2645,10 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWl9JOFMxaXhtQ3daNTBhYy14LUV2YUJLWE4yVUNfZjIwcDhZZFNsdjh6SjFxREdUazZhRUdVN0cxU2t2Ukc5S2hPNEgwOUpEa3hNejdBaWNFMFFnTXpVVHpRVmIxdmFTTDVJS01MZE5WWlhaVFdKMUlQYTdaMTJjejFMN1hKSWJMc3Q0TWgtSWM5WmNzeVdJcmlnZmg": 1798335957.5135207,
     "https://dantri.com.vn/giao-duc/10-tu-tieng-anh-ky-quac-ngo-viet-sai-chinh-ta-nhung-thuc-chat-lai-dung-20261218230915222.htm": 1798338681.7840614,
     "https://tuoitre.vn/thi-diem-mo-hinh-truong-hoc-xa-hoi-chu-nghia-tu-nam-2027-nhung-truong-nao-duoc-uu-tien-100261225224245868.htm": 1798339563.784464,
-    "https://tienphong.vn/video-thoat-bay-mua-sam-vo-ve-cam-xuc-o-sinh-vien-post1905136.tpo": 1798339563.784464
+    "https://tienphong.vn/video-thoat-bay-mua-sam-vo-ve-cam-xuc-o-sinh-vien-post1905136.tpo": 1798339563.784464,
+    "https://vietnamnet.vn/nhung-tam-bang-dai-hoc-nam-2026-va-cau-chuyen-lay-dong-phia-sau-2588955.html": 1798340500.651723,
+    "https://tienphong.vn/kiem-tien-tu-som-vi-sao-sinh-vien-van-khong-the-de-danh-post1906524.tpo": 1798340500.651723,
+    "https://thanhnien.vn/tac-dong-cua-kiem-tra-hoc-ky-theo-de-chung-voi-hoc-sinh-cuoi-cap-18526122709463258.htm": 1798340545.2818992
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2667,25 +2670,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428130703442247\"",
+      "etag": "W/\"134428140233282086\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2cf66c15a895dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 02:15:03 GMT",
+      "etag": "\"c546eb46ac95dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 02:45:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "af9e0c29ff8592c70a39755c5a4c3949",
+      "etag": "d9eb663ad3980d8f7fd8deb2743d15a8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "42b509b5dc92320a45afdb7318c99286",
+      "etag": "4dc01d0585692e6810c4eaec1256ae2d",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2693,7 +2696,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 72,
+      "errors": 73,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
@@ -2804,6 +2807,22 @@
         "xet"
       ],
       "ts": 1798282001.6015613
+    },
+    {
+      "title": "Tác động của kiểm tra học kỳ theo đề chung với học sinh cuối cấp",
+      "tokens": [
+        "cap",
+        "chung",
+        "cuoi",
+        "dong",
+        "hoc",
+        "kiem",
+        "ky",
+        "sinh",
+        "tac",
+        "tra"
+      ],
+      "ts": 1798340545.2818992
     }
   ]
 }
