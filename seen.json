@@ -2734,7 +2734,8 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLeXo3UFI4a2ZwNWZpWTVlM2JSZEgzTHB0NHNJQThIdHhXNFJLZUg1cVZveFF0cUE1VUhkTGFqSm5XaVdxTnpFX2NfTzVfVm9qYThOdGFvdUVVemczQVdQTWs0RUN0Y2FRWkIwM1RoaDE": 1798411559.9661012,
     "https://thanhnien.vn/tphcm-tinh-toan-mo-rong-xet-tuyen-lop-10-185261227192726051.htm": 1798411589.964781,
     "https://thanhnien.vn/bo-nhiem-gs-pgs-tu-chu-la-phep-thu-ve-ban-linh-va-trach-nhiem-185261227173310794.htm": 1798412504.9784648,
-    "https://dantri.com.vn/thoi-su/de-nghi-bo-gddt-xu-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227212519485.htm": 1798412504.9784648
+    "https://dantri.com.vn/thoi-su/de-nghi-bo-gddt-xu-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227212519485.htm": 1798412504.9784648,
+    "https://giaoducthoidai.vn/mo-co-che-don-chuyen-gia-quoc-te-post804120.html": 1798413357.3349407
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2756,25 +2757,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428860828907823\"",
+      "etag": "W/\"134428868903452277\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"422221555496dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 22:48:04 GMT",
+      "etag": "\"1e38b66d5696dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 23:03:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0981b4c6fb689a9e4e9dcb88b8c7d35a",
+      "etag": "09071197f85abb82f9aafd51771a9071",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "00926b9d62f7b4f64068cec9d73be471",
+      "etag": "6629a4f1a280f5acf5035595ddcb68bd",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2812,7 +2813,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
