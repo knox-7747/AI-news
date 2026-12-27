@@ -2730,7 +2730,9 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2FtU0RkdzQ2WE9DclNreFEzZEI1eHhBZXFQUWxMeTRaOGlOSVFlWkNaU3Uybkk3R0wwR2JIM2F4TlVKWDVBWFdsSzBFcXBlbUtkQWk4NkxPME5FZnlORlNhYXFJekxodktoc3dfdmZZQ2p6aFQzT09IcUg2WkNqQW16ZVBzdjdOcHRqeGRXVXMyLXZsTUE": 1798406161.928317,
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdDVxSzl4aHVPOWxobnVJb0NjUGtkRFFHSFFhcUhaeDBtNGl5NjB2RTNRY3FRUlVwY1liWmJaMEhFYjFRYXQ2TUE3MDQxdDk1REI5TENFY19XT3JNR1Y2NUpCSzQ4MmdpV2xaRDhaYUczWC1zdTFzcGstYWJQRHVlRVhObEdqNlRuQ3ptdWRRZjBQRjBRVVZJYk9zM3VjZ2hmYmxYSEFGT3FTOXo2d0dobVpRYXlGWUtsTlo0cWc2MzNxMkU5S2QxUmlYZllETEt4elhQSWVLRGVycGZhdEhfczlR": 1798407961.1687715,
     "https://vietnamnet.vn/tich-lan-la-ten-goi-cua-dat-nuoc-chau-a-nao-2589034.html": 1798409763.367292,
-    "https://vietnamnet.vn/bo-gd-dt-chot-giam-diem-cong-uu-tien-vao-lop-10-2589072.html": 1798410709.0458837
+    "https://vietnamnet.vn/bo-gd-dt-chot-giam-diem-cong-uu-tien-vao-lop-10-2589072.html": 1798410709.0458837,
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLeXo3UFI4a2ZwNWZpWTVlM2JSZEgzTHB0NHNJQThIdHhXNFJLZUg1cVZveFF0cUE1VUhkTGFqSm5XaVdxTnpFX2NfTzVfVm9qYThOdGFvdUVVemczQVdQTWs0RUN0Y2FRWkIwM1RoaDE": 1798411559.9661012,
+    "https://thanhnien.vn/tphcm-tinh-toan-mo-rong-xet-tuyen-lop-10-185261227192726051.htm": 1798411589.964781
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2752,25 +2754,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428842116561985\"",
+      "etag": "W/\"134428851496842716\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"555ed44f96dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 22:15:50 GMT",
+      "etag": "\"eb992d895196dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 22:28:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "715d90328b3b3a19283764d8acd25520",
+      "etag": "a41b63aab03a67d6f403d164324eaf81",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8e0a04aa4cad1b71ba610a58ddaaaa49",
+      "etag": "a56c80e0c34e1f6948568ba06a4d0827",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3004,6 +3006,21 @@
         "uu"
       ],
       "ts": 1798410709.0458837
+    },
+    {
+      "title": "TP.HCM tính toán mở rộng xét tuyển lớp 10",
+      "tokens": [
+        "10",
+        "lop",
+        "mo",
+        "rong",
+        "tinh",
+        "toan",
+        "tphcm",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798411589.964781
     }
   ]
 }
