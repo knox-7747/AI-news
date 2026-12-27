@@ -2683,7 +2683,9 @@
     "https://dantri.com.vn/giao-duc/truong-pho-thong-co-9-hoc-sinh-duoc-tang-huan-chuong-chiem-gan-13-ca-nuoc-20261226222112012.htm": 1798356698.9429362,
     "https://tienphong.vn/thanh-tra-chinh-phu-chi-ra-hang-loat-vi-pham-tai-nhieu-truong-dai-hoc-post1906746.tpo": 1798356698.9429362,
     "https://news.google.com/rss/articles/CBMiswJBVV95cUxPcS1iUjdnMTNmampQUzE2eGVlY0dQSDYzT01KZnNCZGRhMHNQaXc4UTdwRTJSMlRDTW5mX21LM0FMdG4xWVhzNVVxajlaSFBoX3U1cTJZeGVqTFd5SndtTlptdExoV2p5RXlRQU92N2c4b3RrVU4tY0FKX3RFWVFuNGNSTEplNHhWMS00MTROOEpSSzZ5c0hZczVJbjRpcW1UdXpSeDNFd2FoTlFVYnZSOEIxVTc0Q2RLeWx3aDQwS3hyTGtYaUg2QjRaQkZ2TmNDRWVDdDFqSnFNcHd4clJOUlJad3JONGFSeG10ekJoQ0ZyN0R3ZEJKT3Fwd2RDcy1KbWFYZ2p1b1JQbFIxd3k1d2ctU1dEN0lCWElwRzhZZkhxQmZOVjBLZWV2WkFISkhkV0Y0": 1798358496.4972322,
-    "https://dantri.com.vn/thoi-su/dai-hoc-duy-tan-thu-hoi-huy-bo-van-bang-khong-thuoc-dien-thu-hoi-20261227105203281.htm": 1798360280.1356747
+    "https://dantri.com.vn/thoi-su/dai-hoc-duy-tan-thu-hoi-huy-bo-van-bang-khong-thuoc-dien-thu-hoi-20261227105203281.htm": 1798360280.1356747,
+    "https://vnexpress.net/ba-truong-hoc-moi-sap-xay-tren-nen-dat-nghia-trang-o-tp-hcm-5159479.html": 1798361156.9701266,
+    "https://thanhnien.vn/cho-hoc-sinh-nghi-tet-16-ngay-truong-hoc-o-tphcm-dua-nhieu-phuong-an-18526122715043454.htm": 1798361156.9701266
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2705,7 +2707,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428338189542876\"",
+      "etag": "W/\"134428346720139653\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2717,13 +2719,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8031880f2e31eebd2c6782393d0aefc4",
+      "etag": "337cb6bd52680efa96c7e7c96f647197",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ab7abbebff44cf34d665ab4fa90b2bd5",
+      "etag": "8b617b643a785e2b8576a77b558ab5fc",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2761,7 +2763,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
