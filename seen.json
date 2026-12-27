@@ -2637,7 +2637,9 @@
     "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html": 1798328758.2386312,
     "https://dantri.com.vn/giao-duc/loat-truong-hoc-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-20261226223952098.htm": 1798329705.343812,
     "https://tienphong.vn/hoc-sinh-lop-1-ap-luc-vi-duoc-giao-nhiem-vu-vuot-qua-yeu-cau-sach-giao-khoa-post1906546.tpo": 1798329705.343812,
-    "https://tienphong.vn/vi-sao-truong-dai-hoc-su-pham-hue-pha-rao-post1906571.tpo": 1798330571.816278
+    "https://tienphong.vn/vi-sao-truong-dai-hoc-su-pham-hue-pha-rao-post1906571.tpo": 1798330571.816278,
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwYmlEd2FJdmk2b2NnZElrSjE5Z0ZabXFqODk1emI5U2h5dzZENXZUeGtLdUNNNERiR0NhMVRZbUhkbzhmbzEwbFl1MGtGQXUtQV9QWkRFVG8zX3plbXV2LWtLOGJWVXBZOEdTWjhMWXk4Q1poQWdv": 1798331480.7339537,
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JNmg4ckNOemxNU2hJT3hVVlR6ZG1YaWw0NFdBUEZnVi1UcUFJNGJ4Nmc0enMtSWN3VG5xeEwzR0NrRUtUcjR2LTl6TXo4emhmbTFGcjdNWWVtRlh3TVZoZExpWnlXQmFxbWRwVlE5LUlYWVZPMERN": 1798331480.7339537
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2659,25 +2661,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428040837919721\"",
+      "etag": "W/\"134428050649143951\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d1d9e8369595dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 23:59:59 GMT",
+      "etag": "\"f591bce39495dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 23:57:39 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7ba2781ceadcc5e7f7a469fe54dbefa1",
+      "etag": "b13d76a27df2e72462f645cd4f4dadd9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "077cd45db5783927ecb553fdc244c797",
+      "etag": "9890725580b5341b81891e6849831e33",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2685,7 +2687,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 62,
+      "errors": 63,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
