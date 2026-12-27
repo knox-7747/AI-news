@@ -2636,7 +2636,8 @@
     "https://dantri.com.vn/giao-duc/nhieu-de-xuat-dang-chu-y-ve-thu-tuc-chuyen-truong-cho-hoc-sinh-tu-2027-20261226170016720.htm": 1798327878.4730723,
     "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html": 1798328758.2386312,
     "https://dantri.com.vn/giao-duc/loat-truong-hoc-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-20261226223952098.htm": 1798329705.343812,
-    "https://tienphong.vn/hoc-sinh-lop-1-ap-luc-vi-duoc-giao-nhiem-vu-vuot-qua-yeu-cau-sach-giao-khoa-post1906546.tpo": 1798329705.343812
+    "https://tienphong.vn/hoc-sinh-lop-1-ap-luc-vi-duoc-giao-nhiem-vu-vuot-qua-yeu-cau-sach-giao-khoa-post1906546.tpo": 1798329705.343812,
+    "https://tienphong.vn/vi-sao-truong-dai-hoc-su-pham-hue-pha-rao-post1906571.tpo": 1798330571.816278
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2658,25 +2659,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428033069234460\"",
+      "etag": "W/\"134428040837919721\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ba2edd7e9395dd1:0\"",
-      "modified": "Sat, 26 Dec 2026 23:47:41 GMT",
+      "etag": "\"d1d9e8369595dd1:0\"",
+      "modified": "Sat, 26 Dec 2026 23:59:59 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d3c5055db0089efdee109c302dddd906",
+      "etag": "7ba2781ceadcc5e7f7a469fe54dbefa1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "918529ed4757c9dc2d0f75a1c9ea71bf",
+      "etag": "077cd45db5783927ecb553fdc244c797",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2684,7 +2685,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 61,
+      "errors": 62,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
