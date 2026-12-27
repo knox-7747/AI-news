@@ -2648,7 +2648,8 @@
     "https://tienphong.vn/video-thoat-bay-mua-sam-vo-ve-cam-xuc-o-sinh-vien-post1905136.tpo": 1798339563.784464,
     "https://vietnamnet.vn/nhung-tam-bang-dai-hoc-nam-2026-va-cau-chuyen-lay-dong-phia-sau-2588955.html": 1798340500.651723,
     "https://tienphong.vn/kiem-tien-tu-som-vi-sao-sinh-vien-van-khong-the-de-danh-post1906524.tpo": 1798340500.651723,
-    "https://thanhnien.vn/tac-dong-cua-kiem-tra-hoc-ky-theo-de-chung-voi-hoc-sinh-cuoi-cap-18526122709463258.htm": 1798340545.2818992
+    "https://thanhnien.vn/tac-dong-cua-kiem-tra-hoc-ky-theo-de-chung-voi-hoc-sinh-cuoi-cap-18526122709463258.htm": 1798340545.2818992,
+    "https://dantri.com.vn/giao-duc/hon-30-truong-dai-hoc-cong-bo-phuong-thuc-xet-tuyen-nam-2027-20261226211514780.htm": 1798343190.604324
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2670,25 +2671,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428158510286691\"",
+      "etag": "W/\"134428166978070834\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f45e2a6ac95dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 02:47:44 GMT",
+      "etag": "\"23fe5478b095dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 03:15:05 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "86debe7984f7e59da0cd6fc7a1d1c381",
+      "etag": "451ab958f973c94dc5bcdde236191d3b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "cbc58c8c64bbb328f62140851c864cf4",
+      "etag": "cf435c6952f14876924cc006f4b06ee7",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2748,6 +2749,12 @@
       "alerted": false
     },
     "https://hcmus.edu.vn/wp-json/wp/v2/posts?per_page=10": {
+      "etag": "",
+      "modified": "",
+      "errors": 0,
+      "alerted": false
+    },
+    "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
       "errors": 0,
@@ -2823,6 +2830,23 @@
         "tra"
       ],
       "ts": 1798340545.2818992
+    },
+    {
+      "title": "Hơn 30 trường đại học công bố phương thức xét tuyển năm 2027",
+      "tokens": [
+        "2027",
+        "30",
+        "bo",
+        "cong",
+        "dai",
+        "hoc",
+        "hon",
+        "phuong",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798343190.604324
     }
   ]
 }
