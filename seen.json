@@ -2707,25 +2707,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428356073292919\"",
+      "etag": "W/\"134428364008581301\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"69836dfda95dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 08:12:48 GMT",
+      "etag": "\"cfd89098de95dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 08:45:16 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "93b1cb9881037df011fde53f66d21c43",
+      "etag": "78b6c2484a403e4ce632c0313c72e148",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7609db7fd06b2215824ddf7c133b5294",
+      "etag": "886296b495767328e70943e606160ce4",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2798,7 +2798,7 @@
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798341387.0902092,
+  "last_idle_notify": 1798362991.9528584,
   "recent_titles": [
     {
       "title": "THÔNG BÁO VỀ THỜI GIAN ĐĂNG KÝ TÀI KHOẢN, ĐĂNG KÝ CA THI HSA 2027",
