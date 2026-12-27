@@ -2725,25 +2725,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428501878933679\"",
+      "etag": "W/\"134428507666517197\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e76d2fcfe95dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 12:30:24 GMT",
+      "etag": "\"f891b03d296dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 13:00:26 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1ea331568aa059ec13bc42912ec512ea",
+      "etag": "55b8e64536af883bb901c29a84f3751d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8f28f1764969bb77790bd06dfdc9973d",
+      "etag": "44a462795e85e526afd650643a3814b6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2787,7 +2787,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
