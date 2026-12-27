@@ -48,12 +48,11 @@ SOURCES = [
     ("Tiền Phong", "https://tienphong.vn/rss/giao-duc.rss"),
     ("Giáo Dục & Thời Đại", "https://giaoducthoidai.vn/rss/giao-duc.rss"),
     # RSS trực tiếp của các trường ĐH
-    ("ĐH Công nghệ ĐHQG-HN", "https://uet.vnu.edu.vn/feed/"),
     ("ĐH Ngoại ngữ ĐHQG-HN", "https://ulis.vnu.edu.vn/feed/"),
     ("ĐH Kinh tế Quốc dân", "https://neu.edu.vn/feed/"),
     ("Học viện BCVT (PTIT)", "https://ptit.edu.vn/feed/"),
     # Google News RSS (trong 24h) phủ toàn khối ĐHQG & các ĐH top
-    ("ĐHQG Hà Nội (Toàn khối)", "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
+    ("ĐHQG Hà Nội (Toàn khối)", "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
     ("ĐHQG TP.HCM (Toàn khối)", "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
     ("Các ĐH Top Việt Nam", "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi"),
 ]
