@@ -2664,7 +2664,8 @@
     "https://tienphong.vn/dao-tao-nhan-luc-duong-sat-toc-do-cao-sinh-vien-lam-viec-truoc-khi-tot-nghiep-post1906561.tpo": 1798351299.8251915,
     "https://tienphong.vn/dai-hoc-luat-tphcm-dao-tao-hon-4500-thac-si-tien-si-post1906570.tpo": 1798351299.8251915,
     "https://tienphong.vn/sua-dieu-le-truong-pho-thong-bo-gddt-khong-ha-chuan-co-so-vat-chat-post1906775.tpo": 1798351299.8251915,
-    "https://tienphong.vn/thanh-tra-chinh-phu-chi-ra-hang-loat-vi-pham-tai-dai-hoc-phenikaa-duy-tan-nguyen-tat-thanh-post1906746.tpo": 1798351299.8251915
+    "https://tienphong.vn/thanh-tra-chinh-phu-chi-ra-hang-loat-vi-pham-tai-dai-hoc-phenikaa-duy-tan-nguyen-tat-thanh-post1906746.tpo": 1798351299.8251915,
+    "https://vietnamnet.vn/dhqg-ha-noi-chot-giam-le-phi-du-kien-5-dot-thi-danh-gia-nang-luc-nam-2027-2588991.html": 1798352214.1630986
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2686,25 +2687,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428248821006047\"",
+      "etag": "W/\"134428257030346362\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"171cc0c395dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 05:27:45 GMT",
+      "etag": "\"b289432c795dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 05:57:46 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a0aed985bb5df4b5d795533748b1ff13",
+      "etag": "379e22e8f7dfc6daadab108a45816d18",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d8bec51e2ef534f178fdafe89e5ed42b",
+      "etag": "c5f115966575289c2f41705da69ba446",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2742,13 +2743,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2772,7 +2773,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -2878,6 +2879,28 @@
         "tieng"
       ],
       "ts": 1798350397.1895204
+    },
+    {
+      "title": "ĐH Quốc gia Hà Nội chốt giảm lệ phí, dự kiến 5 đợt thi Đánh giá năng lực năm 2027",
+      "tokens": [
+        "2027",
+        "chot",
+        "danh",
+        "dh",
+        "dot",
+        "du",
+        "gia",
+        "giam",
+        "hanoi",
+        "kien",
+        "le",
+        "luc",
+        "nang",
+        "phi",
+        "quoc",
+        "thi"
+      ],
+      "ts": 1798352214.1630986
     }
   ]
 }
