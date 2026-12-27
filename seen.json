@@ -2677,19 +2677,19 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428230479281782\"",
+      "etag": "W/\"134428232294864139\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3d32a625bf95dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 05:00:09 GMT",
+      "etag": "\"c5fd593ec195dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 05:15:09 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f9ee694cba15184f651a6f24865746cf",
+      "etag": "bc20761a7289f2787dc1ba4c01478191",
       "modified": "",
       "errors": 0,
       "alerted": false
