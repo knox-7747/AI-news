@@ -2696,7 +2696,8 @@
     "https://dantri.com.vn/giao-duc/nhat-duoc-50-trieu-dong-khi-di-gia-su-ve-nu-sinh-vien-trinh-bao-cong-an-20261227171045239.htm": 1798369300.3619077,
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vWVUtZjZYMm1CX0VWLU45cG11bE5QdG5waVlxbFo1bFVKVS1yZGxQcUN2NVFuY1dSeHVlalZyQV9DT205UzlkdElObVM4X0EtUzQ5UVdR": 1798371089.411597,
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3bE42MG9rTGhjRUdKUDJGRHNjSkFjc3FZTmQwQWlueGczcmQtRTh0VWdfQ2VZb0FvdmxuV3BBV2g3TUxuVmNoTUFwNTFERFRmS0JMNVZn": 1798371089.411597,
-    "https://tienphong.vn/kinh-ngu-nguyen-huu-kim-son-cua-dh-duy-tan-gianh-5-huy-chuong-vang-bac-dong-post1906824.tpo": 1798372899.5251594
+    "https://tienphong.vn/kinh-ngu-nguyen-huu-kim-son-cua-dh-duy-tan-gianh-5-huy-chuong-vang-bac-dong-post1906824.tpo": 1798372899.5251594,
+    "https://tienphong.vn/sinh-vien-dh-duy-tan-gianh-giai-nhat-cuoc-thi-ai4industry-challenge-2026-post1906830.tpo": 1798373764.1053786
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2718,25 +2719,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428464245459186\"",
+      "etag": "W/\"134428472874924286\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"961dd067f795dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 11:42:52 GMT",
+      "etag": "\"20267080f995dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 11:57:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a70283d70b7e3c72b420601beb065b82",
+      "etag": "3d059ec535e292f642a60b5765270610",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "27a1582d6cce2ed267b01984560e8093",
+      "etag": "70d80c2e39386b03084f26a6b17590cf",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2774,7 +2775,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
