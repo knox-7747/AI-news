@@ -2655,7 +2655,12 @@
     "https://hcmus.edu.vn/thong-bao-nghi-tet-duong-lich-nam-2027-doi-voi-sinh-vien-trinh-do-dai-hoc-he-chinh-quy": 1798345881.0298042,
     "https://tuoitre.vn/sinh-vien-cac-nuoc-chau-a-nghi-tet-2027-noi-3-ngay-noi-74-ngay-100261227095651395.htm": 1798346770.8822713,
     "https://dantri.com.vn/thoi-su/cong-bo-loat-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227094345541.htm": 1798347704.1597657,
-    "https://dantri.com.vn/giao-duc/yeu-cau-toi-thieu-ve-thanh-tich-de-xet-giao-su-pho-giao-su-tu-nam-2027-20261226155837464.htm": 1798348562.1503797
+    "https://dantri.com.vn/giao-duc/yeu-cau-toi-thieu-ve-thanh-tich-de-xet-giao-su-pho-giao-su-tu-nam-2027-20261226155837464.htm": 1798348562.1503797,
+    "https://giaoducthoidai.vn/an-giang-chot-phuong-thuc-tuyen-sinh-lop-10-nam-hoc-2027-2028-post804324.html": 1798350370.5538983,
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE13VWRWLU10enVFRjcwRnY4VWJnbHl0WllxdzBaeENnelJ0YTdvV2ZDMXdHM1h1NE96RlRpNDJpYzZKdEZoSklYZmJ0N3NVeGdZVF81UzJDMktMekxFTE43ZmVWYS1RckIxQ2RtM2xhbTdTc3pfc0hQOEt3": 1798350370.5538983,
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DalJmVFlYay1HRnlQelhkNXhTeDJ1RUUzQ21aelZLYmptb3NWZElrV2tWNjI1cnVJNnVhQ3BhRGZNMkdYcDlwUDVmOXd4OG84U0tNWE40YXB1Q21lRmo5NnlxT0laR3JxZk9PeVF3aU9zaUUwbU52Nm5B": 1798350370.5538983,
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iX1JvaFA5OGNrNTZoWV9ZWFJVM2cybFNZSHdkaVBRNDIyaE1maTlmRklNVjNycFhSbzNMazYyU09xRjRranNDZjRpRk96dy1MLU5vUTdqZ0loa3p1ZDNjUmJJWGg5cmQyRzV5OGJVS0xFcXF5Q1dz": 1798350370.5538983,
+    "https://giaoducthoidai.vn/bac-ninh-chon-tieng-anh-la-mon-thi-thu-3-vao-lop-10-post804330.html": 1798350397.1895204
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2677,7 +2682,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428232294864139\"",
+      "etag": "W/\"134428238675303468\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2689,13 +2694,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "bc20761a7289f2787dc1ba4c01478191",
+      "etag": "f106c54c2eb719d90ad82dbf757ef3a0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "87fc1a0907192aa8b615a9dddc595b8b",
+      "etag": "ddab037668166c4530067c07850081ce",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2853,6 +2858,22 @@
         "xet"
       ],
       "ts": 1798343190.604324
+    },
+    {
+      "title": "Bắc Ninh chọn tiếng Anh là môn thi thứ 3 vào lớp 10",
+      "tokens": [
+        "10",
+        "anh",
+        "bac",
+        "chon",
+        "lop",
+        "mon",
+        "ninh",
+        "thi",
+        "thu",
+        "tieng"
+      ],
+      "ts": 1798350397.1895204
     }
   ]
 }
