@@ -2716,7 +2716,8 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUZsSDZuOEN2S1VqR0g4WnVVRGtmampUSDNvbFEwS0J4YkNvSXRVSjFvTi1OMzlLZnduYVY2dlZrLTFjb0tlSmxOZ0ZuZWJHZG1fTVRxOFEzdzlYc1FiZm1zSWlTdXB4TjFMMW5OUF9DVjJTaEIyQUdJQ2FJTUozWVNKZVdhUQ": 1798380957.7477665,
     "https://tuoitre.vn/sinh-vien-dh-duy-tan-dat-giai-nhi-giong-hat-tre-toan-quoc-2026-100261227140859085.htm": 1798383699.0235455,
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRjBfekFZVEdPamZnMWJzWG4wVXNPOE0xbk1yYzJsVU1LTVlUYU13Q2p4amhCMEI4SnRQRGRUODB6Mm96SlExZHBLd3d4WUZDejF0NnduaXB4UktVZGdmZWxjU0dXMW9MNFhz": 1798384573.6351533,
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZFZDRldXUjBkSFJ2SWNmencwZmIyYkdiZlZhZjg4bFdKRXh3Y0dfMlU2bnNra0xoUVpKQV91VS1nZ1BaaHBnVTNacXRsUzA": 1798384573.6351533
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZFZDRldXUjBkSFJ2SWNmencwZmIyYkdiZlZhZjg4bFdKRXh3Y0dfMlU2bnNra0xoUVpKQV91VS1nZ1BaaHBnVTNacXRsUzA": 1798384573.6351533,
+    "https://dantri.com.vn/giao-duc/cong-bo-sinh-vien-5-tot-cap-trung-uong-va-sao-thang-gieng-2026-20261227205406144.htm": 1798388164.814608
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2738,25 +2739,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428608490368563\"",
+      "etag": "W/\"134428617289568026\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3a78bf4e1996dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 15:45:33 GMT",
+      "etag": "\"f5da87671b96dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 16:00:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0b98c236f671a820628db9cb4ebf8d8a",
+      "etag": "2ce893462ecb910772ca1975a34938ef",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "611f8421378ed35415ef9cd8c16bc4af",
+      "etag": "0ab3af3e4a019b439c726b776bffd1b8",
       "modified": "",
       "errors": 0,
       "alerted": false
