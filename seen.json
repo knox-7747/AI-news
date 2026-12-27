@@ -2643,7 +2643,9 @@
     "https://thanhnien.vn/cham-soc-kenh-so-tot-hon-de-lam-tot-vai-tro-ket-noi-thi-truong-lao-dong-185261226201519016.htm": 1798333300.8677616,
     "https://dantri.com.vn/giao-duc/nam-sinh-kiem-hon-330-trieu-tu-nghien-cuu-ai-trung-tuyen-dao-tao-nhan-tai-20261226195239128.htm": 1798334162.569577,
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWl9JOFMxaXhtQ3daNTBhYy14LUV2YUJLWE4yVUNfZjIwcDhZZFNsdjh6SjFxREdUazZhRUdVN0cxU2t2Ukc5S2hPNEgwOUpEa3hNejdBaWNFMFFnTXpVVHpRVmIxdmFTTDVJS01MZE5WWlhaVFdKMUlQYTdaMTJjejFMN1hKSWJMc3Q0TWgtSWM5WmNzeVdJcmlnZmg": 1798335957.5135207,
-    "https://dantri.com.vn/giao-duc/10-tu-tieng-anh-ky-quac-ngo-viet-sai-chinh-ta-nhung-thuc-chat-lai-dung-20261218230915222.htm": 1798338681.7840614
+    "https://dantri.com.vn/giao-duc/10-tu-tieng-anh-ky-quac-ngo-viet-sai-chinh-ta-nhung-thuc-chat-lai-dung-20261218230915222.htm": 1798338681.7840614,
+    "https://tuoitre.vn/thi-diem-mo-hinh-truong-hoc-xa-hoi-chu-nghia-tu-nam-2027-nhung-truong-nao-duoc-uu-tien-100261225224245868.htm": 1798339563.784464,
+    "https://tienphong.vn/video-thoat-bay-mua-sam-vo-ve-cam-xuc-o-sinh-vien-post1905136.tpo": 1798339563.784464
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2665,7 +2667,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428122286505797\"",
+      "etag": "W/\"134428130703442247\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2677,13 +2679,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0f6038c5682927fb35c3f7f569f5ddf4",
+      "etag": "af9e0c29ff8592c70a39755c5a4c3949",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2d746fc20999a9fcbbe4e769a8909f5c",
+      "etag": "42b509b5dc92320a45afdb7318c99286",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2691,7 +2693,7 @@
     "https://uet.vnu.edu.vn/feed/": {
       "etag": "",
       "modified": "",
-      "errors": 71,
+      "errors": 72,
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
