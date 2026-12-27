@@ -2671,7 +2671,10 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ydkF5ZVNPcDlyYzAwRnBIQVQ0emp3c0tJakFyV29vMmNFdzR5YUpyMnRJWGlLbEhtNVZFMExLdlprUWhlQ0pvV0g4NjA1LVA5THVCSEpRREFsdklWSzNNTWNWSmRLel80RHJ2bA": 1798353079.7760975,
     "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfYUhKV0gxeWFZU052UWJ1bmlnbTYyN21NYzVMU0t6emNvYXdnYzliUnBiZXRuTWFGZmNsYVM0UkwwVkgweVRvUk5YamJuWnYxVVFBWC1nZDNEVV9ETnJyUmUtWmxlbWtkVTF6NVdCT0NkOFBILV94OE9R": 1798353079.7760975,
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGowVUFsYmVTSXhrZEpkc3cwbmoybGxVaWdqQTFCOTBzRm9PcndqQnpqd0F3dnVFU2k2NHIwQmJraFV4MjhhMWJTaDdTS0ExX0pTWERnZmFVOHVpRDdHbnpraXJaN3M4VjFkaTVHUmY1b1JObGVndnBPc1UtQ3V5cUNEXzg5NmdEeHFEWWUzNnNuM0ZpY2dtODJISzludmxkOFFUbGRwSEtRS3BnbFphLTMzOVkwOTVMQndCeFJHTnM4X1g4": 1798353079.7760975,
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVFvQVdhUUNpVDRyUlZiVndVREloUUczYVNiWTNzXzVxYl80cC1GYzdZRlRXVkhjbDQzRF8zbUpvbU9GYkdIZTRWNFRpWjhpcjZxdlpwZUFyRkVXZ2dDaE5lTFhqcEJJWWoyaG9jR1d3Tk9GSzBtcXJrSGN6eXhZMnVva0lUS1NZRG9WeXVnQkRDMEhzbFBJdWV3dkh5dGJLSU1DTzRfY1ptUlR2": 1798353079.7760975
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVFvQVdhUUNpVDRyUlZiVndVREloUUczYVNiWTNzXzVxYl80cC1GYzdZRlRXVkhjbDQzRF8zbUpvbU9GYkdIZTRWNFRpWjhpcjZxdlpwZUFyRkVXZ2dDaE5lTFhqcEJJWWoyaG9jR1d3Tk9GSzBtcXJrSGN6eXhZMnVva0lUS1NZRG9WeXVnQkRDMEhzbFBJdWV3dkh5dGJLSU1DTzRfY1ptUlR2": 1798353079.7760975,
+    "https://thanhnien.vn/nhung-dieu-dau-tien-cua-giao-duc-viet-nam-nam-2026-185261227093738623.htm": 1798354897.4961636,
+    "https://vietnamnet.vn/me-nuoi-ke-chuyen-nguoi-anh-ca-nghi-hoc-nuoi-em-thanh-thu-khoa-2588989.html": 1798354897.4961636,
+    "https://giaoducthoidai.vn/hung-yen-tap-huan-nang-cao-chat-luong-on-thi-tot-nghiep-thpt-mon-ngu-van-post804326.html": 1798354937.2467206
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2693,25 +2696,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428275015866776\"",
+      "etag": "W/\"134428284859814698\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"29143363cb95dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 06:27:46 GMT",
+      "etag": "\"54dd6d88c795dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 06:00:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a7771e395600e579c21aa6d2cf1ec7c4",
+      "etag": "dade8247a8b9b50e0f2c1612048ada73",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "722e59352149f46081fe1c958eb7b661",
+      "etag": "236e901c3e05bda48af302ec96a15a5f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2907,6 +2910,28 @@
         "thi"
       ],
       "ts": 1798352214.1630986
+    },
+    {
+      "title": "Hưng Yên tập huấn nâng cao chất lượng ôn thi tốt nghiệp THPT môn Ngữ văn",
+      "tokens": [
+        "cao",
+        "chat",
+        "huan",
+        "hung",
+        "luong",
+        "mon",
+        "nang",
+        "nghiep",
+        "ngu",
+        "on",
+        "tap",
+        "thi",
+        "thpt",
+        "tot",
+        "van",
+        "yen"
+      ],
+      "ts": 1798354937.2467206
     }
   ]
 }
