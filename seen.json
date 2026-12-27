@@ -2732,7 +2732,9 @@
     "https://vietnamnet.vn/tich-lan-la-ten-goi-cua-dat-nuoc-chau-a-nao-2589034.html": 1798409763.367292,
     "https://vietnamnet.vn/bo-gd-dt-chot-giam-diem-cong-uu-tien-vao-lop-10-2589072.html": 1798410709.0458837,
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLeXo3UFI4a2ZwNWZpWTVlM2JSZEgzTHB0NHNJQThIdHhXNFJLZUg1cVZveFF0cUE1VUhkTGFqSm5XaVdxTnpFX2NfTzVfVm9qYThOdGFvdUVVemczQVdQTWs0RUN0Y2FRWkIwM1RoaDE": 1798411559.9661012,
-    "https://thanhnien.vn/tphcm-tinh-toan-mo-rong-xet-tuyen-lop-10-185261227192726051.htm": 1798411589.964781
+    "https://thanhnien.vn/tphcm-tinh-toan-mo-rong-xet-tuyen-lop-10-185261227192726051.htm": 1798411589.964781,
+    "https://thanhnien.vn/bo-nhiem-gs-pgs-tu-chu-la-phep-thu-ve-ban-linh-va-trach-nhiem-185261227173310794.htm": 1798412504.9784648,
+    "https://dantri.com.vn/thoi-su/de-nghi-bo-gddt-xu-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227212519485.htm": 1798412504.9784648
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2754,25 +2756,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428851496842716\"",
+      "etag": "W/\"134428860828907823\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"eb992d895196dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 22:28:02 GMT",
+      "etag": "\"422221555496dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 22:48:04 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a41b63aab03a67d6f403d164324eaf81",
+      "etag": "0981b4c6fb689a9e4e9dcb88b8c7d35a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a56c80e0c34e1f6948568ba06a4d0827",
+      "etag": "00926b9d62f7b4f64068cec9d73be471",
       "modified": "",
       "errors": 0,
       "alerted": false
