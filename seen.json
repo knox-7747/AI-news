@@ -2729,7 +2729,8 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yQUZYZjdIOXB1T0hLRG9GTDNscHJ5MklJWWtGSHZ2anJYVGNkeG5YODRPcGVpdVJzcWxYX1hoQ0U0OGRodGlqdW5TOV85ZTBJWkdrUVAwdzBqc3FxV2RfSzFRclFfSkkyRU93c3l4Vm8": 1798406161.928317,
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2FtU0RkdzQ2WE9DclNreFEzZEI1eHhBZXFQUWxMeTRaOGlOSVFlWkNaU3Uybkk3R0wwR2JIM2F4TlVKWDVBWFdsSzBFcXBlbUtkQWk4NkxPME5FZnlORlNhYXFJekxodktoc3dfdmZZQ2p6aFQzT09IcUg2WkNqQW16ZVBzdjdOcHRqeGRXVXMyLXZsTUE": 1798406161.928317,
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdDVxSzl4aHVPOWxobnVJb0NjUGtkRFFHSFFhcUhaeDBtNGl5NjB2RTNRY3FRUlVwY1liWmJaMEhFYjFRYXQ2TUE3MDQxdDk1REI5TENFY19XT3JNR1Y2NUpCSzQ4MmdpV2xaRDhaYUczWC1zdTFzcGstYWJQRHVlRVhObEdqNlRuQ3ptdWRRZjBQRjBRVVZJYk9zM3VjZ2hmYmxYSEFGT3FTOXo2d0dobVpRYXlGWUtsTlo0cWc2MzNxMkU5S2QxUmlYZllETEt4elhQSWVLRGVycGZhdEhfczlR": 1798407961.1687715,
-    "https://vietnamnet.vn/tich-lan-la-ten-goi-cua-dat-nuoc-chau-a-nao-2589034.html": 1798409763.367292
+    "https://vietnamnet.vn/tich-lan-la-ten-goi-cua-dat-nuoc-chau-a-nao-2589034.html": 1798409763.367292,
+    "https://vietnamnet.vn/bo-gd-dt-chot-giam-diem-cong-uu-tien-vao-lop-10-2589072.html": 1798410709.0458837
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2751,25 +2752,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428833032178624\"",
+      "etag": "W/\"134428842116561985\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"15a160b4e96dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 22:03:03 GMT",
+      "etag": "\"555ed44f96dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 22:15:50 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8d6f876ded4e93bb030e0ae725812d52",
+      "etag": "715d90328b3b3a19283764d8acd25520",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "35caf9391d12422dc2034d66a973b624",
+      "etag": "8e0a04aa4cad1b71ba610a58ddaaaa49",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2987,6 +2988,22 @@
         "yen"
       ],
       "ts": 1798354937.2467206
+    },
+    {
+      "title": "Bộ GD-ĐT chốt giảm điểm cộng ưu tiên vào lớp 10",
+      "tokens": [
+        "10",
+        "bo",
+        "chot",
+        "cong",
+        "diem",
+        "gddt",
+        "giam",
+        "lop",
+        "tien",
+        "uu"
+      ],
+      "ts": 1798410709.0458837
     }
   ]
 }
