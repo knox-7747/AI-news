@@ -2714,7 +2714,9 @@
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk9QVDFFcGU2YWhVbTJVd0NMUkRmeVJQczg1Y2ZLY1ZMRnBkcUdITFF4MTdBd2o2SjhneFpwb3NEa2V6UW1JQ3FZZjViVEtlUmZEdnFteWw5M1J2T1VuSzVXYUxTcmtjR1JoLWRrWXQzd2t3N1E0RTFCMHd0TXdvb2dkR2NkVFE": 1798380957.7477665,
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBdVl4ZXhhMGVPcTl5WFJtM0JzbWFJZ01mdkdnWkg1UUlSRW9RQkx2RmpJM2d2WWJKWDk4NjZkRVI2WTR4ZXdfcnRDeENZNUZENHVmcE9lS2k3dW9jZGhFS3FrbDFVV1VaNmFIS3AycFZVU21jZWlDZzR3Vks": 1798380957.7477665,
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUZsSDZuOEN2S1VqR0g4WnVVRGtmampUSDNvbFEwS0J4YkNvSXRVSjFvTi1OMzlLZnduYVY2dlZrLTFjb0tlSmxOZ0ZuZWJHZG1fTVRxOFEzdzlYc1FiZm1zSWlTdXB4TjFMMW5OUF9DVjJTaEIyQUdJQ2FJTUozWVNKZVdhUQ": 1798380957.7477665,
-    "https://tuoitre.vn/sinh-vien-dh-duy-tan-dat-giai-nhi-giong-hat-tre-toan-quoc-2026-100261227140859085.htm": 1798383699.0235455
+    "https://tuoitre.vn/sinh-vien-dh-duy-tan-dat-giai-nhi-giong-hat-tre-toan-quoc-2026-100261227140859085.htm": 1798383699.0235455,
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRjBfekFZVEdPamZnMWJzWG4wVXNPOE0xbk1yYzJsVU1LTVlUYU13Q2p4amhCMEI4SnRQRGRUODB6Mm96SlExZHBLd3d4WUZDejF0NnduaXB4UktVZGdmZWxjU0dXMW9MNFhz": 1798384573.6351533,
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZFZDRldXUjBkSFJ2SWNmencwZmIyYkdiZlZhZjg4bFdKRXh3Y0dfMlU2bnNra0xoUVpKQV91VS1nZ1BaaHBnVTNacXRsUzA": 1798384573.6351533
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2736,25 +2738,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428571926343984\"",
+      "etag": "W/\"134428580763291345\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"165789b9c96dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 14:15:28 GMT",
+      "etag": "\"d9d56941396dd1:0\"",
+      "modified": "Sun, 27 Dec 2026 15:00:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1e2fed2135b7e8a6e0d77481343cb6b5",
+      "etag": "61adb7020f8bcec295efeb7ae465eb26",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8c3346770edc3411b5093326db5c181c",
+      "etag": "1301c190c62d3dcdf8c0f4ab090bdcb0",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2792,13 +2794,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2822,12 +2824,12 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W52",
-  "last_idle_notify": 1798362991.9528584,
+  "last_idle_notify": 1798384594.841959,
   "recent_titles": [
     {
       "title": "THÔNG BÁO VỀ THỜI GIAN ĐĂNG KÝ TÀI KHOẢN, ĐĂNG KÝ CA THI HSA 2027",
