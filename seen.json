@@ -2744,7 +2744,8 @@
     "https://vnexpress.net/duong-dua-nu-sinh-bach-khoa-den-cac-hoi-nghi-ai-top-dau-the-gioi-5155853.html": 1798417885.546491,
     "https://dantri.com.vn/giao-duc/hoc-sinh-mot-truong-o-ha-noi-nghi-hoc-do-ret-dam-duoi-10-do-c-20261228064903444.htm": 1798417885.546491,
     "https://thanhnien.vn/truong-dh-nguyen-tat-thanh-dao-tao-nguon-nhan-luc-chat-luong-cao-san-sang-hoi-nhap-185261227180019605.htm": 1798419712.2879226,
-    "https://thanhnien.vn/cuoc-thi-toan-quoc-te-do-mot-cong-ty-to-chuc-so-gd-dt-tphcm-co-5-yeu-cau-185261227201601519.htm": 1798419737.799921
+    "https://thanhnien.vn/cuoc-thi-toan-quoc-te-do-mot-cong-ty-to-chuc-so-gd-dt-tphcm-co-5-yeu-cau-185261227201601519.htm": 1798419737.799921,
+    "https://dantri.com.vn/giao-duc/modern-school-tour-2026-ket-noi-va-lan-toa-niem-vui-hoc-duong-20261225160138010.htm": 1798420578.3718762
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2766,25 +2767,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428932183021630\"",
+      "etag": "W/\"134428940880320883\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"79e968cc6496dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 00:45:56 GMT",
+      "etag": "\"ef6096326796dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 01:03:06 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e9e5317c94a6b98eac1740369aa852f6",
+      "etag": "d5e38bfab0e0f2036238ace1e46caa04",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "dbc66eb50575f99e1b0e246d60b33bb1",
+      "etag": "2c900988a4c09a68bf18654b358989b0",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2822,7 +2823,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
