@@ -2829,7 +2829,8 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IdHphLUhISlBXVHI0blBVeE54OE1zbjE4N2NKM2xMbHRzcnFFVm1RWjJUby1JWmFuaHlkQURBazEwa1IyZEZTajB1SFROZzNFdldlUUJGd1p0dzBaTnVzSVJXc0xXeHhndDZYVW9GM3FxNXhTdGlz": 1798443081.5123117,
     "https://vietnamnet.vn/3-dai-hoc-cong-lap-o-tphcm-cong-bo-tuyen-sinh-co-nhieu-diem-moi-2589154.html": 1798443112.5844567,
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODRtWnhYUHVjclN2WHVCUzFWNWdPeld4Wk1mcmdXYjB5QUhQR3Z3RlYyMGVTalJwcWpoa0hGZGxIbVR6SlhPS25aS1E3VjBMQWZBVzFjb0hPZ0d6MmlJZHVnUE9vVzZJYlM0LVNGVEEwVUVrQVBQQ1k5WGhJU05qcUlTbXU1Nl9iZGJyX0Uwekh3ZmUyb2ljUWhiQUhqMXFm": 1798443962.9491909,
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2c4SGdZcEpiMmxqR2s0M21lYUFWQ05yNVd2SEs5SFplbUNoX1pIRElBQWE5cW5XQ1h0dEYteGRMRmhTS3VjWXZld2sySHZCT3JlYmdmeDZTY1JmcC0xTElPZmFMczBTSU1DZXVNZ2VranpwbEZHV1VjLTkyOEV5TUFPNmMtUF9TVkZyOEpuREFiV2lBekpIX2FzVGRBbVF6OExuN3kwZkUwRlpydk93Zk1lOTJsRGRFT0g0dlU4Slc": 1798443962.9491909
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2c4SGdZcEpiMmxqR2s0M21lYUFWQ05yNVd2SEs5SFplbUNoX1pIRElBQWE5cW5XQ1h0dEYteGRMRmhTS3VjWXZld2sySHZCT3JlYmdmeDZTY1JmcC0xTElPZmFMczBTSU1DZXVNZ2VranpwbEZHV1VjLTkyOEV5TUFPNmMtUF9TVkZyOEpuREFiV2lBekpIX2FzVGRBbVF6OExuN3kwZkUwRlpydk93Zk1lOTJsRGRFT0g0dlU4Slc": 1798443962.9491909,
+    "https://hcmus.edu.vn/truong-dai-hoc-khoa-hoc-tu-nhien-co-10-tap-the-14-ca-nhan-duoc-dang-uy-dhqg-hcm-khen-thuong-nam-2026": 1798444902.0484655
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2851,25 +2852,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429174985940318\"",
+      "etag": "W/\"134429184532745340\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5ba314ff9c96dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 07:28:12 GMT",
+      "etag": "\"e752b1179f96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 07:43:13 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d25aee40ce40c0731efef1ddf6432d67",
+      "etag": "29c48d8250038c89191fc0a0abded65f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "98373169e5aa9e945fa73c3a2f636a97",
+      "etag": "b03843214ceed83527083d3b1c9b1f88",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2887,7 +2888,7 @@
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"50f7aa74ca2db751646c6f2051fd236e\"",
+      "etag": "\"856ff7a798a123d8efb8bff93020e5f9\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2907,13 +2908,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2937,7 +2938,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 2,
+      "errors": 3,
       "alerted": false
     }
   },
