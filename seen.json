@@ -2818,7 +2818,11 @@
     "https://tuoitre.vn/chuyen-tu-truong-tu-sang-truong-cong-lop-10-bo-gd-dt-bac-de-xuat-cua-quang-tri-100261228104054061.htm": 1798440365.0094268,
     "https://tuoitre.vn/khanh-thanh-truong-tieu-hoc-le-huu-trac-voi-30-phong-hoc-o-binh-hung-hoa-1002612281240309.htm": 1798440365.0094268,
     "https://giaoducthoidai.vn/nguoi-anh-ca-chap-canh-uoc-mo-cho-em-ut-thanh-thu-khoa-post804386.html": 1798440365.0094268,
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ra2xnUHdqaWd2S2FkeU5SODB4d3hJdXpadXJ0ZEpEUi1OOEE4by1RX3FHSXM5Ri03YVRBclpWMmRBYVJYZ1l3QjhyMjJFd0EwQlNSRkQ4dDk4cDR1dDJpY0JwdEM2T2pIS2Z4aXdRbTdTSTRxU1BGNg": 1798440365.0094268
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ra2xnUHdqaWd2S2FkeU5SODB4d3hJdXpadXJ0ZEpEUi1OOEE4by1RX3FHSXM5Ri03YVRBclpWMmRBYVJYZ1l3QjhyMjJFd0EwQlNSRkQ4dDk4cDR1dDJpY0JwdEM2T2pIS2Z4aXdRbTdTSTRxU1BGNg": 1798440365.0094268,
+    "https://tienphong.vn/ly-do-tre-lon-len-trong-bao-luc-de-tro-thanh-nguoi-gay-bao-luc-post1906466.tpo": 1798442163.219195,
+    "https://ulis.vnu.edu.vn/trao-thu-cam-on-to-dieu-tra-cong-an-phuong-tu-liem-ghi-nhan-su-phoi-hop-kip-thoi-trong-vu-viec-bat-coc-online": 1798442163.219195,
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00Z1lYNEVqOGNXblAydm1qVHRuamVHWTNCOExzTTdrdE44YjBWZFNXZ0p4dlJDNDBQVFBrczIxM3hqazdOT3hjOXdLdw": 1798442163.219195,
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0tCM2ptZTZfOTRxSmw0MUdJbThCZVg5UXhYYjViMGMxckdUbFZGM2w1LWlkQ0NDQlZiRlZOcjRyZmpwbDBSWEdCdWRkWk44Vm1naEcxU0tsb1FrODFwV1ZGN2c4NlR4OEJhS2RHOE03cEFZRHktaVRPRWMwZVl6UlpLRjF5aWlla1Q5VXdMZXJwMkt4LTNwMnBrWUU3V1pZcmdUVUUzbC1mTGhpUE1ZMkp2dEVLM1hIVUQwUXFXZ0k": 1798442163.219195
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2840,25 +2844,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429148532223336\"",
+      "etag": "W/\"134429156344787287\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e923864f9596dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 06:33:11 GMT",
+      "etag": "\"20598b1e9796dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 06:46:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a18601f00cd4ffc8c8bb2af4e4e871e0",
+      "etag": "85f321f045c41b9f8ad0f351f2f534c9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7ea27508c7cf99aa9b27a156e926423d",
+      "etag": "d3e331391883546fbe6bf8916cf8373c",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2870,8 +2874,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"fe43f0149476e3f2ea0de064ca9d6b80-gzip\"",
-      "modified": "Mon, 28 Dec 2026 01:51:26 GMT",
+      "etag": "\"860f80c372e71771ff62d081aae6e4a9-gzip\"",
+      "modified": "Mon, 28 Dec 2026 07:14:32 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -2896,13 +2900,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 3,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 2,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
