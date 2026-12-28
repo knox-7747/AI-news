@@ -2801,7 +2801,11 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkZiUlpKY25lUmpuQ2hNN2JiOW9GS0Q1cWFMZGx6M3dka0E2NzQtanRiR2Yzc0dfOTljcHd5RzN1eXU5NjZmMER6NzJyT21iNEhEV3NwZnRjSlRQTEZtRFlyUUd5a2J1R09WQlNJdmFJQTNYeVhPU0RSOVozWDFLM3ByWXY5QjBNUkhmM0VsenZNeFZJWWc": 1798435881.9332662,
     "https://dantri.com.vn/giao-duc/thi-vao-lop-10-o-tphcm-thi-sinh-lam-bai-chuyen-150-phut-20261228113740882.htm": 1798435908.492682,
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVE5eVd2UHNGTnREMUNTMTF0Ui01T19QaXdPSHd4UVZBUGpMQ1czQXRpQUdYc3JZd0tFOFViNlN6c2ZVMTkycnB1bG9aUlRIS3B3OEozUVJnakhZYWdlbC00Nl9rZFpraEhzTDdZd2xQV1czLVdxS2NSenREc3FSakR2dkloX2JtbEdPaE9hbTNaU041SlFkVFd1Q0ZaaGVr": 1798436776.0901787,
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTGgya3NXZi1RcXkzaURPcVZkNVVKcEFwSENxZ0xNMkt2MV90ejQtUU00MWh5MXhWZVlvRV9ya1k1VTJMR3JENURsTDI3UGFsQ0R3bFhqeTZleEE": 1798436776.0901787
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTGgya3NXZi1RcXkzaURPcVZkNVVKcEFwSENxZ0xNMkt2MV90ejQtUU00MWh5MXhWZVlvRV9ya1k1VTJMR3JENURsTDI3UGFsQ0R3bFhqeTZleEE": 1798436776.0901787,
+    "https://dantri.com.vn/giao-duc/cac-truong-quan-doi-bat-dau-so-tuyen-tu-151-20261228121055940.htm": 1798437716.9507172,
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMGJLNjVfWkJMZUNMUFl0eF9VbjAxbExId3c5ZW9LYVNmN1BEWHdKUTNaNGY3cTIxWWZrNl84RE9DbnprZzRQamQzeDVyOG9lQi1uT0JLcUF0UnA1eVJzMTJCVm1LS1N1Q3pvQUVkSjNoN1FVemtPQjRremF4VTkzVDExaEZHdw": 1798437716.9507172,
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckwxdnFUVElZOGtnc21sSDdLcklFaDg4cEE0YmFfYUt4NVJ0QzhwRy05djNCNUxsaVhIeVZFbHdidHBZLUIycUk2YWF3ajljdjVLTFFoWEtlQkFvd0NDeW1mRWhYcDBnTG9vTHhpZWZyV09LQllhbjdJYnJ1aVN2cHMySUh6UnI0N3JBZjgxMWdzdGpxbVE1dVdlTEtEUWhlaEVLTEwyN1ozQQ": 1798437716.9507172,
+    "https://giaoducthoidai.vn/so-gddt-tphcm-cong-bo-thong-tin-ve-ky-thi-tuyen-sinh-lop-10-nam-2027-post804419.html": 1798437769.978968
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2823,25 +2827,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429102850345841\"",
+      "etag": "W/\"134429112533094859\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"535998d48a96dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 05:18:10 GMT",
+      "etag": "\"3eb4e4528e96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 05:43:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "264aed47043500de2d8c1d17be8533b7",
+      "etag": "871dbe669e9df916613a7ca6bb9d7588",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3a9dbda3d9b2c25f08d17a0953b6f1b3",
+      "etag": "8d2721480c9c9ebcf7b62a6bed6884fb",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3256,6 +3260,24 @@
         "tphcm"
       ],
       "ts": 1798435908.492682
+    },
+    {
+      "title": "Sở GD&ĐT TPHCM công bố thông tin về Kỳ thi tuyển sinh lớp 10 năm 2027",
+      "tokens": [
+        "10",
+        "2027",
+        "bo",
+        "cong",
+        "gddt",
+        "ky",
+        "lop",
+        "sinh",
+        "so",
+        "thi",
+        "tphcm",
+        "tuyen"
+      ],
+      "ts": 1798437769.978968
     }
   ]
 }
