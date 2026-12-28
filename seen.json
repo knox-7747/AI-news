@@ -2914,7 +2914,8 @@
     "https://vietnamnet.vn/cao-bang-da-dang-hoa-tuyen-truyen-phong-chong-ma-tuy-tu-hoc-duong-den-cong-dong-2589296.html": 1798472766.2313778,
     "https://vietnamnet.vn/tao-suc-de-khang-cho-hoc-sinh-vung-cao-quan-son-truoc-hiem-hoa-ma-tuy-2589302.html": 1798472766.2313778,
     "https://vietnamnet.vn/xay-dung-ban-linh-tu-choi-ma-tuy-cho-hoc-sinh-pho-thong-2589304.html": 1798472766.2313778,
-    "https://vietnamnet.vn/truong-thpt-trieu-son-1-chu-dong-phong-ngua-ma-tuy-hoc-duong-2589284.html": 1798472766.2313778
+    "https://vietnamnet.vn/truong-thpt-trieu-son-1-chu-dong-phong-ngua-ma-tuy-hoc-duong-2589284.html": 1798472766.2313778,
+    "https://vnexpress.net/nu-sinh-lop-9-bi-danh-phai-khau-5-mui-5161118.html": 1798473703.435182
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2936,25 +2937,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429462698103140\"",
+      "etag": "W/\"134429472080574280\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c448ac2be296dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 15:43:23 GMT",
+      "etag": "\"be3a8499e296dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 15:46:27 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8a64aaeebb1bb93c813a163295aae44e",
+      "etag": "dd439cf5b7570729f6ce46e91e1c4b7f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2de7aad43feed4cc572e07b0e6073b71",
+      "etag": "0d55de51c92664c9bda2ab4321d4c69a",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2992,13 +2993,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
