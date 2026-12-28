@@ -2822,7 +2822,12 @@
     "https://tienphong.vn/ly-do-tre-lon-len-trong-bao-luc-de-tro-thanh-nguoi-gay-bao-luc-post1906466.tpo": 1798442163.219195,
     "https://ulis.vnu.edu.vn/trao-thu-cam-on-to-dieu-tra-cong-an-phuong-tu-liem-ghi-nhan-su-phoi-hop-kip-thoi-trong-vu-viec-bat-coc-online": 1798442163.219195,
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00Z1lYNEVqOGNXblAydm1qVHRuamVHWTNCOExzTTdrdE44YjBWZFNXZ0p4dlJDNDBQVFBrczIxM3hqazdOT3hjOXdLdw": 1798442163.219195,
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0tCM2ptZTZfOTRxSmw0MUdJbThCZVg5UXhYYjViMGMxckdUbFZGM2w1LWlkQ0NDQlZiRlZOcjRyZmpwbDBSWEdCdWRkWk44Vm1naEcxU0tsb1FrODFwV1ZGN2c4NlR4OEJhS2RHOE03cEFZRHktaVRPRWMwZVl6UlpLRjF5aWlla1Q5VXdMZXJwMkt4LTNwMnBrWUU3V1pZcmdUVUUzbC1mTGhpUE1ZMkp2dEVLM1hIVUQwUXFXZ0k": 1798442163.219195
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0tCM2ptZTZfOTRxSmw0MUdJbThCZVg5UXhYYjViMGMxckdUbFZGM2w1LWlkQ0NDQlZiRlZOcjRyZmpwbDBSWEdCdWRkWk44Vm1naEcxU0tsb1FrODFwV1ZGN2c4NlR4OEJhS2RHOE03cEFZRHktaVRPRWMwZVl6UlpLRjF5aWlla1Q5VXdMZXJwMkt4LTNwMnBrWUU3V1pZcmdUVUUzbC1mTGhpUE1ZMkp2dEVLM1hIVUQwUXFXZ0k": 1798442163.219195,
+    "https://tuoitre.vn/sinh-vien-dh-duy-tan-gianh-giai-nhat-va-nhi-cuoc-thi-noi-tieng-han-2026-100261228115818056.htm": 1798443081.5123117,
+    "https://dantri.com.vn/giao-duc/thu-khoa-nguyen-ngoc-thach-du-kien-ve-cong-tac-o-vien-hoa-hoc-20261228133840770.htm": 1798443081.5123117,
+    "https://dantri.com.vn/giao-duc/con-gai-lop-9-bi-danh-phai-khau-5-mui-me-trinh-bao-cong-an-20261228131259161.htm": 1798443081.5123117,
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IdHphLUhISlBXVHI0blBVeE54OE1zbjE4N2NKM2xMbHRzcnFFVm1RWjJUby1JWmFuaHlkQURBazEwa1IyZEZTajB1SFROZzNFdldlUUJGd1p0dzBaTnVzSVJXc0xXeHhndDZYVW9GM3FxNXhTdGlz": 1798443081.5123117,
+    "https://vietnamnet.vn/3-dai-hoc-cong-lap-o-tphcm-cong-bo-tuyen-sinh-co-nhieu-diem-moi-2589154.html": 1798443112.5844567
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2844,25 +2849,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429156344787287\"",
+      "etag": "W/\"134429166736471628\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"20598b1e9796dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 06:46:08 GMT",
+      "etag": "\"fc41379996dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 07:01:09 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "85f321f045c41b9f8ad0f351f2f534c9",
+      "etag": "93162b6c63ba8b1ce08f09bec476f771",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d3e331391883546fbe6bf8916cf8373c",
+      "etag": "9d98676dca4d8b06b765a95ee103b222",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2930,7 +2935,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -3295,6 +3300,23 @@
         "tuyen"
       ],
       "ts": 1798437769.978968
+    },
+    {
+      "title": "3 đại học công lập ở TPHCM công bố tuyển sinh 2027, nhiều điểm mới đáng chú ý",
+      "tokens": [
+        "2027",
+        "bo",
+        "chu",
+        "cong",
+        "dai",
+        "diem",
+        "hoc",
+        "lap",
+        "sinh",
+        "tphcm",
+        "tuyen"
+      ],
+      "ts": 1798443112.5844567
     }
   ]
 }
