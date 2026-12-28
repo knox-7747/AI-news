@@ -2841,7 +2841,10 @@
     "https://thanhnien.vn/hutech-2026-mot-the-he-tai-nang-muon-hanh-trinh-toa-sang-185261228144043587.htm": 1798448498.2677374,
     "https://tuoitre.vn/nghi-tet-o-tphcm-truong-2-tuan-truong-10-ngay-kem-phuong-an-linh-hoat-100261228154754101.htm": 1798449381.917012,
     "https://tienphong.vn/13-tinh-thanh-chot-mon-thi-thu-ba-vao-lop-10-dong-loat-chon-ngoai-ngu-post1907080.tpo": 1798449381.917012,
-    "https://tienphong.vn/nu-sinh-lop-9-o-dak-lak-to-bi-2-ban-nu-dung-gach-danh-vao-dau-phai-khau-5-mui-post1907081.tpo": 1798449381.917012
+    "https://tienphong.vn/nu-sinh-lop-9-o-dak-lak-to-bi-2-ban-nu-dung-gach-danh-vao-dau-phai-khau-5-mui-post1907081.tpo": 1798449381.917012,
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CaS0wU2xKYlNrdGU1M2d3bFd6bm82czdfZFlhNnk2SlJLQTRVeWRwcnhkWUNlckZxVDd4aXlpbmF2ZnE0d1hkZTNuU2FzTXlkM1RRSWZR": 1798450309.2097232,
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HV3N0TXNGOE5DNUlPSzJ0VW5TQVZielBsXzdkNDZsQmJmMDZFNDJuamlFNVFKQmV3S0J3c1FkdkRWWXJjd3AzVEFTRW5iTDFweUlaWUdB": 1798450309.2097232,
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2lWbXp6eTN5TzdraGhNZUJYQm1EVm1rSHkzelNWY0NlTGNGVXV3bjhSeW0xZ2ExSjhGamNYUVdiVC01WXRaUHEzWW5kbWpJVWtXNml6YTUyQmJmZzE3Mk8xNlR1Y3dwQkpxU0lMX1YwbmRIS21fZE9WVDBRUUdoWThqREptMDZMTEdnaEU3QzV4cUltb2Q0RU9NRUJBamVya1pYX1hnT0N2Tk1LZGJCYUtnYmU3ZzJyN3RHYmp2OA": 1798450309.2097232
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2863,25 +2866,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429228915175079\"",
+      "etag": "W/\"134429238577505270\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ddd3ed2ca896dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 08:48:14 GMT",
+      "etag": "\"81ecc492a996dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 08:58:14 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7d9a7b07b7e2616488a54e3a9a71ef4f",
+      "etag": "886561d6587ed74c2c372ee6591ea96b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fd823159cd23d2c4d9eb86078d895fba",
+      "etag": "e08c98b2159fdad4bc8f7c3cb835cfea",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2893,8 +2896,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"3694600cf3bfaafadb9f5fdb1d8029c9-gzip\"",
-      "modified": "Mon, 28 Dec 2026 08:42:49 GMT",
+      "etag": "\"796f4dd131e33f9a8b990cc9ad17b285-gzip\"",
+      "modified": "Mon, 28 Dec 2026 09:28:54 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -2949,27 +2952,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798428708.9448507,
+  "last_idle_notify": 1798450330.471926,
   "recent_titles": [
-    {
-      "title": "THÔNG BÁO VỀ THỜI GIAN ĐĂNG KÝ TÀI KHOẢN, ĐĂNG KÝ CA THI HSA 2027",
-      "tokens": [
-        "2027",
-        "ca",
-        "gian",
-        "hsa",
-        "khoan",
-        "ky",
-        "thi",
-        "thoi"
-      ],
-      "ts": 1798277510.6537018
-    },
     {
       "title": "186.000 “Rồng vàng” 2012: Khốc liệt cuộc đua vào lớp 10 ở TPHCM",
       "tokens": [
