@@ -2905,7 +2905,9 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uQ2tkbHQxWGFmNjRJWFFlYWhHRE5LQlV1cGYtMzd3Z0Z6Qll6bk9FVkg1U2dKRG50SHNwZGdXSlowOThEbGZoZW1ucVI4Z29sQUt3SVMyTkFMc3MxRUZBYlJfSQ": 1798468298.5679975,
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclAtMEozYzYxVDA3NV9TUk5ILU02dGtxajZFbzUteXA4RHN5RENydFZjU1pLT1lvSm5uVWdsQmtIOUtVR2dFQkVzc2tWcXFXM1UzaVhMMkcyTVZMa25rRTR3SWpjZmNsc05HbGk5RnVRNFh1QmlfNFlQazUydlRpY0lpdHY2RGE5N1Q4RHAwWTVXeTZUMkJZSkJJMzJyRTlobG1HNG5VZHdjYnpJYWROWEVkdkRYUmJ1": 1798470098.9767706,
     "https://thanhnien.vn/bao-nhieu-truong-tren-ca-nuoc-da-xac-nhan-mua-sach-giao-khoa-185261228214604598.htm": 1798470962.2005496,
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3ZjRzNxLTVkVUFqV2lKbjNwcjlxX1M2Q0V1RWcwN3BJTm1rUHM2WFkyc1REd3JWSEZBbUNfeEhKWjFQWVhrNjJkUEhUcDFkaENMZkx6Wng4bkt5UmUxZ09rZDhLdExESnFGdG9WWDVyQXgya2lPRnNRZVItVkRuRFhhVFJ1S1BHWVkzY1BiZEZXTERJd0dPNFJnT1Uza2V6bDhkVGVEWnlPX1hLNjEwa252REJvVFNFaFpTQlRrbTNnVXdYZ1RoVTJtanNVU3Vwak90MQ": 1798470962.2005496
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3ZjRzNxLTVkVUFqV2lKbjNwcjlxX1M2Q0V1RWcwN3BJTm1rUHM2WFkyc1REd3JWSEZBbUNfeEhKWjFQWVhrNjJkUEhUcDFkaENMZkx6Wng4bkt5UmUxZ09rZDhLdExESnFGdG9WWDVyQXgya2lPRnNRZVItVkRuRFhhVFJ1S1BHWVkzY1BiZEZXTERJd0dPNFJnT1Uza2V6bDhkVGVEWnlPX1hLNjEwa252REJvVFNFaFpTQlRrbTNnVXdYZ1RoVTJtanNVU3Vwak90MQ": 1798470962.2005496,
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzFXNFpFN0JoSlpsZHVGZmJzT05OX0d0VG4wWnBiXy1DTlUxeVhsU0VjSDB0VTNFNWk5N0kyQW9mQnhTNjViY3B0M0F3Nm5UX1pWaXdZQTZmS3oyak1OdXphcWxiTmxpaFg1WVhLb2RyX1ZtVV96ZElWSlJvcmhPRENCUEEtNk5leDd6dDloQVFfZDloZjkwdTZxU3BzY25pWFhTM3k1NA": 1798471891.3656087,
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GY1ZGbnVWbXgtMXVsT19hVmVHTkhXUjlBbFBTZFA2aU85WVRyeERudjR3N2x2M0N4d3hwSzJQZnNwTFYxeGRfYllOenpqYnpmOW1uREdTRGU2SWNGd0ktUlgzajV6TFF3Z29QX2g0YVRSLW5HaVJSbmxnQjJqZw": 1798471930.382382
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2927,25 +2929,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429445007013556\"",
+      "etag": "W/\"134429454358122200\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"b7f037c9d996dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 14:43:21 GMT",
+      "etag": "\"9774e4fdc96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 15:01:25 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e494e58250538319ed22e0de523efb1e",
+      "etag": "117309ad6604eab2593fb871305974b3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d2561cab9ff0a77e23cf621388c1507d",
+      "etag": "a69af240ac3554317c04255bdba2d76f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2989,7 +2991,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3018,7 +3020,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798450330.471926,
+  "last_idle_notify": 1798471930.382382,
   "recent_titles": [
     {
       "title": "Tác động của kiểm tra học kỳ theo đề chung với học sinh cuối cấp",
