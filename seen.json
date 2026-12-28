@@ -2779,7 +2779,9 @@
     "https://giaoducthoidai.vn/dak-lak-ho-tro-tre-em-giao-vien-mam-non-ngoai-cong-lap-post804403.html": 1798428683.6815183,
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQnNLZEZUZGVnWVZEX2RyeU9tUjNhcUI2Zm80Z010N3ZVcVZnOW50dnFCdlVaQnZCbHV6XzZaTTZvNTNNakttaXA2UmZWMngySGxqTnZ6dWZYZlhHdHRja0N6cDVDZw": 1798428683.6815183,
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3k1elNfVk0tSjZ1OXU4MFRBNTBoQUdkTV9YMDVEQ25JR2EtSjZodmM0YUdzRllIZlhHbG9RcGVnanJ6ZHIxM0RUS2xvZ216WlZJdWVBT09qN0RDa3FBa2Z6SXpITTV3T3VXMmJiTkszR2E1blJiRXl5SXpvYnM5aFJUbFdjLXRpOGMyUHRtUXlnMU5BZzhKaHR4LVhCbjN5aXdvY1VicjdJMTQ3bWRTM3FKbmV6T3l1WDBBRVI5Q3gwS3pvQXlkbFl1Ym9yd1hJaDEwaA": 1798428683.6815183,
-    "https://thanhnien.vn/tphcm-chinh-thuc-cong-bo-mon-thi-thu-3-cau-truc-de-thi-lop-10-nam-2027-185261228074754472.htm": 1798429591.6278615
+    "https://thanhnien.vn/tphcm-chinh-thuc-cong-bo-mon-thi-thu-3-cau-truc-de-thi-lop-10-nam-2027-185261228074754472.htm": 1798429591.6278615,
+    "https://vietnamnet.vn/sinh-vien-dh-duy-tan-gianh-giai-nhat-cuoc-thi-ai4industry-challenge-2026-2588576.html": 1798430498.638534,
+    "https://vietnamnet.vn/5-diem-moi-trong-viec-bo-nhiem-giao-su-pho-giao-su-2589142.html": 1798430498.638534
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2801,7 +2803,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429031457245326\"",
+      "etag": "W/\"134429040315432541\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2813,13 +2815,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "5f57d474c2246e6f95ae073e2789f57d",
+      "etag": "fed0b17154f6a1824e2b55738a8024ff",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "225d5b42de8ed49c912d6fa1c93e5402",
+      "etag": "f43d3d774933e0cfedfdf14ed6ef921d",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2863,7 +2865,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
