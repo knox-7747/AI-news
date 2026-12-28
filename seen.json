@@ -2883,7 +2883,10 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOHNMT0ltaE1iMXI3eTdTVFZHZlcxQUR2a181MHhmNVFNck1KX2ZzZHZPaXctQjBLcjUxRnNkbUJxMndxVjg2M2xscUc3THRBYUFvdlBMMW5XZjQ0UmFvTkd3ajdISVZhck9HSmo2emNUZGxz": 1798461085.2279475,
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3FDWE1KUGZQb2J4Z25EcG9pbXk5RmxQUy1YYWRMU1A0SUtqNGVRUjBUNE1iSVl3MzJsRERZVFZ1ejBWVFlwbm4xdHdTdmUxVUcwRGxEMkNTSl9ZS0lHa0dBVkxhZnl6LW9OWVI3ajJaVnhlczA0bk45SVRtQ3lvbw": 1798461085.2279475,
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2d3X1U0TTV6RFJIWGpER0FYbmZ5UVczeXZobll6dzlZRTZ3UEJDQzBDenFOTHBlbXpPdDZwbXpjN2ZhcVlKTnpORHJMbFFfN1FYQkRKOHFmYzBOZWJBLUM1UHhUVERwVXF4TnEtdkZPNERJMzFib1VDek1XWUM5Vy1KTFNIWlRRUmw5ZW9Semx5aFhuaThjcTIxYnYzb3h2a2dpZ3FDWHQzaFVfQWZfZGhR": 1798461969.5180333,
-    "https://giaoducthoidai.vn/truong-dai-hoc-y-duoc-buon-ma-thuot-dat-chuan-chat-luong-giao-duc-post804463.html": 1798462899.9884408
+    "https://giaoducthoidai.vn/truong-dai-hoc-y-duoc-buon-ma-thuot-dat-chuan-chat-luong-giao-duc-post804463.html": 1798462899.9884408,
+    "https://tuoitre.vn/truong-bach-khoa-tphcm-thanh-lap-trung-tam-nghien-cuu-nang-luong-tuong-lai-100261228192940799.htm": 1798463782.578055,
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzhpckNDeU1VZmZub1hjVTNNNEVXSHF5MzZGaDF2di10eV9wLU1rS3FOMEtZVlV1UkFFMmNLOUI2ZnprOFhFVTgwMUZZdHdQSVo2cjNSanFySUphaGNLTEJzSUY5bHk5ZzR5d0NlQWtYeWN1RXVnRHhHRHFlbHQ5Nnl3Z19hTHlxRlN5YWliOFFwbmtWeVEzWUV2OVc3VEpVZmlBLTR4Rl9RTGxqaDJJVkxMaWh6dXRDSGc1Y29LNEZidw": 1798463782.578055,
+    "https://tuoitre.vn/thi-lop-10-tphcm-truong-cong-lap-dau-tien-tinh-tang-chi-tieu-tuyen-sinh-100261228183830443.htm": 1798463803.4098923
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2905,25 +2908,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429364579339952\"",
+      "etag": "W/\"134429372792820513\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7f95b2ebc696dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 12:28:19 GMT",
+      "etag": "\"d7fb4e3ec596dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 12:16:18 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "016a43fa795cb3c209d407ea8154a129",
+      "etag": "59425cc988ff866bb515e13f2ca11a93",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "60046ccfce2591570fe979a82f347ff0",
+      "etag": "8eb841ff1637195e09fe87ae52bd5b1b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2967,7 +2970,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2991,7 +2994,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
@@ -3322,6 +3325,27 @@
         "tuyen"
       ],
       "ts": 1798443112.5844567
+    },
+    {
+      "title": "Thi lớp 10 TP.HCM: Trường công lập đầu tiên tính tăng chỉ tiêu tuyển sinh",
+      "tokens": [
+        "10",
+        "chi",
+        "cong",
+        "dau",
+        "lap",
+        "lop",
+        "sinh",
+        "tang",
+        "thi",
+        "tien",
+        "tieu",
+        "tinh",
+        "tphcm",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798463803.4098923
     }
   ]
 }
