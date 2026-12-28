@@ -2774,7 +2774,11 @@
     "https://tuoitre.vn/tphcm-cong-bo-12-du-an-thi-khoa-hoc-ky-thuat-quoc-gia-truong-chuyen-le-hong-phong-co-4-du-an-1002612280849546.htm": 1798426956.999892,
     "https://giaoducthoidai.vn/sinh-vien-phai-hoc-lai-co-duoc-giam-hoc-phi-post804405.html": 1798427761.5859878,
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSUhRT2R4aTNMVkc5cmN6RFR2Sk5RUjhGYWswcXdxLWlHa1A5eGNEUHhsWkZXMnNKM1FrUTZpVjlPR0FEY2gzTXhoUEdUR3BTT1JvWHpPMmE2Tjd0bnFUTEctcG1XZFJVbnNiemMtQWRNRVhtV1FsWk85Z0ZjM1Z4VjdlMHBDV0NGWjZXczhTMjNxT25wbjdJMmI2TTByckFIRWpkTlV2bXNwMlFVTXRSNkQ1dVUwOWhD": 1798427761.5859878,
-    "https://tienphong.vn/hoc-vien-ngan-hang-tuyen-4570-sinh-vien-nhan-doi-diem-mon-chinh-post1906935.tpo": 1798427792.692448
+    "https://tienphong.vn/hoc-vien-ngan-hang-tuyen-4570-sinh-vien-nhan-doi-diem-mon-chinh-post1906935.tpo": 1798427792.692448,
+    "https://dantri.com.vn/giao-duc/de-nghi-bo-gddt-xu-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227212519485.htm": 1798428683.6815183,
+    "https://giaoducthoidai.vn/dak-lak-ho-tro-tre-em-giao-vien-mam-non-ngoai-cong-lap-post804403.html": 1798428683.6815183,
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQnNLZEZUZGVnWVZEX2RyeU9tUjNhcUI2Zm80Z010N3ZVcVZnOW50dnFCdlVaQnZCbHV6XzZaTTZvNTNNakttaXA2UmZWMngySGxqTnZ6dWZYZlhHdHRja0N6cDVDZw": 1798428683.6815183,
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3k1elNfVk0tSjZ1OXU4MFRBNTBoQUdkTV9YMDVEQ25JR2EtSjZodmM0YUdzRllIZlhHbG9RcGVnanJ6ZHIxM0RUS2xvZ216WlZJdWVBT09qN0RDa3FBa2Z6SXpITTV3T3VXMmJiTkszR2E1blJiRXl5SXpvYnM5aFJUbFdjLXRpOGMyUHRtUXlnMU5BZzhKaHR4LVhCbjN5aXdvY1VicjdJMTQ3bWRTM3FKbmV6T3l1WDBBRVI5Q3gwS3pvQXlkbFl1Ym9yd1hJaDEwaA": 1798428683.6815183
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2796,25 +2800,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429013083137964\"",
+      "etag": "W/\"134429021726231345\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d6d11f447796dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 02:58:07 GMT",
+      "etag": "\"10c7f7c37996dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 03:16:01 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4d5d62348f1394e5b695f18e36963da7",
+      "etag": "3ec0840bab4d5c1be5fd73e975c521d5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a06befc61fc8358323130056f950018c",
+      "etag": "1f0807c93588fc1aed05d240a5114eea",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2882,12 +2886,12 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 2,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798406190.5135818,
+  "last_idle_notify": 1798428708.9448507,
   "recent_titles": [
     {
       "title": "THÔNG BÁO VỀ THỜI GIAN ĐĂNG KÝ TÀI KHOẢN, ĐĂNG KÝ CA THI HSA 2027",
