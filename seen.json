@@ -2786,7 +2786,9 @@
     "https://tienphong.vn/tphcm-du-kien-xay-them-3-truong-hoc-tren-dat-nghia-trang-post1906930.tpo": 1798431370.33866,
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRlUwVTU1N2NXZjY3SkpJakZDUWtJQzdPMXVGOFlZMEU0emVIQkp1bEh6OUFmb2ZONFNJV3hGX2Zrc3M0a2xkT0FiMEhhTFVjbUhMR1J1a3ZsUHZQcVZ1TDV2cjNtbWI3WW5xd3c1Yzk5OTZ3MXJRRHZuaTdxNG1XUVNoay1hUXp2eVJMV2MyMi1Zdl9xQVExZE9ST1c5TmFnRkJsVVJYaw": 1798431370.33866,
     "https://thanhnien.vn/nhung-tinh-thanh-nao-chon-mon-thi-thu-3-la-ngoai-ngu-vao-lop-10-nam-2027-185261228094719527.htm": 1798431393.8924868,
-    "https://dantri.com.vn/giao-duc/tphcm-yeu-cau-siet-an-toan-thuc-pham-tai-bep-an-truong-hoc-dip-tet-20261228102807378.htm": 1798431393.8924868
+    "https://dantri.com.vn/giao-duc/tphcm-yeu-cau-siet-an-toan-thuc-pham-tai-bep-an-truong-hoc-dip-tet-20261228102807378.htm": 1798431393.8924868,
+    "https://thanhnien.vn/truong-o-tphcm-doi-lich-nghi-tet-mung-10-di-hoc-lai-nghi-16-ngay-18526122808462497.htm": 1798432286.45582,
+    "https://giaoducthoidai.vn/doi-moi-quy-trinh-bo-nhiem-chuc-danh-giao-su-pho-giao-su-post804415.html": 1798432286.45582
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2808,25 +2810,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429049544780222\"",
+      "etag": "W/\"134429058714250755\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"df3913417e96dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 03:48:09 GMT",
+      "etag": "\"aa255af57d96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 03:46:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2ef9bc30e21e0a5d5c132bc391074859",
+      "etag": "9a3e868da40c863a3c43333fb0492687",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8f8a527056b7c18c2fa2ab843f024557",
+      "etag": "b054aee059ed6855f54c436da2c54d1d",
       "modified": "",
       "errors": 0,
       "alerted": false
