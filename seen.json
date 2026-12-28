@@ -2814,7 +2814,11 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRm9nbVRIS1ZVdVNQc1pBMnE1T3A3cTNhUXg3RkxMcUZrTzNEUWJWMDR0aEJUZzhBR0JxT0VfYmNYT0Q0WEdnamZXZEZxdEZxN205d0dnN29CWTdPWWdOUTFoTEhBelFkaUxKYTV4X0V1V0JzX3dnaUdOYnp3eWJvQVRvZl8wUExCT1BBemNWTkRGUHB0bmZ2ZVpuajJIc012dkNxT3g4aGp3WWdFVDNWMDdfbGJtNkF4SUxxYTVrR2NYUzRqS3c": 1798438560.2191384,
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc2NXVXR2UjVxRUMxOXVGRGU3bllrWlZjdHJIQ0VyVFpxY1lxMVVJZnVCOGhjZGw0eHpodGM3OWVxR3NkcVhON1BvTTAxQVhTMWp6ajMzUEhHaEVDNGhtckxTWVZLaXVneDB5U29ITEpXU3hhdWZ3eF8tRXp2YWkyNzlvZHJZQjk3NGRXNy0tT3dkZlNocmpNdWhzSWUwdk92RE0xVXc0SC1ZY3pSek5CLV9uMC1uQ09MTzl6OHFaSFN2LUtSWFdaQ2NGLXZYMzA": 1798438560.2191384,
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFByMW9jU2s2N19qQzZvbUhnLVE1ZjhOR1R1MHZZSG1jMkNta0JUTlBCVVk4MzhZVVpNOVc3REJLMU9sMzhndmQ0cVhNb2lzNmZCMGg4Uy1yYk1ycVpwMmFCV0lxUzJHeXptTFhEZHJR": 1798438560.2191384,
-    "https://dantri.com.vn/giao-duc/sinh-vien-bao-chi-ra-truong-phai-dat-trinh-do-ngoai-ngu-the-nao-20261228104455717.htm": 1798439480.9026973
+    "https://dantri.com.vn/giao-duc/sinh-vien-bao-chi-ra-truong-phai-dat-trinh-do-ngoai-ngu-the-nao-20261228104455717.htm": 1798439480.9026973,
+    "https://tuoitre.vn/chuyen-tu-truong-tu-sang-truong-cong-lop-10-bo-gd-dt-bac-de-xuat-cua-quang-tri-100261228104054061.htm": 1798440365.0094268,
+    "https://tuoitre.vn/khanh-thanh-truong-tieu-hoc-le-huu-trac-voi-30-phong-hoc-o-binh-hung-hoa-1002612281240309.htm": 1798440365.0094268,
+    "https://giaoducthoidai.vn/nguoi-anh-ca-chap-canh-uoc-mo-cho-em-ut-thanh-thu-khoa-post804386.html": 1798440365.0094268,
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ra2xnUHdqaWd2S2FkeU5SODB4d3hJdXpadXJ0ZEpEUi1OOEE4by1RX3FHSXM5Ri03YVRBclpWMmRBYVJYZ1l3QjhyMjJFd0EwQlNSRkQ4dDk4cDR1dDJpY0JwdEM2T2pIS2Z4aXdRbTdTSTRxU1BGNg": 1798440365.0094268
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2836,25 +2840,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429130062346088\"",
+      "etag": "W/\"134429138345540965\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3af0f1369396dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 06:18:11 GMT",
+      "etag": "\"e923864f9596dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 06:33:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "10c261c7f709b033de4786d988796861",
+      "etag": "e9ab47eecac44b15fa226db2643178d0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "000c185398efc11509b34ed58077d762",
+      "etag": "3acdce9c1e5b1b44ed24dbab4578c14b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2892,13 +2896,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 2,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2922,7 +2926,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
