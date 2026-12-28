@@ -2771,7 +2771,10 @@
     "https://giaoducthoidai.vn/10-diem-moi-trong-quy-che-thi-nghien-cuu-khkt-cap-quoc-gia-danh-cho-hoc-sinh-trung-hoc-post804397.html": 1798426914.6298914,
     "https://giaoducthoidai.vn/tap-trung-go-diem-nghen-tao-chuyen-bien-thuc-chat-ve-chat-luong-giao-duc-post804357.html": 1798426914.6298914,
     "https://tuoitre.vn/huong-dan-so-tuyen-vao-23-truong-quan-doi-nam-2027-100261228091557618.htm": 1798426956.999892,
-    "https://tuoitre.vn/tphcm-cong-bo-12-du-an-thi-khoa-hoc-ky-thuat-quoc-gia-truong-chuyen-le-hong-phong-co-4-du-an-1002612280849546.htm": 1798426956.999892
+    "https://tuoitre.vn/tphcm-cong-bo-12-du-an-thi-khoa-hoc-ky-thuat-quoc-gia-truong-chuyen-le-hong-phong-co-4-du-an-1002612280849546.htm": 1798426956.999892,
+    "https://giaoducthoidai.vn/sinh-vien-phai-hoc-lai-co-duoc-giam-hoc-phi-post804405.html": 1798427761.5859878,
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSUhRT2R4aTNMVkc5cmN6RFR2Sk5RUjhGYWswcXdxLWlHa1A5eGNEUHhsWkZXMnNKM1FrUTZpVjlPR0FEY2gzTXhoUEdUR3BTT1JvWHpPMmE2Tjd0bnFUTEctcG1XZFJVbnNiemMtQWRNRVhtV1FsWk85Z0ZjM1Z4VjdlMHBDV0NGWjZXczhTMjNxT25wbjdJMmI2TTByckFIRWpkTlV2bXNwMlFVTXRSNkQ1dVUwOWhD": 1798427761.5859878,
+    "https://tienphong.vn/hoc-vien-ngan-hang-tuyen-4570-sinh-vien-nhan-doi-diem-mon-chinh-post1906935.tpo": 1798427792.692448
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2793,25 +2796,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429004955399200\"",
+      "etag": "W/\"134429013083137964\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c02c822b7596dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 02:43:07 GMT",
+      "etag": "\"d6d11f447796dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 02:58:07 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "171f6a292991411af3156d667378d7e8",
+      "etag": "4d5d62348f1394e5b695f18e36963da7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f5ff383d18c5ddd32ae40d30f952242c",
+      "etag": "a06befc61fc8358323130056f950018c",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2829,7 +2832,7 @@
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"328301af525c4ab1b58a234b38e0cd43\"",
+      "etag": "\"7b0ef1291ea19d944095e2fcd5f9b87d\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2849,13 +2852,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2879,7 +2882,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 2,
       "alerted": false
     }
   },
@@ -3140,6 +3143,23 @@
         "truong"
       ],
       "ts": 1798426956.999892
+    },
+    {
+      "title": "Học viện Ngân hàng tuyển 4.570 sinh viên, nhân đôi điểm môn chính",
+      "tokens": [
+        "570",
+        "diem",
+        "doi",
+        "hang",
+        "hoc",
+        "mon",
+        "ngan",
+        "nhan",
+        "sinh",
+        "tuyen",
+        "vien"
+      ],
+      "ts": 1798427792.692448
     }
   ]
 }
