@@ -2928,7 +2928,8 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUUk3S2N3aXJuU2k4U2N4aThHTUhnS1l6RkpZRXJfUVltS1lZWllzazBhR0VLelB3VGx4SmxIVWFaVWtRTEZCd09iMktXS1h0TWhCa09QaFdKMjB6TzNzX29remNBZm1YQzdwRnBmWGc": 1798481764.415813,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1VUEN6UHk4QWJuVlRfOFg4MDhJNVFkdldEMUJ5LU5rUVNHTnpjZ2ZWSXZ3X2JDOHBYX0NzQnNxR2lHREV0SnRkNUdSOTF3M2FYSWk3MTRtSzVGZ1NhdThpd2owZG9vOTRKekl0d1RlaWNEQQ": 1798483561.786586,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBSajFsMjRFdmROSjZkcDBJblJ4SWlPWEZOelJXNU5GRkR5Nkl4M3MyeUFhbndwVFlfT2otcGpTSktfeHpKcjUzXzhaNnRRajRTb25GZnpzZ0FjcmpXTENfc29pTnZNVjJIaEVJUjRxTVBjQQ": 1798483561.786586,
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjRlNVeWhRNU91dWtYdHpQX3RRbDZnbUNXTFRtM3NYX0xoR0x3ZEE4cW5CSlBsWVp0N29Lem9KcGZ2NDdvTGRsazRhSllJTUc0cUhtZ1B3": 1798484498.4543335
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjRlNVeWhRNU91dWtYdHpQX3RRbDZnbUNXTFRtM3NYX0xoR0x3ZEE4cW5CSlBsWVp0N29Lem9KcGZ2NDdvTGRsazRhSllJTUc0cUhtZ1B3": 1798484498.4543335,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBYRW42dGcxR0JTX25RTHZwUjZDcUU0b19EMXFaaTJTNEVxazlzQ3ZSLW9jejhiOVFycElLZmFCTjVhbjRzNWRQbU5EdThIeDc0aFFhUlZsODRCN0JZOFZuTDM1WjJhLVpUeldzSUJIWk9oUQ": 1798485359.5819733
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2950,7 +2951,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429580011359017\"",
+      "etag": "W/\"134429589335526172\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2968,7 +2969,7 @@
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e3350c2a7dabd1297ee5a4727bfad104",
+      "etag": "1ed62298bd925a53be913a0e27e8f9e8",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3012,7 +3013,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
