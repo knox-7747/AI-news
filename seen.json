@@ -2747,7 +2747,8 @@
     "https://thanhnien.vn/cuoc-thi-toan-quoc-te-do-mot-cong-ty-to-chuc-so-gd-dt-tphcm-co-5-yeu-cau-185261227201601519.htm": 1798419737.799921,
     "https://dantri.com.vn/giao-duc/modern-school-tour-2026-ket-noi-va-lan-toa-niem-vui-hoc-duong-20261225160138010.htm": 1798420578.3718762,
     "https://ulis.vnu.edu.vn/trao-bang-tot-nghiep-cho-34-tan-cu-nhan-nganh-ngon-ngu-trung-quoc-he-dai-hoc-thuong-xuyen-khoa-qh-2024-f-2": 1798421487.9955883,
-    "https://ulis.vnu.edu.vn/trao-bang-tot-nghiep-cho-180-tan-cu-nhan-nganh-ngon-ngu-anh-he-dai-hoc-thuong-xuyen-khoa-qh-2024-f-2": 1798421487.9955883
+    "https://ulis.vnu.edu.vn/trao-bang-tot-nghiep-cho-180-tan-cu-nhan-nganh-ngon-ngu-anh-he-dai-hoc-thuong-xuyen-khoa-qh-2024-f-2": 1798421487.9955883,
+    "https://vietnamnet.vn/truong-tieu-hoc-ha-noi-cho-hoc-sinh-nghi-vi-ret-dam-ret-hai-2589110.html": 1798422363.5358014
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2769,25 +2770,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428950268768527\"",
+      "etag": "W/\"134428959571092784\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7db29c666496dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 00:43:05 GMT",
+      "etag": "\"f035b4166b96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 01:30:57 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "68455f0b0772a405358e1d1c3dc6500a",
+      "etag": "985ded24c558734ab962d005921f6fdb",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fe325822bf9f81bfd102cfdab9a20e04",
+      "etag": "7f2acfc942037cec5e0def040ded8719",
       "modified": "",
       "errors": 0,
       "alerted": false
