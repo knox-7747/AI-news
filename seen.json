@@ -2778,7 +2778,8 @@
     "https://dantri.com.vn/giao-duc/de-nghi-bo-gddt-xu-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227212519485.htm": 1798428683.6815183,
     "https://giaoducthoidai.vn/dak-lak-ho-tro-tre-em-giao-vien-mam-non-ngoai-cong-lap-post804403.html": 1798428683.6815183,
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQnNLZEZUZGVnWVZEX2RyeU9tUjNhcUI2Zm80Z010N3ZVcVZnOW50dnFCdlVaQnZCbHV6XzZaTTZvNTNNakttaXA2UmZWMngySGxqTnZ6dWZYZlhHdHRja0N6cDVDZw": 1798428683.6815183,
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3k1elNfVk0tSjZ1OXU4MFRBNTBoQUdkTV9YMDVEQ25JR2EtSjZodmM0YUdzRllIZlhHbG9RcGVnanJ6ZHIxM0RUS2xvZ216WlZJdWVBT09qN0RDa3FBa2Z6SXpITTV3T3VXMmJiTkszR2E1blJiRXl5SXpvYnM5aFJUbFdjLXRpOGMyUHRtUXlnMU5BZzhKaHR4LVhCbjN5aXdvY1VicjdJMTQ3bWRTM3FKbmV6T3l1WDBBRVI5Q3gwS3pvQXlkbFl1Ym9yd1hJaDEwaA": 1798428683.6815183
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3k1elNfVk0tSjZ1OXU4MFRBNTBoQUdkTV9YMDVEQ25JR2EtSjZodmM0YUdzRllIZlhHbG9RcGVnanJ6ZHIxM0RUS2xvZ216WlZJdWVBT09qN0RDa3FBa2Z6SXpITTV3T3VXMmJiTkszR2E1blJiRXl5SXpvYnM5aFJUbFdjLXRpOGMyUHRtUXlnMU5BZzhKaHR4LVhCbjN5aXdvY1VicjdJMTQ3bWRTM3FKbmV6T3l1WDBBRVI5Q3gwS3pvQXlkbFl1Ym9yd1hJaDEwaA": 1798428683.6815183,
+    "https://thanhnien.vn/tphcm-chinh-thuc-cong-bo-mon-thi-thu-3-cau-truc-de-thi-lop-10-nam-2027-185261228074754472.htm": 1798429591.6278615
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2800,25 +2801,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429021726231345\"",
+      "etag": "W/\"134429031457245326\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"10c7f7c37996dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 03:16:01 GMT",
+      "etag": "\"a6c94f757b96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 03:28:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3ec0840bab4d5c1be5fd73e975c521d5",
+      "etag": "5f57d474c2246e6f95ae073e2789f57d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1f0807c93588fc1aed05d240a5114eea",
+      "etag": "225d5b42de8ed49c912d6fa1c93e5402",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3164,6 +3165,23 @@
         "vien"
       ],
       "ts": 1798427792.692448
+    },
+    {
+      "title": "TP.HCM chính thức công bố môn thi thứ 3, cấu trúc đề thi lớp 10 năm 2027",
+      "tokens": [
+        "10",
+        "2027",
+        "bo",
+        "cau",
+        "cong",
+        "lop",
+        "mon",
+        "thi",
+        "thu",
+        "tphcm",
+        "truc"
+      ],
+      "ts": 1798429591.6278615
     }
   ]
 }
