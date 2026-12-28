@@ -2764,7 +2764,14 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkNNZUdCRG9DZmVMRVVfQlhVVFEwbmJlUFFkMjJ2bFpKdzlMSkE4NHZrS3U0NDhKMERXZmhhWjFwZUJkSi1vejYyckd2bmd6UGNXTnEzRTA4QkpmWlEtLUdQNFZ6VW9XVDRxZDdJR1VWelpVS3lfZk5CXzR4UHVrNlAxVHJUeTV4STgxNDBTdUk": 1798425087.7612464,
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdHYxTjRqaEZWbk5vME4zd2dBcEJQclpELUlpRExBd21NWVgwTnZhTXZ0cnRHdW4xZXNyaWFVSXVzTVk4TlZJOFBYNUdwS0pDOS1vV2tlRVlWVnFWbEpVaTdCaFoxVUt0YVVpZU4yLXZiekFpSG9qZHNYWDFYTmtBVHVXaGxFX1VaQzdwd2IxTQ": 1798425958.2803557,
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1FxN3BWVFd0d0tRNGpCd2J5M00xLUdDWnowa0tWT21qb0VKdTgxaERYNlh1Q2J2NXhUb0lOcW41RV83b1dLdUR1RU94czZnQS1jRHFFU05GYlU2ZUdPc3JWektYeWpUelZWYTNmT25YY3J1UWVaT3BYUlo3UUNjTWdxRnlyLU43Tm1CWlZjVmljbUNsZFY2N2lSb1N1bDYySG5J": 1798425958.2803557,
-    "https://vietnamnet.vn/hon-9-400-thi-sinh-dang-ky-thi-danh-gia-dau-vao-dai-hoc-tren-may-tinh-v-sat-2589112.html": 1798425988.501179
+    "https://vietnamnet.vn/hon-9-400-thi-sinh-dang-ky-thi-danh-gia-dau-vao-dai-hoc-tren-may-tinh-v-sat-2589112.html": 1798425988.501179,
+    "https://vnexpress.net/nhieu-truong-o-ha-noi-lui-gio-vao-lop-vi-ret-9-do-5160855.html": 1798426914.6298914,
+    "https://tuoitre.vn/bo-truong-giao-duc-nhat-ban-yoshihiro-seki-tu-chuc-100261228083454194.htm": 1798426914.6298914,
+    "https://tuoitre.vn/ha-noi-nhieu-truong-cho-hoc-sinh-nghi-truong-lui-gio-vao-lop-vi-troi-xuong-duoi-9-do-c-100261228085057049.htm": 1798426914.6298914,
+    "https://giaoducthoidai.vn/10-diem-moi-trong-quy-che-thi-nghien-cuu-khkt-cap-quoc-gia-danh-cho-hoc-sinh-trung-hoc-post804397.html": 1798426914.6298914,
+    "https://giaoducthoidai.vn/tap-trung-go-diem-nghen-tao-chuyen-bien-thuc-chat-ve-chat-luong-giao-duc-post804357.html": 1798426914.6298914,
+    "https://tuoitre.vn/huong-dan-so-tuyen-vao-23-truong-quan-doi-nam-2027-100261228091557618.htm": 1798426956.999892,
+    "https://tuoitre.vn/tphcm-cong-bo-12-du-an-thi-khoa-hoc-ky-thuat-quoc-gia-truong-chuyen-le-hong-phong-co-4-du-an-1002612280849546.htm": 1798426956.999892
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2786,25 +2793,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428995124491359\"",
+      "etag": "W/\"134429004955399200\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e039f8607196dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 02:15:59 GMT",
+      "etag": "\"c02c822b7596dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 02:43:07 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9e1b9a7915687f384cfa7581d6da72a0",
+      "etag": "171f6a292991411af3156d667378d7e8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "02beb755f47122f03d01f11a53a04909",
+      "etag": "f5ff383d18c5ddd32ae40d30f952242c",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2842,13 +2849,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -2872,7 +2879,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -3093,6 +3100,46 @@
         "tinh"
       ],
       "ts": 1798425988.501179
+    },
+    {
+      "title": "Hướng dẫn sơ tuyển vào 23 trường quân đội năm 2027",
+      "tokens": [
+        "2027",
+        "23",
+        "dan",
+        "doi",
+        "huong",
+        "quan",
+        "so",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798426956.999892
+    },
+    {
+      "title": "TP.HCM công bố 12 dự án thi khoa học kỹ thuật quốc gia, Trường chuyên Lê Hồng Phong có 4 dự án",
+      "tokens": [
+        "12",
+        "an",
+        "bo",
+        "chuyen",
+        "co",
+        "cong",
+        "du",
+        "gia",
+        "hoc",
+        "hong",
+        "khoa",
+        "ky",
+        "le",
+        "phong",
+        "quoc",
+        "thi",
+        "thuat",
+        "tphcm",
+        "truong"
+      ],
+      "ts": 1798426956.999892
     }
   ]
 }
