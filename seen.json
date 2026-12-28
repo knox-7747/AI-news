@@ -2915,7 +2915,8 @@
     "https://vietnamnet.vn/tao-suc-de-khang-cho-hoc-sinh-vung-cao-quan-son-truoc-hiem-hoa-ma-tuy-2589302.html": 1798472766.2313778,
     "https://vietnamnet.vn/xay-dung-ban-linh-tu-choi-ma-tuy-cho-hoc-sinh-pho-thong-2589304.html": 1798472766.2313778,
     "https://vietnamnet.vn/truong-thpt-trieu-son-1-chu-dong-phong-ngua-ma-tuy-hoc-duong-2589284.html": 1798472766.2313778,
-    "https://vnexpress.net/nu-sinh-lop-9-bi-danh-phai-khau-5-mui-5161118.html": 1798473703.435182
+    "https://vnexpress.net/nu-sinh-lop-9-bi-danh-phai-khau-5-mui-5161118.html": 1798473703.435182,
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzWmYtNEdRZU5fRVZlZEpaVExGVEtwZGgyWVUzS2ZXRkxyMnZZYjBQdkd2cVV2enFONG83cVRYOFdtVzlMM3ZidDRoS21ZY3M5VGNoU0dR": 1798474565.8151605
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2937,7 +2938,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429472080574280\"",
+      "etag": "W/\"134429480940350601\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2949,13 +2950,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "dd439cf5b7570729f6ce46e91e1c4b7f",
+      "etag": "867578829557271c3cc30000e00738b9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0d55de51c92664c9bda2ab4321d4c69a",
+      "etag": "bdac5874f970a2ac2843a8da4082dffd",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2993,13 +2994,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
