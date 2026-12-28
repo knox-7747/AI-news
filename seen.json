@@ -2797,7 +2797,9 @@
     "https://tienphong.vn/tphcm-chot-mon-thi-thu-ba-vao-lop-10-cong-bo-cau-truc-de-thi-nam-2027-post1906992.tpo": 1798434112.4022672,
     "https://vnexpress.net/lich-so-tuyen-dieu-kien-so-tuyen-23-truong-quan-doi-nam-2027-chi-tiet-nhat-5160947.html": 1798434979.9749389,
     "https://vnexpress.net/cau-truc-de-thi-lop-10-toan-van-anh-nam-2027-cua-tp-hcm-chi-tiet-nhat-5160962.html": 1798434979.9749389,
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYTIzd0NkTGpRRWNUM2dqQVA3NUlvUEktVGtDUk5wUzNaeHJPSmtGU01Za1FLWGNjVnF1S3Njd3RnS2RHTWFfV3gyVDFUNzNmVWVTdF9WSnl4ZWxTSHlwd28tY2NmYl9GUmJYZ2xUV0RfQnR5dnh0SWdxM19hTFRVbHpOQUFSWjFoQ1k1REZQbFJVUGt3Q1k0RFBoTVVnamdWRXh3OG45MU5fN2w4TjRzYS16TmxILWJoM0VQSWU2X0FyZHlyVTFObnFxamdnQkxucS1BV3hhVFBJbzlaNTlF": 1798434979.9749389
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYTIzd0NkTGpRRWNUM2dqQVA3NUlvUEktVGtDUk5wUzNaeHJPSmtGU01Za1FLWGNjVnF1S3Njd3RnS2RHTWFfV3gyVDFUNzNmVWVTdF9WSnl4ZWxTSHlwd28tY2NmYl9GUmJYZ2xUV0RfQnR5dnh0SWdxM19hTFRVbHpOQUFSWjFoQ1k1REZQbFJVUGt3Q1k0RFBoTVVnamdWRXh3OG45MU5fN2w4TjRzYS16TmxILWJoM0VQSWU2X0FyZHlyVTFObnFxamdnQkxucS1BV3hhVFBJbzlaNTlF": 1798434979.9749389,
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkZiUlpKY25lUmpuQ2hNN2JiOW9GS0Q1cWFMZGx6M3dka0E2NzQtanRiR2Yzc0dfOTljcHd5RzN1eXU5NjZmMER6NzJyT21iNEhEV3NwZnRjSlRQTEZtRFlyUUd5a2J1R09WQlNJdmFJQTNYeVhPU0RSOVozWDFLM3ByWXY5QjBNUkhmM0VsenZNeFZJWWc": 1798435881.9332662,
+    "https://dantri.com.vn/giao-duc/thi-vao-lop-10-o-tphcm-thi-sinh-lam-bai-chuyen-150-phut-20261228113740882.htm": 1798435908.492682
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2819,25 +2821,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429084551660592\"",
+      "etag": "W/\"134429094572491106\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"67ac23718896dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 05:01:04 GMT",
+      "etag": "\"535998d48a96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 05:18:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d1624d44ce7705787944b90188038dd4",
+      "etag": "a6224f8f00b51257e3f2db6e5594a64c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e3ecf16c357a6ff5cc3e0cfde7438e4b",
+      "etag": "947af9b244aa54e598504f7210cab8f0",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3236,6 +3238,22 @@
         "yeu"
       ],
       "ts": 1798431393.8924868
+    },
+    {
+      "title": "Thi vào lớp 10 ở TPHCM: Thí sinh làm bài chuyên 150 phút",
+      "tokens": [
+        "10",
+        "150",
+        "bai",
+        "chuyen",
+        "lam",
+        "lop",
+        "phut",
+        "sinh",
+        "thi",
+        "tphcm"
+      ],
+      "ts": 1798435908.492682
     }
   ]
 }
