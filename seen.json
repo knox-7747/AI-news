@@ -2750,7 +2750,12 @@
     "https://ulis.vnu.edu.vn/trao-bang-tot-nghiep-cho-180-tan-cu-nhan-nganh-ngon-ngu-anh-he-dai-hoc-thuong-xuyen-khoa-qh-2024-f-2": 1798421487.9955883,
     "https://vietnamnet.vn/truong-tieu-hoc-ha-noi-cho-hoc-sinh-nghi-vi-ret-dam-ret-hai-2589110.html": 1798422363.5358014,
     "https://thanhnien.vn/nhung-nhom-nganh-nao-dong-nguoi-hoc-nhat-o-trung-cap-cao-dang-185261224125751964.htm": 1798423307.7163527,
-    "https://dantri.com.vn/giao-duc/giam-diem-cong-uu-tien-vao-lop-10-tu-nam-hoc-2027-2028-20261228082803958.htm": 1798423307.7163527
+    "https://dantri.com.vn/giao-duc/giam-diem-cong-uu-tien-vao-lop-10-tu-nam-hoc-2027-2028-20261228082803958.htm": 1798423307.7163527,
+    "https://tienphong.vn/ba-dai-hoc-cua-viet-nam-duoc-cong-diem-khi-xin-visa-lao-dong-singapore-post1906928.tpo": 1798424161.685797,
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzV1d3lhdG9HaXRpdzlmUF94Rm9WdXhYa0ZvaXhhVlVhbWVWWVczTVdSRjVNc3d2VV9DdXVvOEE5czRjY0FpLV9GektIN3k5b2lYY0VQRk5GUXhES1Rhb19URmVvT2NRcUl3ZWdVM19DakZMZWwwOExBS0dTVWVXZGRuT3Q5OW9ESWlvWWNyb2JEZw": 1798424161.685797,
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS1hGYVl4TXE0ZUVGaWZXNnRxa0sxY1RfVmdReERER0NBakR4djdfZDZXNGZDZjhjdWRfSzM2LUQ5T2czRk9KMUJwVVdaX2ZsZ1MwUXRBU1Z3cFlSZmwydVZDUVUyQVhiQ19LNGpXWlpyNXlFQXh4VFZkcnU4VDItY0tOR1JYbXpCR21IZ1hETEFiWnpfT2tfQ2FCZlVGcG9YbmZiRFQtbWhyNTNG": 1798424161.685797,
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVI0cHMzVWwyTWcza08yaGtETFRVS21aMGxhTU5Ib1BGazdhc2F0NHVybTExcnA5QnM5OUQ1R3pxM3pUdl9SVVVNUy1Qd0k1UWpKc3VjTjFFODhBN0dMd0JCdjkzWFppeW9xdk1wUl9EZVVaS3Y2QW1wd052SXNZZVprdkNiRHJOS3FYUkJ3SlYtQjFydV9kR2VtZUFmVlFBWXp6azA2ajBJblBScjNaNHZKMUY": 1798424161.685797,
+    "https://hcmus.edu.vn/tu-tri-thuc-den-thi-truong-fiis-2026-thuc-day-hop-tac-khoa-hoc-va-doi-moi-sang-tao": 1798424161.685797
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2772,25 +2777,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428968186121452\"",
+      "etag": "W/\"134428977016696268\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"54fccc96c96dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 01:43:06 GMT",
+      "etag": "\"d5587a2f6d96dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 01:45:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "75cb8fd292a31f3abf115b8f9a5192b1",
+      "etag": "ccdafd8bf0ff0f0ed8639fc826ffa784",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2cd647fc125e7dd0c43b9e834bba3195",
+      "etag": "207269859cf4c2b2f723dd262d46d17e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2858,7 +2863,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
