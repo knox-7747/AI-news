@@ -2745,7 +2745,9 @@
     "https://dantri.com.vn/giao-duc/hoc-sinh-mot-truong-o-ha-noi-nghi-hoc-do-ret-dam-duoi-10-do-c-20261228064903444.htm": 1798417885.546491,
     "https://thanhnien.vn/truong-dh-nguyen-tat-thanh-dao-tao-nguon-nhan-luc-chat-luong-cao-san-sang-hoi-nhap-185261227180019605.htm": 1798419712.2879226,
     "https://thanhnien.vn/cuoc-thi-toan-quoc-te-do-mot-cong-ty-to-chuc-so-gd-dt-tphcm-co-5-yeu-cau-185261227201601519.htm": 1798419737.799921,
-    "https://dantri.com.vn/giao-duc/modern-school-tour-2026-ket-noi-va-lan-toa-niem-vui-hoc-duong-20261225160138010.htm": 1798420578.3718762
+    "https://dantri.com.vn/giao-duc/modern-school-tour-2026-ket-noi-va-lan-toa-niem-vui-hoc-duong-20261225160138010.htm": 1798420578.3718762,
+    "https://ulis.vnu.edu.vn/trao-bang-tot-nghiep-cho-34-tan-cu-nhan-nganh-ngon-ngu-trung-quoc-he-dai-hoc-thuong-xuyen-khoa-qh-2024-f-2": 1798421487.9955883,
+    "https://ulis.vnu.edu.vn/trao-bang-tot-nghiep-cho-180-tan-cu-nhan-nganh-ngon-ngu-anh-he-dai-hoc-thuong-xuyen-khoa-qh-2024-f-2": 1798421487.9955883
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2767,25 +2769,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428940880320883\"",
+      "etag": "W/\"134428950268768527\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ef6096326796dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 01:03:06 GMT",
+      "etag": "\"7db29c666496dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 00:43:05 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d5e38bfab0e0f2036238ace1e46caa04",
+      "etag": "68455f0b0772a405358e1d1c3dc6500a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2c900988a4c09a68bf18654b358989b0",
+      "etag": "fe325822bf9f81bfd102cfdab9a20e04",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2797,8 +2799,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"5315d1d3f68a91a8040971b774150961-gzip\"",
-      "modified": "Sat, 26 Dec 2026 05:00:24 GMT",
+      "etag": "\"e1140421e782471eb017c3a4fb4edcb0-gzip\"",
+      "modified": "Mon, 28 Dec 2026 01:27:41 GMT",
       "errors": 0,
       "alerted": false
     },
