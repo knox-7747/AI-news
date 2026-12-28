@@ -3016,7 +3016,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFB6UDBDMXJpY0hxa1EwZWNfTlFDVFhQNGZ5Q2JaUHpJY0cwUFdQMFFTV0FTTWl1RDh1VTZpcm01YlZSRGJqa1FVZHc5cTRvVjlUbUtZNGF6eWI5THA5ejZYVGdGUFlsekU5OGFVUXZTU1kxQQ": 1798497081.4655125,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9yampGbGNaQkxaQ2lWRmx5ME1lZkk1ZXk3YXVuZGtTQVJDQWlJUTUzVUFrV08xbG5WNWRsa3Q1Qk5CaWJUUS1Xb2t6ampXYjlKa3E4YWFQQS1LcTloQXVabWs4a0FOUVpVem1jb294dHotUQ": 1798497081.4655125,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBKYUNBMmVnckFCLUlmaThIMHkwWmE1blFRTFpXYXZaNlMwcGdpTDZEakduTmRzdkJUcFR6Y0gtcnlYb0NhOXJDWFU2MUpuUktOMGhGVUlseWE2ZlZFTmJ5QmpCR1AxT1ZXNlBzVUVCMlJVdw": 1798497081.4655125,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9lYXNjdVFtSEVIOTgxejZMN2lmVXMyNjlyWXFqTl9Xa3pPS3ZxaGthSTd4QmhCRUNlMnJIcXU4ZzFwUF9ULXJYNkt2eVNiODM0MkllR1NzeEhDOXNtdk5KVmFSaGFMQ1J4WWlEOUZrMVdvUQ": 1798497081.4655125
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9lYXNjdVFtSEVIOTgxejZMN2lmVXMyNjlyWXFqTl9Xa3pPS3ZxaGthSTd4QmhCRUNlMnJIcXU4ZzFwUF9ULXJYNkt2eVNiODM0MkllR1NzeEhDOXNtdk5KVmFSaGFMQ1J4WWlEOUZrMVdvUQ": 1798497081.4655125,
+    "https://thanhnien.vn/thay-doi-chinh-sach-ve-tieng-anh-trung-tam-ngoai-ngu-chuyen-huong-185261228195558636.htm": 1798497961.619856,
+    "https://vietnamnet.vn/loat-dai-hoc-quy-doi-diem-ielts-tu-5-0-trong-nam-2027-2589353.html": 1798497986.9562507
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3038,25 +3040,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429705790677851\"",
+      "etag": "W/\"134429715469733459\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"a55c75ad1897dd1:0\"",
-      "modified": "Mon, 28 Dec 2026 22:13:33 GMT",
+      "etag": "\"992be25c1997dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 22:18:27 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a52abd618c5ffc1c60acc067b2c595bc",
+      "etag": "c1dfa33b60793c81f3f9246ec3e0cdaf",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6d807f22a81832522f847c8388c8bf67",
+      "etag": "ceca819a82a5ef819147788f34d3a1ab",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3094,7 +3096,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -3476,6 +3478,20 @@
         "tuyen"
       ],
       "ts": 1798463803.4098923
+    },
+    {
+      "title": "Loạt đại học quy đổi điểm IELTS từ 5.0 trong năm 2027",
+      "tokens": [
+        "2027",
+        "dai",
+        "diem",
+        "doi",
+        "hoc",
+        "ielts",
+        "loat",
+        "quy"
+      ],
+      "ts": 1798497986.9562507
     }
   ]
 }
