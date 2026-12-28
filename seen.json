@@ -2740,7 +2740,9 @@
     "https://thanhnien.vn/dai-hoc-phenikaa-su-dung-giang-vien-khong-dat-yeu-cau-185261227155017596.htm": 1798414284.0877173,
     "https://tienphong.vn/nha-mang-bo-hoang-thiet-bi-day-hoc-dap-chieu-o-thai-nguyen-post1906535.tpo": 1798414284.0877173,
     "https://vietnamnet.vn/hon-400-giao-vien-bi-ra-soat-sau-khi-ho-so-tuyen-dung-bien-mat-2589042.html": 1798415157.1339464,
-    "https://giaoducthoidai.vn/nong-trong-tuan-giao-duc-chuyen-manh-tu-duy-huong-toi-chat-luong-thuc-chat-post804361.html": 1798415157.1339464
+    "https://giaoducthoidai.vn/nong-trong-tuan-giao-duc-chuyen-manh-tu-duy-huong-toi-chat-luong-thuc-chat-post804361.html": 1798415157.1339464,
+    "https://vnexpress.net/duong-dua-nu-sinh-bach-khoa-den-cac-hoi-nghi-ai-top-dau-the-gioi-5155853.html": 1798417885.546491,
+    "https://dantri.com.vn/giao-duc/hoc-sinh-mot-truong-o-ha-noi-nghi-hoc-do-ret-dam-duoi-10-do-c-20261228064903444.htm": 1798417885.546491
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -2762,25 +2764,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134428904413589503\"",
+      "etag": "W/\"134428914097907043\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"678385b75c96dd1:0\"",
-      "modified": "Sun, 27 Dec 2026 23:48:05 GMT",
+      "etag": "\"d870d39a6096dd1:0\"",
+      "modified": "Mon, 28 Dec 2026 00:15:54 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1c03a93935dd8092a57d170d83257686",
+      "etag": "a50bad2a6bff1eb35f6c633fd44c319f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "564b350bc07e8a318835cdeeec981ee7",
+      "etag": "d95c48e5f696251a316fbf3849ecd7b7",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -2848,7 +2850,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 4,
+      "errors": 0,
       "alerted": false
     }
   },
