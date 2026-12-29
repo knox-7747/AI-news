@@ -3423,7 +3423,8 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9xeGc0dzBGekJSNFBYQTFPZFk5cWxLS3lTUEU1V3ZLbDBxOVVhMGhqM2oxSnFtOVEtQWx5bnpfQldpMjIyaHNDWlZNU1hyaVl0clZ5ajhqY1RuaGhSdG14UVJWcDZKUGZlaTlDYWx5QUtlZw": 1798585304.1630983,
     "https://vnexpress.net/bang-quy-doi-ielts-nam-2027-cua-gan-20-dai-hoc-cap-nhat-5161503.html": 1798586158.8341537,
     "https://dantri.com.vn/giao-duc/sach-tieng-viet-lop-1-cu-gay-sot-tro-lai-vi-sao-phu-huynh-hoai-niem-20261229224128225.htm": 1798586158.8341537,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE40YUZRbjRxSzlBcTRLbHg2eHBNUGdRMHFEdkNYbllkOFlqaGtLQko3ZmNCUTBNT0luLU92bUVyX3p4UDNPby1XeDhPRk9OMUVsTmkyVWUxdVBkWWdaWEtEcEZqZ2xkNHpDWEk1QmhyMTFBdw": 1798586158.8341537
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE40YUZRbjRxSzlBcTRLbHg2eHBNUGdRMHFEdkNYbllkOFlqaGtLQko3ZmNCUTBNT0luLU92bUVyX3p4UDNPby1XeDhPRk9OMUVsTmkyVWUxdVBkWWdaWEtEcEZqZ2xkNHpDWEk1QmhyMTFBdw": 1798586158.8341537,
+    "https://giaoducthoidai.vn/hon-13000-hoc-sinh-o-son-la-duoc-hoc-trong-moi-truong-moi-post804587.html": 1798586974.7325802
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3445,25 +3446,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430596839928220\"",
+      "etag": "W/\"134430604847903044\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"a5161cb5e897dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 23:02:41 GMT",
+      "etag": "\"eb8e3a47ea97dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 23:13:56 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b7964c96c48215b45a6fd13a7d99ff69",
+      "etag": "1c01392bba96649f8c79c5d72119c427",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bace25a51f71de99eaf2610e8929b28c",
+      "etag": "50394a755d2eeebbf4e7ea1393169b2b",
       "modified": "",
       "errors": 0,
       "alerted": false
