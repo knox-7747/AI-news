@@ -3411,7 +3411,14 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSjZwSE9IS1Y4U0lweEdadjliMnhKUGNWNTlIdVItekNLY2VUcHI1clFVdzVubGRuX3JIOUNlQXpHUlBDNHk1RGJtQ3VRZTBLdXFkSkxxaUVub3RqcDNvMG52ei1lM29BcXpENGhYTGdXS2VUZ3Fnbl8wRlN6dU13Z1k3aGt4OUNaUmxCSmhJRFA1ZWpKVXF5RHF1WVNIbHBSSzJLU3dBaUV1eWpELUd2NWpmVWo4eU9uTklPM2Fldy1Dc0Ra": 1798576307.9879482,
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rQWcyakl0VTJFZzFndDVCdHFSRHFIRC1Fd1BaYmJQdjRXMFh3Qk1JejRrcDJnLVVCQ1k5Mi1sZEY5ZzFWNGduSUhRZ3laLVk": 1798578963.9997442,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBCNFpRRDlXMDlaWHZFV3BoLThJZ05BNFl6Sy02dmZQTVh6UnBzbklsdmd0aWI0WkEzUmNsUW1EV0JrSFhESXRPLURJWVJYdEpjYUtnUUQ2UUhUMjhpamRWUWRGN2Q2S285cWIzMndzT19rZw": 1798581711.108117,
-    "https://vietnamnet.vn/bi-loi-thoi-la-ten-cua-quoc-gia-nao-2589713.html": 1798582572.0357897
+    "https://vietnamnet.vn/bi-loi-thoi-la-ten-cua-quoc-gia-nao-2589713.html": 1798582572.0357897,
+    "https://thanhnien.vn/sap-xep-de-he-thong-dai-hoc-manh-hon-185261229163208546.htm": 1798584364.2273216,
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FTjBTUnh5eWt4U1gtMUQ4QmRJR1lEMmlpdVhnVDF5SDBpSzdrMGsySmRlUk1EZXgxUzJGWEZ2WG1TbVFZMDlUdmVWMA": 1798584364.2273216,
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWxWRWktLTIycng5bUJTWmxselFkNXkzalJXSEM3RE51ZkVzLUF5NnVWVWV0Q2E3SW4yZWJ0WURhR1VrYy1BQkVMY1daTzdoQkMtVld0NGltZmZ6aGx5bVhOZ3dReWhwbnlEMXgzcEtPUzd6QjR5YmNCeFVBNDhHMzdEbGZsT003dUF6YlJRNDQwZmRIdEhhNVhiTi1kVUtxa3pBY2JiSk5vSjhCRUNsUVFR": 1798584364.2273216,
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDlqVlBRb1hfbXQyUENiVlpQVFBOTU1DYkVxR3VteHVxdklvRUxtNFZwZldSb1B0d2FnQ21lcUFfUzhtUEZGcHNTVnBaUXlIb19pR3BxcHQ3TWM1LThuanNoLUxSczA0Wm1oLW04ZHhCbUs0a21XQ2NGTXZfZG4tTkdfMmtHNHZmTWoxa0pwRWd3YXljcTM3ZGR2NGtMNTlPN2QxdEFrakF2N2xBX2c": 1798584364.2273216,
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZdjB0Z0hfandzMEVPWFFoNkNRc3ZkaTJ3Z2hmc29hdWRBTFNsajRMMHROaWFQNjc3X2p3c0dPSUYzVU82dlBxLXEyWFA0RkNLSFNXcFdmbVVaSXF0RmI3NDFvQ1I5M0JwWVpFckNhQWFGOHBsVHhNMDVn": 1798584364.2273216,
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYVJ1blFJbk9taXZRQTBpNTBaNHJJUElBNzRBSUl4UHF2Q2NHQzhjdU1zZXFhRDhFaTdRT3BPdWVBVGNYU1ZOS2NIVGdmQlp3Y0dvMEpHcHBiNlhNeUttc3JreWljOXItaWFjYmxGdDBjMEZnb2hwOFV1TVFTcUg1ck0yWDBtMEU5Z2E5SVIxQnU4eW9mSVo4cnFiQVNkUkxhV1pLWXJvdWVtR2k2anllTElSZjIycXgxdzV3OXNUY3V3MFdEUkRvVDNtLUhockphQ21MYTM5Qm9namRVay1RSE55S01PZ0V4WVl6cE81NXJLTnpVTUhsdG1odnNUbUVGekV2RnNPcVhhWkRGOF9yVlVlZXc": 1798584364.2273216,
+    "https://vietnamnet.vn/de-thi-ngu-van-lop-10-tphcm-nam-2027-khac-nam-2026-ra-sao-2589702.html": 1798584397.169247
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3433,25 +3440,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430570344557572\"",
+      "etag": "W/\"134430578533298131\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f029fa51e097dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 22:02:39 GMT",
+      "etag": "\"1d857bfde397dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 22:28:55 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f6f593cdf7fd243d74d419d064f62185",
+      "etag": "2a27e80c7410ac5c9f0a7a15909fee72",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a3b57993ab75170ded39419255978822",
+      "etag": "6454bb41460587b426aac7146d326625",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3519,28 +3526,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798579924.1395576,
   "recent_titles": [
-    {
-      "title": "TP.HCM tính toán mở rộng xét tuyển lớp 10",
-      "tokens": [
-        "10",
-        "lop",
-        "mo",
-        "rong",
-        "tinh",
-        "toan",
-        "tphcm",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798411589.964781
-    },
     {
       "title": "Cuộc thi toán quốc tế do một công ty tổ chức, Sở GD-ĐT TP.HCM có 5 yêu cầu",
       "tokens": [
@@ -3967,6 +3959,22 @@
         "xet"
       ],
       "ts": 1798542168.9203181
+    },
+    {
+      "title": "Đề thi Ngữ văn lớp 10 TPHCM năm 2027 khác năm 2026 ra sao?",
+      "tokens": [
+        "10",
+        "2026",
+        "2027",
+        "khac",
+        "lop",
+        "ngu",
+        "sao",
+        "thi",
+        "tphcm",
+        "van"
+      ],
+      "ts": 1798584397.169247
     }
   ]
 }
