@@ -3299,7 +3299,15 @@
     "https://tuoitre.vn/tphcm-nhieu-truong-thpt-cho-hoc-sinh-nghi-tet-tron-2-tuan-10026122912424839.htm": 1798538501.3054094,
     "https://thanhnien.vn/dh-kinh-te-tphcm-cong-bo-4-phuong-thuc-tuyen-sinh-nam-2027-185261229164311855.htm": 1798538501.3054094,
     "https://tienphong.vn/hoc-sinh-vung-cao-da-nang-don-lop-hoc-moi-ngay-tai-ban-lang-truoc-them-nam-moi-post1907401.tpo": 1798538501.3054094,
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsNDVETTlUVWFNVDA3SW5ZOGw0Vm9OT0htR3dqazNwTEl1SkNNRTZ4Y3FiRm1GYmF5WHZmMnFLT2R1VkZZZjFSY3gtOGVORDN0MXZ5WGZZWkJfdkVjZndOT0hSNEtFcEo1dEU0YmMwM0Jha3F4R0M0a0V3": 1798538501.3054094
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsNDVETTlUVWFNVDA3SW5ZOGw0Vm9OT0htR3dqazNwTEl1SkNNRTZ4Y3FiRm1GYmF5WHZmMnFLT2R1VkZZZjFSY3gtOGVORDN0MXZ5WGZZWkJfdkVjZndOT0hSNEtFcEo1dEU0YmMwM0Jha3F4R0M0a0V3": 1798538501.3054094,
+    "https://vnexpress.net/lan-dau-lap-camera-o-ky-thi-hoc-sinh-gioi-quoc-gia-5161454.html": 1798539362.711399,
+    "https://tienphong.vn/nic-va-quy-chau-a-tap-huan-cong-nghe-uavcho-hon-1000-sinh-vien-post1907410.tpo": 1798539362.711399,
+    "https://tienphong.vn/gan-6600-thi-sinh-thi-hoc-sinh-gioi-quoc-gia-lap-camera-giam-sat-ngan-gian-lan-post1907396.tpo": 1798539362.711399,
+    "https://tienphong.vn/truong-dh-hoa-sen-ra-mat-vien-giao-duc-tien-tien-va-cong-nghiep-van-hoa-post1907408.tpo": 1798539362.711399,
+    "https://ulis.vnu.edu.vn/be-giang-lop-dao-tao-dai-hoc-van-bang-2-he-vua-lam-vua-hoc-nganh-ngon-ngu-anh-khoa-6-tai-truong-si-quan-luc-quan-1": 1798539362.711399,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5jUV91Q0ZfVFZwZHJ5am9mVllGb2xsV1RQc3pub2tJVXZrejdhcVBiemFRNkJTRXhRbTJ5QVU2bG9Ubk9aX1ZNbW9hd1o0Y2NGRFZJU3diYzBLRFRKWDhWVkpxZUkzNlFTbW03ZlFLcDZfdw": 1798539362.711399,
+    "https://giaoducthoidai.vn/dai-hoc-kinh-te-tphcm-su-dung-danh-gia-nang-luc-lam-phuong-thuc-doc-lap-post804568.html": 1798539388.141244,
+    "https://neu.edu.vn/quyet-dinh-v-v-sua-doi-bo-sung-mot-so-dieu-cua-quy-che-tuyen-sinh-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan": 1798539388.141244
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3321,25 +3329,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430120643784314\"",
+      "etag": "W/\"134430129017815209\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e0d29c07797dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 09:28:45 GMT",
+      "etag": "\"d14fdb317b97dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 09:58:46 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a1d91a1075ab0447213185a412d6b3b1",
+      "etag": "7472d58e95d39f76e8b4a35958f9cd1b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8a47deb6f6255960efe43cd79b04ef96",
+      "etag": "227948aa10ed57266ae332e27a188e8a",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3351,13 +3359,13 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"9bed0baf68afdac081671e9ec6904dc3-gzip\"",
-      "modified": "Tue, 29 Dec 2026 08:40:43 GMT",
+      "etag": "\"2e1ef0a1308417119132e323540a276e-gzip\"",
+      "modified": "Tue, 29 Dec 2026 10:06:29 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"ee8855b064c4cd3435bd675640342406\"",
+      "etag": "\"04175ed37d79e4384c1c5ea425bf1617\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3383,7 +3391,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3407,7 +3415,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -3806,6 +3814,51 @@
         "xet"
       ],
       "ts": 1798525914.473313
+    },
+    {
+      "title": "Đại học Kinh tế TPHCM sử dụng đánh giá năng lực làm phương thức độc lập",
+      "tokens": [
+        "dai",
+        "danh",
+        "doc",
+        "dung",
+        "gia",
+        "hoc",
+        "kinh",
+        "lam",
+        "lap",
+        "luc",
+        "nang",
+        "phuong",
+        "su",
+        "te",
+        "tphcm"
+      ],
+      "ts": 1798539388.141244
+    },
+    {
+      "title": "Quyết định v/v sửa đổi, bổ sung một số điều của Quy chế tuyển sinh đại học của Đại học Kinh tế Quốc dân",
+      "tokens": [
+        "bo",
+        "che",
+        "dai",
+        "dan",
+        "dieu",
+        "dinh",
+        "doi",
+        "hoc",
+        "kinh",
+        "quoc",
+        "quy",
+        "quyet",
+        "sinh",
+        "so",
+        "sua",
+        "sung",
+        "te",
+        "tuyen"
+      ],
+      "ts": 1798539388.141244
     }
   ]
 }
