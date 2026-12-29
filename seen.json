@@ -3418,7 +3418,9 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDlqVlBRb1hfbXQyUENiVlpQVFBOTU1DYkVxR3VteHVxdklvRUxtNFZwZldSb1B0d2FnQ21lcUFfUzhtUEZGcHNTVnBaUXlIb19pR3BxcHQ3TWM1LThuanNoLUxSczA0Wm1oLW04ZHhCbUs0a21XQ2NGTXZfZG4tTkdfMmtHNHZmTWoxa0pwRWd3YXljcTM3ZGR2NGtMNTlPN2QxdEFrakF2N2xBX2c": 1798584364.2273216,
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZdjB0Z0hfandzMEVPWFFoNkNRc3ZkaTJ3Z2hmc29hdWRBTFNsajRMMHROaWFQNjc3X2p3c0dPSUYzVU82dlBxLXEyWFA0RkNLSFNXcFdmbVVaSXF0RmI3NDFvQ1I5M0JwWVpFckNhQWFGOHBsVHhNMDVn": 1798584364.2273216,
     "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYVJ1blFJbk9taXZRQTBpNTBaNHJJUElBNzRBSUl4UHF2Q2NHQzhjdU1zZXFhRDhFaTdRT3BPdWVBVGNYU1ZOS2NIVGdmQlp3Y0dvMEpHcHBiNlhNeUttc3JreWljOXItaWFjYmxGdDBjMEZnb2hwOFV1TVFTcUg1ck0yWDBtMEU5Z2E5SVIxQnU4eW9mSVo4cnFiQVNkUkxhV1pLWXJvdWVtR2k2anllTElSZjIycXgxdzV3OXNUY3V3MFdEUkRvVDNtLUhockphQ21MYTM5Qm9namRVay1RSE55S01PZ0V4WVl6cE81NXJLTnpVTUhsdG1odnNUbUVGekV2RnNPcVhhWkRGOF9yVlVlZXc": 1798584364.2273216,
-    "https://vietnamnet.vn/de-thi-ngu-van-lop-10-tphcm-nam-2027-khac-nam-2026-ra-sao-2589702.html": 1798584397.169247
+    "https://vietnamnet.vn/de-thi-ngu-van-lop-10-tphcm-nam-2027-khac-nam-2026-ra-sao-2589702.html": 1798584397.169247,
+    "https://vietnamnet.vn/cau-be-lop-4-gay-sot-khi-ban-hang-cho-khach-tay-sau-2-nam-hoc-tieng-anh-2589636.html": 1798585304.1630983,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9xeGc0dzBGekJSNFBYQTFPZFk5cWxLS3lTUEU1V3ZLbDBxOVVhMGhqM2oxSnFtOVEtQWx5bnpfQldpMjIyaHNDWlZNU1hyaVl0clZ5ajhqY1RuaGhSdG14UVJWcDZKUGZlaTlDYWx5QUtlZw": 1798585304.1630983
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3440,25 +3442,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430578533298131\"",
+      "etag": "W/\"134430588273583717\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1d857bfde397dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 22:28:55 GMT",
+      "etag": "\"cf1411aee497dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 22:33:51 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2a27e80c7410ac5c9f0a7a15909fee72",
+      "etag": "cfed9f7cb4522339964ecc27cf42985b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6454bb41460587b426aac7146d326625",
+      "etag": "24e7041c5935b37aefb0ce2c952a379b",
       "modified": "",
       "errors": 0,
       "alerted": false
