@@ -3316,7 +3316,8 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1uelZPYktMVy1GRXh5c2t1blJJb2l4RmRCSUFrZVNDNEZMblJDSGlCd2Rkb2VoeE9qa0ZTUEVVeEQ0VTJ3bzk2VXp5RkRick5MdjZ4TlhYd3JSSXJkQThiYmY2S1lTMl96Ty1IU3hoVXlQZw": 1798540291.1658444,
     "https://thanhnien.vn/lan-dau-lap-camera-giam-sat-thi-hoc-sinh-gioi-quoc-gia-them-mon-tieng-han-18526122917044474.htm": 1798541159.9183133,
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOHFGdDJMSFA5Z1pfcmNhVUFSM3RBV0l6TEw0NEFla243TlAycTJwaG5kc1htSW01RjVoVUtkMHlLUGVGTGpqejZrZXk2aHdLNno3S3dnSG9JWmRIOHhvc0ptVllWXzk4NThZXzY1VTl5alVwQlhtYjRjSGJlREpKNnFhWWE3QnFhMGJscW1Ud1BrOTdrcFBNVUlEQnlBZVBkR0MzUU1DWVhaQ1BnM2t6Tk8xTnVaVmNnOHQxVHdvYllVN1Q5dklOdkhNV2FRdXR0LXVmR0d3": 1798541159.9183133,
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXcwQl9CWXFhUWppQ3NjbHB5b2N0OGJCYXBMcWhvMTkwZEpOSkxRaWc3ZUtlc19XakdxTkpwY21iSVBhTlp6cVI1UTBSY1E3LUh4QWd1QXd4TzNHRmR3TFJQV3ZWNmhYV1U0dFZrNkNFeWtfS1VnTklPb1lfNnFpNWpqT3liUEdsZ1lsbDhIc2F4aHB4YWN6bm9hTk04cm1iZGc": 1798541159.9183133
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXcwQl9CWXFhUWppQ3NjbHB5b2N0OGJCYXBMcWhvMTkwZEpOSkxRaWc3ZUtlc19XakdxTkpwY21iSVBhTlp6cVI1UTBSY1E3LUh4QWd1QXd4TzNHRmR3TFJQV3ZWNmhYV1U0dFZrNkNFeWtfS1VnTklPb1lfNnFpNWpqT3liUEdsZ1lsbDhIc2F4aHB4YWN6bm9hTk04cm1iZGc": 1798541159.9183133,
+    "https://dantri.com.vn/giao-duc/dai-hoc-kinh-te-tphcm-tang-phuong-thuc-xet-tuyen-doi-cach-tinh-diem-ielts-20261229171534544.htm": 1798542168.9203181
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3338,25 +3339,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430146141363641\"",
+      "etag": "W/\"134430156746529366\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"124aa0e07b97dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 10:03:39 GMT",
+      "etag": "\"a074a37b8197dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 10:43:47 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1c9ddd3d13e819c1db10f900d607b38e",
+      "etag": "881aabce3e49920c2c20b8bca4e3de32",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7db9c9cc9fb83784604bc748c891dbd2",
+      "etag": "9f56e92a0108eac752708542670695a8",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3394,13 +3395,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3424,7 +3425,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -3868,6 +3869,26 @@
         "tuyen"
       ],
       "ts": 1798539388.141244
+    },
+    {
+      "title": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
+      "tokens": [
+        "cach",
+        "dai",
+        "diem",
+        "doi",
+        "hoc",
+        "ielts",
+        "kinh",
+        "phuong",
+        "tang",
+        "te",
+        "tinh",
+        "tphcm",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798542168.9203181
     }
   ]
 }
