@@ -3272,7 +3272,13 @@
     "https://ulis.vnu.edu.vn/ulis-fire-journal-vol-23": 1798533962.1263862,
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUC04S1BnTTY2bGJDempybzVic2JTb1hSaTdHbmtfamR4MEpPaEVwXzJyX1FRNGkwakFYYUtOeHZDQWtNWWtMMVBIME5RMFRiMHZqNXdNbTh1X1ktYklNZEloY1NUaWIyM3FlaFV4LVRnTlN3akZVUHF0dXRUdGVPNlBpb1RuN0NSSEMzMlBZakwzWEtJdEpYdklibGtZZFJVeFNmdldjd1FEZEg0UV9JRUlvTGVYaVFKejF2VExFRXVVaDI5clZOT3IxbXVueXhlMUdnOXNzZVQxV29GdmljXw": 1798533962.1263862,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBpTkFJdElvNzh0WVpoMVhnNW1IdU93VVhWMGVsUFE0OURmMC1ST2JkbmN3SWRYa01yMFROWXlHQ0dsOUxfcEJ4ZFl2d0ZVblFBN1FpTjNJYWROTkJoSmdqMjFVSHllMEhHTG00eEtkdDhxUQ": 1798533962.1263862,
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2lPdnQzWkJXeFh3TjYzNzFqbkhMel9FRzh1VXhrdHBRWTkzN0J4WU9kT0RvOGxINnNyaC13VTVBUnJPckZmd3kxemFLYWlNZVJ5OXJ1LWZ6TjdCeUI0NUpjNkRZYWgzdmlyRGRRZ0tYak1mcVpfT2phTDIyODNfOUxodzNSb0JlUDAxYTRiNXRPUmV0UHZQLTdaWVc2SzA": 1798533962.1263862
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2lPdnQzWkJXeFh3TjYzNzFqbkhMel9FRzh1VXhrdHBRWTkzN0J4WU9kT0RvOGxINnNyaC13VTVBUnJPckZmd3kxemFLYWlNZVJ5OXJ1LWZ6TjdCeUI0NUpjNkRZYWgzdmlyRGRRZ0tYak1mcVpfT2phTDIyODNfOUxodzNSb0JlUDAxYTRiNXRPUmV0UHZQLTdaWVc2SzA": 1798533962.1263862,
+    "https://thanhnien.vn/tien-si-nganh-bao-chi-phai-co-it-nhat-2-bai-bao-wos-hoac-scopus-185261229143059037.htm": 1798534900.562062,
+    "https://vietnamnet.vn/khuyen-mai-hay-khuyen-mai-la-tu-dung-chinh-ta-tieng-viet-2588876.html": 1798534900.562062,
+    "https://giaoducthoidai.vn/buoc-chuyen-tu-quan-ly-nhan-su-sang-quan-tri-theo-vi-tri-viec-lam-post804461.html": 1798534900.562062,
+    "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-gia-tai-thiet-he-thong-thong-tin-trong-ky-nguyen-ai-nen-tang-cho-phat-trien-ben-vung": 1798534900.562062,
+    "https://ptit.edu.vn/thu-moi-tham-gia-tu-van-tham-dinh-gia-du-toan-goi-thau-trang-bi-ha-tang-may-chu": 1798534900.562062,
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DOGNDZkZMR1RZVnhrTVo5SXRqeTJKalpmN0hoR1k0VTlDZzVIOUNEa3FaUUYzWFdIbk1UZXVITDZwSTFJUE1vNDNjRkFNeEVZMVVjYlJrd3ZtWmtSMTRFMm5yQk51SlJhUmVfSUdSNA": 1798534900.562062
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3294,25 +3300,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430074591633433\"",
+      "etag": "W/\"134430084483529856\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"427998856c97dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 08:13:44 GMT",
+      "etag": "\"a9c1c7b67097dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 08:43:44 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0dd360ade090fb78753d61d5f061c8c4",
+      "etag": "a8c9765e611d1f6a7d4ea3a3f15379a3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "09bc92d20c5b079f158781c764ac305e",
+      "etag": "1cb8cf0d40dfccc8464964f082b8b4ae",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3330,14 +3336,14 @@
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"f00aa7dd74bf1b157e878a619c15b7f1\"",
+      "etag": "\"1fe655236b976d8bffd4a6c706d09201\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://ptit.edu.vn/feed/": {
-      "etag": "\"f1af15b133c625dcf3018e3ba456a984\"",
-      "modified": "Tue, 29 Dec 2026 02:55:19 GMT",
+      "etag": "\"4096047000ffa23870135c8f04d092b8\"",
+      "modified": "Tue, 29 Dec 2026 09:01:01 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3380,7 +3386,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
