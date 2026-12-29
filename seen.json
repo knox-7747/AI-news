@@ -3242,7 +3242,10 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9obXpBWTZhNjFhYWlYdXYwSnZJRWp3dU12Q3BmRTRmR3RhQnZtT3oxb25TcUtZdjhub2ljTmhIdHFSeHhjX3p5dlowVWR2T21NTk1UbmNTazQ0UHM0OXduZW9nQkJhR19sY2pzdmhCQW14RzRja1ZQOQ": 1798527699.033247,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1iYW4zczVLS1NvQlgzRTZDbHJfSTRFZGs0NVFGSzZGOHhFRDJNTkgyZEhrMG5nRjY5QTdsX1dTSWZ1UWN0RzhKUTk1aGZlQlpBQXRFUXVXbGNld2FpRlpZVGFjdTdIUnBoUnRtUVlOeUNWZw": 1798527699.033247,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE16VTE5T2NFcktMYXFwSXJuTV9WZHlITlVnSG10QVlVX0FfZmd5blhWTEV1eEQ5QWhlVmZmZ2VoVjZiU1BhLUp3NDNBUjVudkpvOHJMZUlZRDlPS0FUQW4wMXdLNmlkT3o3WVdsQ1UzZWhQZw": 1798527699.033247,
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVlkVDNRQjF6d3czdXZheG5jSWNmTVVsaXo5al9oc19QQkktMDRPdkZYMllreUlwMFpkWDR3Z2w1X1prLVowM1c2a0RNQmxtT2tSUWZOUjJ3V0VGUlA1T0Y4d0pSYmpIellLOW0xa19HdmplekFhMXl2T2xhVGdTTlFqTUJJb0ZMX3g3Q2xFT0U1d1o0aGhSRF9pYzFIcndqYUIxaF8wdEpzdzA": 1798527699.033247
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVlkVDNRQjF6d3czdXZheG5jSWNmTVVsaXo5al9oc19QQkktMDRPdkZYMllreUlwMFpkWDR3Z2w1X1prLVowM1c2a0RNQmxtT2tSUWZOUjJ3V0VGUlA1T0Y4d0pSYmpIellLOW0xa19HdmplekFhMXl2T2xhVGdTTlFqTUJJb0ZMX3g3Q2xFT0U1d1o0aGhSRF9pYzFIcndqYUIxaF8wdEpzdzA": 1798527699.033247,
+    "https://dantri.com.vn/giao-duc/dai-hoc-y-ha-noi-thay-doi-phuong-thuc-xet-tuyen-lan-dau-ket-hop-sat-20261229131959238.htm": 1798528564.7550218,
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfMk9IZWR3dlZFb21WRjRGOWduNFFUTlhnelJ4NE1jWFpxVWMzUURXZHZ1cm8wVFpzd3dWVTIzOWNCcGpiTWxhOEVPTGxVcU91": 1798528564.7550218,
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazYwdGlOOWZrV2JFMTBEYnlHRm9KS2stQnJWT1NzTWV4bkY1WW9HMG5xaTNXWjY5S1VWZUxDUWRsS2c0d3VPTlRWMUt6RThwNnlCcEhjekFJSFhSMDZyWWxZRVVYV0JTS2pLTS1WYlBoWFZsSlN1Yk81QktTODR0TjEtT3FlOUJod2NMSDBHa0FaN3VRU0xqRHpCWGFzMTVLN1k0M0pTcWlBTmpzQmF0MA": 1798528564.7550218
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3264,25 +3267,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430012828063794\"",
+      "etag": "W/\"134430021467971503\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ab5ef4a06097dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 06:48:36 GMT",
+      "etag": "\"875188b96297dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 07:03:36 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "81d4a6831bf908b766ce2294f0b5a6e0",
+      "etag": "9c5773cedf0d5e84626a6e32d8303399",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "319f60386e4ade9fe215641fb3b76227",
+      "etag": "b810ae3dc25282319eebb71567e38149",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3357,28 +3360,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798515116.7505884,
   "recent_titles": [
-    {
-      "title": "Hưng Yên tập huấn nâng cao chất lượng ôn thi tốt nghiệp THPT môn Ngữ văn",
-      "tokens": [
-        "cao",
-        "chat",
-        "huan",
-        "hung",
-        "luong",
-        "mon",
-        "nang",
-        "nghiep",
-        "ngu",
-        "on",
-        "tap",
-        "thi",
-        "thpt",
-        "tot",
-        "van",
-        "yen"
-      ],
-      "ts": 1798354937.2467206
-    },
     {
       "title": "Bộ GD-ĐT chốt giảm điểm cộng ưu tiên vào lớp 10",
       "tokens": [
