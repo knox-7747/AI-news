@@ -3372,7 +3372,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE0yRlYxSXRyS2ZzcGliT3dQVGdJc0VPWlpWbUNpaDV4ZzhkR3Q4dGtLWHk1TWNyMjZaQXdHd2ZCd1IxcGR5VEtDRGNrcUhlcm1XR000XzU0cG9fV1lybDVyeXpfN2ZGZFRzSFlVSHduYlZDQQ": 1798555562.791269,
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnFxN2dMWlRBR0VGREJEell3TEg4dHNEMGJKLVVlWGp2M0FkbXFGd1dTMEFzXy1ldGF5WF95ZG9TZ1pSZGZxakk3SWkySlhzWVJMWEdYcHQ3R0tBWWd3MHNGY21TNEE1WXUzTnFsVGFQTkVaTFdIcXVoMkdja3RXY2dtdkdON3VldTA5VFZKd2pKZWNnd1QzOE5wY2F1WF9lS0hIaVVyVTlXbEVWNHZIUFhld2h2UlVPelEw": 1798556506.4092364,
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE51WUxwNmllTUMzYVVDZlQ4RllhclZkYkVKWWNIUTZyV3BzOTlPU0hDa0lWSi1Xa1JQWlNmYWZEMDVZUUJycFNOOWNGNzN1b25FWnZ0ZWRSSVVSWmtEYUpSbk5VdnVUQW8tSk93": 1798557366.9225998,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5PMlBpLVdVVjRSSWdnd2F5Y19Hc1VZV295aXhRM0lxcnpxejZIdkhJUUlOTE9yTzJmdmhZbjY4Tl9jRE9ieGhka1JReUkzb282XzFUcTczdFZkYXRhdUp5dkt3c19ISVlfOS1pendIcWtMUQ": 1798557366.9225998
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5PMlBpLVdVVjRSSWdnd2F5Y19Hc1VZV295aXhRM0lxcnpxejZIdkhJUUlOTE9yTzJmdmhZbjY4Tl9jRE9ieGhka1JReUkzb282XzFUcTczdFZkYXRhdUp5dkt3c19ISVlfOS1pendIcWtMUQ": 1798557366.9225998,
+    "https://tienphong.vn/son-la-hon-13000-hoc-sinh-bien-gioi-duoc-hoc-tap-tai-nhung-ngoi-truong-hien-dai-post1907478.tpo": 1798558286.2028375,
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1BNOE41N05xSU1jdHVESE83RGo0QkdxazVFY1pTbHFPbXFYUGl3WDlXQTdmYjZWY1JrY3BuMDA3NlhNOHdYdFdseVdXSGptWTBhdklFTEFTMW5jS1h3RENqYWdGN3FxSS1aSlpBY1M0RlFGOVVvTkNseVRyUDJFM3Faald6aGJpZXdmN1F3ZEJyam9la1BfWjRqbEVNUWQy": 1798558286.2028375,
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkV1Y0htek5RVmRSZlVwaGdadm54YjJrcG1yQ3hXdksxMlZEQXVYVUMwNUlreFFMZGU2QlFNcTRsWi02UTJLbUlvaXJMdGFzbGl3VW81Mm5DZEI2bnV6RjVjdlpYVzIyeE4wZVlKRW9heWZIeFNPTGVlX3JEdTNWSnNwR1FrcExnbjZJSXFCS0lrVVFPUEItbzJjRkV0WjBLZTR5T2ZibXMyNGtDTmc": 1798558286.2028375
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3394,25 +3397,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430309435264831\"",
+      "etag": "W/\"134430318845963418\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d3ca247fa397dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 14:47:15 GMT",
+      "etag": "\"67d8a2b3a797dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 15:17:22 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "104e4ed9fcdb84a243b30ed6b52d0f61",
+      "etag": "d5ae879f9bbd5c825b561582bc0e7729",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "407637b23886af425824c9333a4874cd",
+      "etag": "43f9d4f626266dc1cd6a3c2164bf3288",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3424,8 +3427,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"2e1ef0a1308417119132e323540a276e-gzip\"",
-      "modified": "Tue, 29 Dec 2026 10:06:29 GMT",
+      "etag": "\"2ea52d814786c5e0a1ec9e4b0d940ed1-gzip\"",
+      "modified": "Tue, 29 Dec 2026 15:30:56 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3480,12 +3483,12 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 2,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798536722.321616,
+  "last_idle_notify": 1798558312.251481,
   "recent_titles": [
     {
       "title": "Bộ GD-ĐT chốt giảm điểm cộng ưu tiên vào lớp 10",
