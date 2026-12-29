@@ -3070,7 +3070,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE95NDZLcmt2amUtRHpSUkNFOTI2cHdqSjZ3bWVZTnY3bGY4T2lPQzNuSjRyT1dfQzRNRUlVTVFiQkUybDN1VjVlRFU2TkNkTVZlal9XempJMDF5TmgxZmR6S1VqMlNFbEhfOHI1M3BLendxdw": 1798506100.5001757,
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakYxVlZ6LWF4UVZKejBORjVEdWVOZV9YczRCZDJKUF9zODMycnhzOHhOTlY0VkxRNHpkekxCRG1LdFlxelZfWURwSkZHcktza3RUb0FFbnl3TkhRVnJXM2ZjOGVhbHdaSWNDSnd0UEFfMS1Db1Z1ZzZqUnBNQ1ZySzNEdzZLT25BYUNIVUFuZVBPRm5fSTQxQ3RpZ2toLXIyOE51cXR0X0VlZHUwZFg0VG9pSC1wTWd5VDBwOHJ3S3E4clVNWF9DcnZrRlg4a1ROVHVaSFAwTlJmZk9GbEVFM1NoNndoYUxhYWVELQ": 1798506961.2825482,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE0xS3gxR1BTemVzc3lMdTRxSXdOcXh2RF8zUVBSdWlrZElkNTVja3g1cTRRT29JWFdXWjczYnRfZTRZUVNVUWpZV25Vc2lJSk9RdFdYb0V6b0JmeXhuTlVYeGlwdFR1RlZVUmthQUdnLXRIQQ": 1798506961.2825482,
-    "https://tuoitre.vn/toi-khong-phai-la-sinh-vien-ngoi-ban-dau-nhung-bi-danh-gia-thap-co-khi-la-mon-qua-bat-ngo-10026122810184086.htm": 1798507884.3632355
+    "https://tuoitre.vn/toi-khong-phai-la-sinh-vien-ngoi-ban-dau-nhung-bi-danh-gia-thap-co-khi-la-mon-qua-bat-ngo-10026122810184086.htm": 1798507884.3632355,
+    "https://tienphong.vn/sinh-vien-nganh-luat-kinh-te-duoc-tiep-can-moi-truong-hanh-nghe-thuc-te-post1907243.tpo": 1798508763.448609,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBVcVBSYTZjTkw5ZnlVU2ZXUmZSQjAycnJjbE14VkdNd0xmNktXbEhfcWNxc2hJUWhyazIxa1h6TzNhUDkzRnZ5MW5YNkxmUzNMcVd6Q3dQNGZzWjlKUDdVam9YMXc0ckV6RHV0NlhHeXRuUQ": 1798508763.448609,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUWxEME1rUXN2VGJNSmdPYUlOclNsTGw2UzhITmZuRFV3UWRXbThieWt3Qk50MlVTT2x1dWFiTlhjbVRaQlgzU1NFSG53TkdkeEZORXBMQVdLNUFhY3lFUmJsd21mdURRVmRMR3E1alNlYUZ2NlE": 1798508789.51698
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3092,25 +3095,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429814036217955\"",
+      "etag": "W/\"134429822677056592\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8feadd453297dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 01:16:46 GMT",
+      "etag": "\"72638ed3397dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 01:28:36 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2764427302febc39ea07603b40a3c2f0",
+      "etag": "da74c3fb7489a9c1f3d9b6666f64fee3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3e5f0e8095bb24739d79acb616271a7e",
+      "etag": "9154f325b18fbffbc6306d6d03323b0b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3148,13 +3151,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3178,7 +3181,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
