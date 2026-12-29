@@ -3213,7 +3213,13 @@
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE80SDdyR3VJcFZnamlkWmJqYjQwNUdaUWVyaU5yeWJSM3RXY3RWSEVWcUFHZGt3WnhkQThyajByYmxTSmd4RnJzV01aT29DN0x5TUV1X2s5WGFHdnNzNFZKdDY5Y1NCY2tKNVNOVW1wN2hpQ3o1ZmRwYmZn": 1798523163.0568585,
     "https://giaoducthoidai.vn/nhieu-nganh-tuyen-sinh-2027-cua-hunre-thuoc-danh-muc-nganh-trong-diem-quoc-gia-post804539.html": 1798523192.8690176,
     "https://giaoducthoidai.vn/truong-dai-hoc-cmc-cong-bo-phuong-an-tuyen-sinh-quy-hoc-bong-68-ty-dong-post804538.html": 1798523192.8690176,
-    "https://vnexpress.net/chi-tieu-phuong-thuc-to-hop-xet-tuyen-dai-hoc-y-ha-noi-nam-2027-cap-nhat-nhat-5161412.html": 1798523192.8690176
+    "https://vnexpress.net/chi-tieu-phuong-thuc-to-hop-xet-tuyen-dai-hoc-y-ha-noi-nam-2027-cap-nhat-nhat-5161412.html": 1798523192.8690176,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBjczNNa1o0MU1NcmNPekVPbGhMUFUzdGxRMWVlLXhqcEpuakY2cWJydkllMTZ4ajFNOXVRLUNnbl83czY5NHJac0poUDdMUGM5R1llMTdtSExkWkpIc2VmMkhGRkhkNWROUHBpeEljbDZwdw": 1798524096.7509274,
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DVWJvek5nMmF4QU1Ea1lueklUSk1QZFhVNExlWGROZEZwUXUyUlgza0dfZ2xrV3JzbnlnTnlsdnJadTUtbGx0RHpHNEJ1Q3VILTVKQW0xXzV3VVk5d2NDc2h2WjZycTRzVHQ3cUd4VGpWek1mSDV4LWlDLUdzazQ": 1798524096.7509274,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1IcW1RQXVXRFozc3ZXVGpTVmJBWHpzQmpMdFppa05mQnhzbkpUSXJ1cjBDOXY5d3JTdnN3dmx1enh6R0NSZTdISVE2UDUzbkNUdlpKSGUzQ3BybkNISTF6X1NoVENDc2M0dkZJRU5KSjFQdw": 1798524096.7509274,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE43aUN0ZDdTbUlVNW16a3lTbmt0TXhuVTU4RWR2UlF2eldZSU1BbGhCYVRGeXVTZVg2WW9GQmdGT1c5TUJDR0NLTHFOZkRQaWJwTTRjaWNJNFQ4ZDRjdWk3QzZMblJUMHB5WGNNQ2pmQnVYZw": 1798524096.7509274,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE43MVhKVFVfV2NhUzg2RmxadzRyVEtGS1Y4eHNFUGszT1RWdWdXRUNfWDhTZTBEWE5ZdGN5RnlWZ0dGeXctLTNia21UWHk5a3RqUTNVbkF2dWZVS1NENmZ0Nk1WTjc2S2YzbGZfbGRiQUNqdw": 1798524096.7509274,
+    "https://vietnamnet.vn/y-ha-noi-lan-dau-xet-tuyen-ket-hop-sat-voi-diem-tot-nghiep-thpt-2589547.html": 1798524127.9753463
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3235,25 +3241,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429967469604537\"",
+      "etag": "W/\"134429975823923696\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"638f72d5497dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 05:18:34 GMT",
+      "etag": "\"ffe794ea5597dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 05:31:55 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4bab7f75f0d89302806c51c4e89cfee1",
+      "etag": "c8175e2147a8f1460604af02aa33eb36",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e1a5d5ba3fcb45714ced67cfdf018955",
+      "etag": "c490cb4e956c28fb1eb73dd45da3f25b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3321,29 +3327,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798515116.7505884,
   "recent_titles": [
-    {
-      "title": "Bắc Ninh chọn tiếng Anh là môn thi thứ 3 vào lớp 10",
-      "tokens": [
-        "10",
-        "anh",
-        "bac",
-        "chon",
-        "lop",
-        "mon",
-        "ninh",
-        "thi",
-        "thu",
-        "tieng"
-      ],
-      "ts": 1798350397.1895204
-    },
     {
       "title": "ĐH Quốc gia Hà Nội chốt giảm lệ phí, dự kiến 5 đợt thi Đánh giá năng lực năm 2027",
       "tokens": [
@@ -3738,6 +3728,27 @@
         "xet"
       ],
       "ts": 1798523192.8690176
+    },
+    {
+      "title": "Đại học Y Hà Nội lần đầu xét tuyển kết hợp SAT với điểm thi tốt nghiệp THPT",
+      "tokens": [
+        "dai",
+        "dau",
+        "diem",
+        "hanoi",
+        "hoc",
+        "hop",
+        "ket",
+        "lan",
+        "nghiep",
+        "sat",
+        "thi",
+        "thpt",
+        "tot",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798524127.9753463
     }
   ]
 }
