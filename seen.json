@@ -3361,7 +3361,8 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE8ybnBMbjZqck1ONC1jRHNRS3Exb1NjR0FhODZXZ09BbWFFa3NsUGYxeDk5QzVYSTlxNllPYWI2M0xFdXlQUE5pMUQtbzdKdmRMZU5tTXJKamM0WGw4N2IxaTM0aUthMVNQNG1XN3hLZmhEdw": 1798550167.6770494,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBXUW84M0dvM2VvTzlVUWFBQ1V1dnJCUGNJVmNaVWI5LW9FRlYxWDJZVzNjMWp1aXpZTTJjenk4bXJrSllCNUdZdV8zTVo2VDhFWW9oTk5OUG1BTWpKQ0hLQW5Sb0d2UnNqYmJ6ZkM3Qk10Zw": 1798550167.6770494,
     "https://vnexpress.net/nuoc-nao-o-dong-nam-a-khong-co-cang-bien-5161540.html": 1798551103.3512383,
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sRTUwSDJnQ1pmZWo3S2xmdVlsUFQ0M1N3VklmaDFVWU9jNXUtNW1qa0MtVTBVdGhXanVRdDB4NTJaVVBNeFlaNW1rOFd1NE1p": 1798551973.6047685
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sRTUwSDJnQ1pmZWo3S2xmdVlsUFQ0M1N3VklmaDFVWU9jNXUtNW1qa0MtVTBVdGhXanVRdDB4NTJaVVBNeFlaNW1rOFd1NE1p": 1798551973.6047685,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNUMyVXhHY2lyTUp1WmJ6clVxTGtsLXhQRFFGWHRLb0N4V2RTSHhyeFpTY0FFM0pZbHd4X0Zna0wwanBwTE1UR2QwMnJ4c3lMdUJVVlQzdDRQZ3pPR2dpdHRlVV85OG53eGlIOFVZWVM3QQ": 1798552899.9489586
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3383,25 +3384,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430255282307095\"",
+      "etag": "W/\"134430264406939371\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"17d913399997dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 13:33:43 GMT",
+      "etag": "\"48fe2839997dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 13:32:12 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "89600e5bf0a5850bea1d06b0f3773e84",
+      "etag": "4398a1918edd9f58d4fadfb9e56cd3f7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "85829793b2822b96142e211cf6492a75",
+      "etag": "427560ece11cfd13bf490bce3d0a2f84",
       "modified": "",
       "errors": 0,
       "alerted": false
