@@ -3228,7 +3228,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE51VDl4WkxueGtld2F5MFd0TnBYWGkzdGs0XzZhTXMxSFRtdDlKMTNEUHBrVU9tZmg2QWktUk8tNW5HTFUyS3pzQ29iU08zSWJHcWlMNHB2cDk3bkZlTFFtNWFDMXFtckpmWWZNWW9zT3Eydw": 1798524962.4830792,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1FSzV1TnpEUzViQlZPVVEwc1dwcGI5S2EyOHZwZ0RTbEFPel9STTFrZEg4LVlaRFRDS2N0dDFMWnpENHNNdjJXd3JrYnh5dXRuWHlXNFFXb0xZQ05QTEVldWw2Z0lncUppSVlzTDYwUGlQUQ": 1798524962.4830792,
     "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bHJIdmZyVlBybTZmczZwMGxtME1TY0Z1RTF0ZHlCcUZ6ZG1WUUk5VWFrM0VhVmp3SWxsbzN3OHFOQ0dCeHRnRF9jR2tQdGgwVzNWR1RiSjhBY3hmMTIxNXNnVXJscFVLa3daTkNJUE1zRlhOMWM3NkRB": 1798524962.4830792,
-    "https://vietnamnet.vn/gan-het-hoc-ky-i-hai-truong-o-ha-tinh-van-chua-co-hieu-truong-2589439.html": 1798524995.7650523
+    "https://vietnamnet.vn/gan-het-hoc-ky-i-hai-truong-o-ha-tinh-van-chua-co-hieu-truong-2589439.html": 1798524995.7650523,
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TUEIyaHpONUd6MEJrZ2FMNDlLOFR1Y2RObU1fTlphU0FZa3o2a2dDS25jTldVMDBDZjN6NDJDWmFhbkxIb2h3ODFlWEF6VklSd1FBLTBJMHFXRkROVG55Y3hmdDdiNUgyRkNDUUthZi1WX0pl": 1798525884.5883188,
+    "https://tuoitre.vn/truong-dai-hoc-y-ha-noi-du-kien-mo-rong-xet-tuyen-sat-tat-ca-cac-nganh-nam-2027-100261229120253868.htm": 1798525914.473313
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3250,25 +3252,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429984895014684\"",
+      "etag": "W/\"134429994253148690\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"49433a1c5a97dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 06:01:56 GMT",
+      "etag": "\"fc79bcc05b97dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 06:13:42 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "37cca95a0ec6e9e830ac215e1d6664ea",
+      "etag": "bd1404eebbf124fa09c01d98a7694983",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f04a45cafd52e850256d5fae71444d8a",
+      "etag": "b0ca7ee525bf0b257c04bdedb8b090a1",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3306,7 +3308,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -3343,28 +3345,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798515116.7505884,
   "recent_titles": [
-    {
-      "title": "ĐH Quốc gia Hà Nội chốt giảm lệ phí, dự kiến 5 đợt thi Đánh giá năng lực năm 2027",
-      "tokens": [
-        "2027",
-        "chot",
-        "danh",
-        "dh",
-        "dot",
-        "du",
-        "gia",
-        "giam",
-        "hanoi",
-        "kien",
-        "le",
-        "luc",
-        "nang",
-        "phi",
-        "quoc",
-        "thi"
-      ],
-      "ts": 1798352214.1630986
-    },
     {
       "title": "Hưng Yên tập huấn nâng cao chất lượng ôn thi tốt nghiệp THPT môn Ngữ văn",
       "tokens": [
@@ -3758,6 +3738,27 @@
         "xet"
       ],
       "ts": 1798524127.9753463
+    },
+    {
+      "title": "Trường đại học Y Hà Nội dự kiến mở rộng xét tuyển SAT tất cả các ngành năm 2027",
+      "tokens": [
+        "2027",
+        "ca",
+        "dai",
+        "du",
+        "hanoi",
+        "hoc",
+        "kien",
+        "mo",
+        "nganh",
+        "rong",
+        "sat",
+        "tat",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798525914.473313
     }
   ]
 }
