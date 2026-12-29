@@ -3431,25 +3431,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430525177250890\"",
+      "etag": "W/\"134430534057500839\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"433bfb69d797dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 20:58:54 GMT",
+      "etag": "\"15639feed797dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 21:02:36 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7f103ee053c93adb86eeddf6a9eef9a4",
+      "etag": "ed736d00429337449405309a5b3d632f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a6ef1a1639e7b8c766aa2b1cadec47ce",
+      "etag": "b1e3392400cf8f831f4bd8555d47a6f3",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3493,7 +3493,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3522,7 +3522,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798558312.251481,
+  "last_idle_notify": 1798579924.1395576,
   "recent_titles": [
     {
       "title": "Bộ GD-ĐT chốt giảm điểm cộng ưu tiên vào lớp 10",
