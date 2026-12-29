@@ -3107,7 +3107,16 @@
     "https://tienphong.vn/cac-dai-hoc-viet-nam-tren-bang-xep-hang-dai-hoc-khu-vuc-asia-theo-appliededu-2027-post1907264.tpo": 1798513301.2390733,
     "https://giaoducthoidai.vn/gieo-niem-yeu-thich-tieng-anh-noi-bien-cuong-dak-lak-post804506.html": 1798513301.2390733,
     "https://ptit.edu.vn/hoc-vien-cong-nghe-buu-chinh-vien-thong-ky-ket-ba-thoa-thuan-hop-tac-tai-dien-dan-kinh-te-so-viet-nam-nam-2026": 1798513301.2390733,
-    "https://khaothi.vnu.edu.vn/bai-dang/65": 1798513334.9407592
+    "https://khaothi.vnu.edu.vn/bai-dang/65": 1798513334.9407592,
+    "https://giaoducthoidai.vn/188-hoc-sinh-can-tho-tranh-tai-ky-thi-chon-hs-gioi-quoc-gia-thpt-post804515.html": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9RT3Jxdm1yZkg2eWhOY2NUV051eTZpS1RSd3hmOWZ6OE1ubEgwZHYtVGFmU013VlFWbW9ON3dzS1NhOV9rajJIaERoX2dQeUNqS3NLeWo2Snc5ODUxOUNYS2RtT2VTSmlBdDhtdE1mWlJGdw": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5YQ0k5MXRGV0xidHgwOTFSVXA1SWE1V0NWT2R6eHRPY250UDIzNldGVXN1al92YTliOEZNYTBzN2VLeTZQeFBES0htUTFmMGtGdk5YSndqZDhnTEpBVFhueVNJRURLazYxZDlIeGxxUzZ4UQ": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE94MnBSeHJlcHpxc3doalNnUXNCQjFIUDI3MkEwbXFfVzZRUHRoOFYtd1hFQTE4c3BnTnp6TXowQjBDdENYVnVxdmJYZkxsUzFRdTNLeXNERXlnYUNoSzZ4RXNYOENiMGFjdUI3T3pqaGxZQQ": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE51bVNBXzhkUXRPekdZNHVaUE5FMWhPeXpucjFwaGZzR3VmZDV6a2dQRmhtM0VFWEdXMDdnRE9ZNHZQeXhZTmhweTJfM0piNTFNT3EwRlVFZGNwcF9OaHJfQ0ZQZVRtVEdfbjdMbWVuQl9lUQ": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE90OGE1NVdTYmtxSGN4cXlsQ3gyaDZZUHVDLTRmeGdHX1BDU3ZjaVM4Tl9qOHE5NWM4Ymc0UVJVa2xNOXV0N1J2ZVBRM2M3c2pOWVR6WlVBTVBuWXJNVHlnOGhKQnI3Ry03R2Z2Y3dOTkVfdw": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE14OFpFWXM3dkRTWFM4T2xhRzRRSFpGQVNjaE53cHlyUnZKNEt0NTNmVWJRWmpOaGZKa2JvU2RGTUxQM2VTN0RSYmpwRWlYeFpGUEY3U0pWNnhlaE9Zd1BvNDZVZEticFJRakQ3b2RTU1BFUQ": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE4ycmdLcDAtcURBZUFxZ1NMTmJ6NTlEYUdRQnNnbHQzQjQ5TFk1MlBWNHdUOHJmaUFtNFJ4UkVJbGVveHFLVVBmTzlKMlpqaWhSSUJLa2hvdWxUdXlsdWpTVDdmM0lscGlSMWVhTXRkaGJ6Zw": 1798514175.0764484,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5IYl9fcm5BdW4yNkxneXIyeUloN1A1ZnNLOEdUUmtzbTZoZGVCdEhTNWxIbDU4dDM1bXRMZmstMlVUalpvQ3dkbDVGcXl2bjNITlF5eXh5Mm02UEU1bFMwcFYwXzY0bDF1ZkswVTdkcXNaZw": 1798514175.0764484
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3129,25 +3138,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429868017117513\"",
+      "etag": "W/\"134429877486943428\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"60a473da3e97dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 02:46:49 GMT",
+      "etag": "\"503562e63a97dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 02:18:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0f6504ca4645da9aa1e941d33138454c",
+      "etag": "2398bf34235a510af421b8438f936f17",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "edbda8ac9cdd2e58af1173267a4813c6",
+      "etag": "1543aabf34e3a291a0a271582f925c90",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3185,13 +3194,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3222,22 +3231,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798493515.179492,
   "recent_titles": [
-    {
-      "title": "Tác động của kiểm tra học kỳ theo đề chung với học sinh cuối cấp",
-      "tokens": [
-        "cap",
-        "chung",
-        "cuoi",
-        "dong",
-        "hoc",
-        "kiem",
-        "ky",
-        "sinh",
-        "tac",
-        "tra"
-      ],
-      "ts": 1798340545.2818992
-    },
     {
       "title": "Hơn 30 trường đại học công bố phương thức xét tuyển năm 2027",
       "tokens": [
