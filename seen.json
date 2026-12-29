@@ -3433,25 +3433,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430560974045032\"",
+      "etag": "W/\"134430570344557572\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e91a2139de97dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 21:47:38 GMT",
+      "etag": "\"f029fa51e097dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 22:02:39 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "b40f95e425082d0f382dd5881bb64c9d",
+      "etag": "f6f593cdf7fd243d74d419d064f62185",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "12340ac8da301c4f39f353533867d182",
+      "etag": "a3b57993ab75170ded39419255978822",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3519,29 +3519,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798579924.1395576,
   "recent_titles": [
-    {
-      "title": "Bộ GD-ĐT chốt giảm điểm cộng ưu tiên vào lớp 10",
-      "tokens": [
-        "10",
-        "bo",
-        "chot",
-        "cong",
-        "diem",
-        "gddt",
-        "giam",
-        "lop",
-        "tien",
-        "uu"
-      ],
-      "ts": 1798410709.0458837
-    },
     {
       "title": "TP.HCM tính toán mở rộng xét tuyển lớp 10",
       "tokens": [
