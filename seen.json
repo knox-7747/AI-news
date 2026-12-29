@@ -3103,7 +3103,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9mNEFQa3lSamR3enZfRUVMUVc2R0lQbzBsMEF0QjZVRmNoQXBBemJ4dkJNc1gzMkR6ZXNEb1VCd0EzN1pvZDEzMENXTEFmU2Z4QXUyUzl4bU01TUl1Qi1JVVAzb0ZodndPcjFvOTdKem9QUQ": 1798512367.1205356,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9BdkZUN3pmRTBSSWlnTWszMkg2M0dmN0JES010YmxmVWxtN0hETmhmWUxjODk2RVdIdWhNXzZXQ2RLNm5laGg0RG5Oby1NVGlUd2d5UlE5ZUdPWGFTcllxWW9rTkxhNE5pZG1WMUMxSTdLQQ": 1798512367.1205356,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE84OWV5d2FwSC1PaDZpa1ZScDN1TEM5WUExNjRnY2o5Xy1HSTRYaW9XV19fdmlpeGMxa2E1cjctdFlycE4xRmxDVmNsT2ROdkg1eU9uX011eTh1NmIxbXA1UVNQSDdIVERUZ3UxNkp4dGtyUQ": 1798512367.1205356,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE54V1VIcW9WZUNyTDJFSXZfVnQ0NkFsNnY2ZlRzOEdlVGptTWFkUy1fN1VTaGwzYXFCVHlVS3FzWWIxSnJ2LTgwM01JQ1dxZmx5SUdpX21Eem90bF8wMmtQSDZfcXA4MEFzN1IxblhNZGtxQQ": 1798512367.1205356
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE54V1VIcW9WZUNyTDJFSXZfVnQ0NkFsNnY2ZlRzOEdlVGptTWFkUy1fN1VTaGwzYXFCVHlVS3FzWWIxSnJ2LTgwM01JQ1dxZmx5SUdpX21Eem90bF8wMmtQSDZfcXA4MEFzN1IxblhNZGtxQQ": 1798512367.1205356,
+    "https://tienphong.vn/cac-dai-hoc-viet-nam-tren-bang-xep-hang-dai-hoc-khu-vuc-asia-theo-appliededu-2027-post1907264.tpo": 1798513301.2390733,
+    "https://giaoducthoidai.vn/gieo-niem-yeu-thich-tieng-anh-noi-bien-cuong-dak-lak-post804506.html": 1798513301.2390733,
+    "https://ptit.edu.vn/hoc-vien-cong-nghe-buu-chinh-vien-thong-ky-ket-ba-thoa-thuan-hop-tac-tai-dien-dan-kinh-te-so-viet-nam-nam-2026": 1798513301.2390733,
+    "https://khaothi.vnu.edu.vn/bai-dang/65": 1798513334.9407592
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3125,25 +3129,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134429859124233698\"",
+      "etag": "W/\"134429868017117513\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2aafb5c13c97dd1:0\"",
-      "modified": "Tue, 29 Dec 2026 02:31:49 GMT",
+      "etag": "\"60a473da3e97dd1:0\"",
+      "modified": "Tue, 29 Dec 2026 02:46:49 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9716d5828623ba19352d5743e5ea467c",
+      "etag": "0f6504ca4645da9aa1e941d33138454c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a9bf3bf8392ed0584dacb93608221c2b",
+      "etag": "edbda8ac9cdd2e58af1173267a4813c6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3167,8 +3171,8 @@
       "alerted": false
     },
     "https://ptit.edu.vn/feed/": {
-      "etag": "\"a9d77a27fada92a3940bcc6637228794\"",
-      "modified": "Thu, 24 Dec 2026 11:43:26 GMT",
+      "etag": "\"f1af15b133c625dcf3018e3ba456a984\"",
+      "modified": "Tue, 29 Dec 2026 02:55:19 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3181,13 +3185,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3591,6 +3595,22 @@
         "vat"
       ],
       "ts": 1798499787.4406023
+    },
+    {
+      "title": "HƯỚNG DẪN THÍ SINH TỐT NGHIỆP THPT QUÁ 3 NĂM TÍNH ĐẾN NĂM THI HSA NĂM 2027",
+      "tokens": [
+        "2027",
+        "dan",
+        "hsa",
+        "huong",
+        "nghiep",
+        "sinh",
+        "thi",
+        "thpt",
+        "tinh",
+        "tot"
+      ],
+      "ts": 1798513334.9407592
     }
   ]
 }
