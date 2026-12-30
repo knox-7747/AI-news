@@ -3679,7 +3679,12 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1GdEtZX3RGRVNwOWZJQkFXTU45aHQ1U1ljTUhWOGNUUE5FME1vazJaYmNrdmJuYkdudDlBX2dhSDUzRVExZDlYd2pPRXpXLU5LTGZ1MXZ3RG5OS1dLbHpTTXhtX2RaYTduZFk0VldGSFN6dw": 1798638364.2330408,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAzOEMwRThvbkJ3cS1xZGlrSU5RNW1RRjRfS0pod0hpNFlDZEVYYWZtcnJ5WDVLa2RUMmpnS0duazhVNmpKZXlnZG8wSE1nZWdkUlVxZ3g4NDN3dzRYQ3FGWGF6LTNZTmZKRkY5VW1Tc3o1UQ": 1798638364.2330408,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1sZEVLbUhWaHY1ek80WHRFRUNYY2ZvdXl1djVjMDBUSHQ1czhKYk93TnlqNms3RHlVY1RXcFB3UkxlUDF3QXFNUGFVQWtfZ0NaUjJwSkpkcGdET0dualVIc2owVlNNcmVOOEw3ZGVfamRWUQ": 1798638364.2330408,
-    "https://vnexpress.net/chi-tieu-hoc-phi-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-ussh-nam-2027-chi-tiet-nhat-5161997.html": 1798638396.373573
+    "https://vnexpress.net/chi-tieu-hoc-phi-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-ussh-nam-2027-chi-tiet-nhat-5161997.html": 1798638396.373573,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWHBpVGlQODNQU1hidVJBVFpJaWFRZGQwUVI0WU8xbGZvS3hKdEMwN3I5R1d2b2pqUHprVG9JZFllTHpvVFYzSi1nNXQ4UHQ1R0RLcWRaSzNvcWZGLVBVY0xsemFVbUZQT093b2VHMFRNUQ": 1798639298.4525855,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9zV2lYRnB2aXpLUGZoNWg3ei1Nb2l6NktkbzMwTmI4cFFIczZDYnNPU20tMTJyZHZKcjd4dU1lRVYxM1FRTEU1SzIwZkw3Ny11U3JLZmRKcmNVT2U4NHVTUERsbE1Kck0xZXhYQkdmYTJJQQ": 1798639298.4525855,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBIdmdNekxJRjNIdXh6Rld4Qm44cG5FNEEtRHJzMWVVWVk1Ujl6aVNhNGFfZmJHX05EQ3hoTjdJVFFwNVlvMFlTXzROQ2tJYlZYZGkyeTNsdE9uSFhIOTJDb08zRW5qNVFZN1VXVE9BUGt2QQ": 1798639298.4525855,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBlUWc1dWNvSmdLcmEtLTV2TUwxazI3QzNjNWhjVHN2TXhZREdUYS13UWIta29iOGZaVWM2VkY4U3NhRFVzZ0ExRVlNaVpzMmxnVUo5YXR2d2Z3WVVoVXZfSVJxQUpxTFFPdkxpc2cxN2d4Zw": 1798639298.4525855,
+    "https://vietnamnet.vn/dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-giam-chi-tieu-nam-2027-2590100.html": 1798639330.5313034
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3701,25 +3706,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431119682482068\"",
+      "etag": "W/\"134431128588972890\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"83c530506298dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 13:33:11 GMT",
+      "etag": "\"769aa4716298dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 13:34:07 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a31b92c6e4ccb535f737955bc67ba12a",
+      "etag": "bdbaa386939a487efbe82de4d0771b5c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6f04dcb0c53292edb8b4d0da0bdaddb9",
+      "etag": "c333dd7254c296b118d0addb6a94a174",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3763,7 +3768,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4194,6 +4199,25 @@
         "xa"
       ],
       "ts": 1798638396.373573
+    },
+    {
+      "title": "Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu tuyển sinh năm 2027",
+      "tokens": [
+        "2027",
+        "chi",
+        "dai",
+        "giam",
+        "hoc",
+        "hoi",
+        "khoa",
+        "nhan",
+        "sinh",
+        "tieu",
+        "tuyen",
+        "van",
+        "xa"
+      ],
+      "ts": 1798639330.5313034
     }
   ]
 }
