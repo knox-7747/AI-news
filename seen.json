@@ -3459,7 +3459,8 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5KVGVtelZTcWxmWDEteHMtTWdBZ1dnNEo2VVlBLTQ0N2JUbXg5X2lZdzlfdC1QOF9iM0RWTGc3N1RaRjdpNWFtVVpvMU5mcEJsRngxb0kxakxRUW0zTHVrTzE1OEx4QkQyMFF2Z3AwaDlvdw": 1798596099.2035947,
     "https://neu.edu.vn/dang-bo-dai-hoc-kinh-te-quoc-dan-va-pgs-ts-bui-duc-tho-vinh-du-nhan-bang-khen-cua-thanh-uy-ha-noi-ve-cong-tac-xay-dung-dang-nam-2026": 1798596965.6986701,
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhd0pJcTJXRV9fVEtRZWFrczhLSEc0ZmNuR251MzctaE9HY0JXYkR6bjV4eTdibzQtcy1VZHNKeGFUY3hzVVI2VFJ3R0hCUHJsenozUg": 1798597886.2230833,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFB6cVdlT1cydGpMdVJPS3FNMkU4QWNpYTgwbjVUcGZKT0ZIQ0xtNVRwbzZpSkxrZXpjUWZrY1lFaWVmV1BPSy0zOE0wQkNoa3dlcXRtQnh0UjRuU3NpRVFBaEIzSVQ2M3EzM1VrR3hvZEJPZw": 1798597886.2230833
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFB6cVdlT1cydGpMdVJPS3FNMkU4QWNpYTgwbjVUcGZKT0ZIQ0xtNVRwbzZpSkxrZXpjUWZrY1lFaWVmV1BPSy0zOE0wQkNoa3dlcXRtQnh0UjRuU3NpRVFBaEIzSVQ2M3EzM1VrR3hvZEJPZw": 1798597886.2230833,
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdEbGxrbXhzaEtOWkNJQkE0bnM0SDN2TGFpSGtqVE5KYTJvdURjY0lXTl9GSjVUOFhwekhnUW1BaVNySW5QeEFYVzBHek53cVJjUDRaN1FxaFdOcWQxS0hwY3I0LWFtTVJLTWJGZkw0MVR5TW5ENG9MNktwdDJtRTFfMkdZeFhQZ2xWTzdOQTFka2Y4NlhfNFFpNkhmTHdWOUc0MVFyV2RfNzJza3ZydFJNX1ZzYXdvTFJHLQ": 1798598766.6218302
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3481,25 +3482,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430714669559395\"",
+      "etag": "W/\"134430723018391590\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c863c955198dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 01:58:59 GMT",
+      "etag": "\"9618656e398dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 02:13:59 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a9c61c3a51714d75412b126fb31e52fa",
+      "etag": "749947ecf64886236b9e25bf38226381",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8c4dad17e294125fecc1633678172c66",
+      "etag": "6f5b4604c54c9bd7854ee0036f48c874",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3574,25 +3575,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798579924.1395576,
   "recent_titles": [
-    {
-      "title": "Hơn 9.400 thí sinh đăng ký thi đánh giá đầu vào đại học trên máy tính V-SAT",
-      "tokens": [
-        "400",
-        "dai",
-        "danh",
-        "dau",
-        "gia",
-        "hoc",
-        "hon",
-        "ky",
-        "may",
-        "sat",
-        "sinh",
-        "thi",
-        "tinh"
-      ],
-      "ts": 1798425988.501179
-    },
     {
       "title": "Hướng dẫn sơ tuyển vào 23 trường quân đội năm 2027",
       "tokens": [
