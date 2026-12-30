@@ -3535,7 +3535,14 @@
     "https://giaoducthoidai.vn/v-sat-ky-thi-danh-gia-dau-vao-dai-hoc-tren-may-tinh-post804646.html": 1798610527.4373403,
     "https://vietnamnet.vn/de-thi-va-loi-giai-mon-toan-hoc-sinh-gioi-quoc-gia-nam-2026-2027-2589895.html": 1798610527.4373403,
     "https://vnexpress.net/de-thi-hoc-sinh-gioi-quoc-gia-nam-2026-5161738.html": 1798610821.495438,
-    "https://tuoitre.vn/tphcm-de-hoc-sinh-vi-pham-giao-thong-gia-tang-keo-dai-hieu-truong-phai-chiu-trach-nhiem-100261230093445077.htm": 1798610854.563884
+    "https://tuoitre.vn/tphcm-de-hoc-sinh-vi-pham-giao-thong-gia-tang-keo-dai-hieu-truong-phai-chiu-trach-nhiem-100261230093445077.htm": 1798610854.563884,
+    "https://thanhnien.vn/ielts-tang-le-phi-thi-va-cham-phuc-khao-tu-dau-nam-2027-185261230130921343.htm": 1798612299.8126767,
+    "https://giaoducthoidai.vn/mo-rong-khong-gian-hop-tac-khoa-hoc-quoc-te-cho-cac-nha-truong-post804654.html": 1798612299.8126767,
+    "https://giaoducthoidai.vn/to-chuc-ky-thi-chon-hoc-sinh-gioi-quoc-gia-nghiem-tuc-tao-thuan-loi-cho-thi-sinh-post804655.html": 1798612299.8126767,
+    "https://giaoducthoidai.vn/da-nang-tiep-nhan-nguyen-trang-truong-cao-dang-thuong-mai-tu-bo-cong-thuong-post804650.html": 1798612299.8126767,
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JdnJrQWp2cVlMTUx2ZEZYX2xqdldsdjZsRWs5bzUwYWp6bFR6bXE4MzBrdGlkTktVWVVwSVdJcWhzWmNuZi1nMFlkRllyUFMzR0piMkd5YkdBdUJBRUR0LURMUQ": 1798612299.8126767,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZUFNkajlvTnMxX0tGRjJ2LUxUak9RSDNsSmw4QlhZRWZFUVo2Uk94TGt0V0o1X3g2anVmSS04U3MyX05LemV4UFR2UUhBOGxpQmQyNTJpOUc5Ry1SUXdqRk8wYVBzWWQ0VVNkRXhOQXYxZw": 1798612299.8126767,
+    "https://giaoducthoidai.vn/chuan-bi-nguon-luc-dap-ung-yeu-cau-doi-moi-mon-tin-hoc-post804643.html": 1798612326.7855957
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3557,25 +3564,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430849134246885\"",
+      "etag": "W/\"134430858995206558\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"41df2c72098dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 05:44:03 GMT",
+      "etag": "\"99e5a1df2298dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 05:59:03 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "40c5f557ae091c4ca723465e18cc86ca",
+      "etag": "b1c84fa23c6a94b861768ffa284119d2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "49cdd58b04f15cbe27e8d671ef9294fd",
+      "etag": "4cda8e0e963d5eb56c586656269be0b7",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3613,7 +3620,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -4000,6 +4007,22 @@
         "vi"
       ],
       "ts": 1798610854.563884
+    },
+    {
+      "title": "Chuẩn bị nguồn lực đáp ứng yêu cầu đổi mới môn Tin học",
+      "tokens": [
+        "cau",
+        "chuan",
+        "dap",
+        "doi",
+        "hoc",
+        "luc",
+        "mon",
+        "nguon",
+        "ung",
+        "yeu"
+      ],
+      "ts": 1798612326.7855957
     }
   ]
 }
