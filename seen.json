@@ -3807,7 +3807,8 @@
     "https://dantri.com.vn/giao-duc/con-lop-6-da-goi-nhau-vo-chong-phu-huynh-keu-cuu-20261230194422990.htm": 1798672563.9783692,
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vQWFTSUEzQ2Q4UGtxaG9xNUZzY2NjVHZvRFNodmhhRk5WXy1tS3h1cDZQNmVZMEYtVk1yX3lLVFVxNjktQUxXeWx5bXZCUQ": 1798672563.9783692,
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFAweFRMTHVJSjVlQmh4c2RkYVhLRDhsbzI2aXJKWW5vRllycjNVTjBNazYwejY0alkxQUxZM1BXdTlxcWJSVUM1ZTNqVk56ZVVScUFnM3Zub0dsQkdaZVRSXzNCLUFaa3pRbXRBTHp0N25kYU0": 1798672563.9783692,
-    "https://tienphong.vn/gap-rut-giai-bai-toan-thieu-giao-vien-post1907834.tpo": 1798673479.375271
+    "https://tienphong.vn/gap-rut-giai-bai-toan-thieu-giao-vien-post1907834.tpo": 1798673479.375271,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsWnJ1TXQ0UXM0WlJmMzh1U0thRzVjMmdSM0xJWm43QXFjbHpkUXBrSmdzVmItc3lHeEprNjRhM1F0cDFVRU11MFRGSXp2ejBJazh0UXFZM2Nydm5VWHVJLUJZNVFtNmp6YlJyLUFBQjRidHJEanc": 1798673547.5426946
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3829,7 +3830,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431470007234158\"",
+      "etag": "W/\"134431471263295554\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3841,7 +3842,7 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "97fe001e8c24b315e575d1c0d1ea845e",
+      "etag": "619c0d24a3e5de15b5dec6598db13941",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3891,7 +3892,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
