@@ -3599,7 +3599,9 @@
     "https://dantri.com.vn/giao-duc/tang-le-phi-thi-ietls-tu-112027-20261230161959862.htm": 1798624900.6287668,
     "https://tienphong.vn/cong-bo-27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-post1907688.tpo": 1798624900.6287668,
     "https://ulis.vnu.edu.vn/hoi-nghi-lan-thu-23-ban-chap-hanh-dang-bo-truong-khoa-xx-nhiem-ky-2025-2030-va-hoi-nghi-giao-ban-cong-tac-quy-iv-2026": 1798624900.6287668,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5DMGV0UmVLbE5iZXJSd3V0REVNNzVQYklDZGhMVHFCM3I0Rm45QVVMSlhBeHNFY1RBQTUzeHc5dy1rQ0M3SVRIU3M1eFhLdjhjelBOLWplemZfTkZPMjNsdHVsVVVKSWN3X3hzUFZiOG5rQQ": 1798624900.6287668
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5DMGV0UmVLbE5iZXJSd3V0REVNNzVQYklDZGhMVHFCM3I0Rm45QVVMSlhBeHNFY1RBQTUzeHc5dy1rQ0M3SVRIU3M1eFhLdjhjelBOLWplemZfTkZPMjNsdHVsVVVKSWN3X3hzUFZiOG5rQQ": 1798624900.6287668,
+    "https://vietnamnet.vn/tu-ngay-1-1-le-phi-thi-ielts-se-tang-2590019.html": 1798625766.379497,
+    "https://dantri.com.vn/giao-duc/mot-truong-dh-lon-o-tphcm-khong-xet-tuyen-rieng-diem-thi-tot-nghiep-thpt-20261230164629336.htm": 1798625790.0969372
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3621,25 +3623,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430984323693374\"",
+      "etag": "W/\"134430993592823957\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"cfe7ad04398dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 09:49:03 GMT",
+      "etag": "\"32c446194598dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 10:04:03 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "018608df6a3d453ffb41a8c4cef51d6f",
+      "etag": "0995d22bb88154b364f9b4c1a28848c8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c73a0e3d232a95d4dac93eff555851f5",
+      "etag": "e18472a7b5b7330d6459bda2d3d7c12e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3651,8 +3653,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"1de79a576188b33b6200a925e91fe961-gzip\"",
-      "modified": "Wed, 30 Dec 2026 09:57:41 GMT",
+      "etag": "\"9df4d2ea75a4f134505b7eb2f9d1a408-gzip\"",
+      "modified": "Wed, 30 Dec 2026 10:05:35 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -4084,6 +4086,25 @@
         "xay"
       ],
       "ts": 1798616790.909388
+    },
+    {
+      "title": "Một trường ĐH lớn ở TPHCM không xét tuyển riêng điểm thi tốt nghiệp THPT",
+      "tokens": [
+        "dh",
+        "diem",
+        "khong",
+        "lon",
+        "nghiep",
+        "rieng",
+        "thi",
+        "thpt",
+        "tot",
+        "tphcm",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798625790.0969372
     }
   ]
 }
