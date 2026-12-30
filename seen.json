@@ -3721,7 +3721,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5JMXpfdUdZNDB1QTd6cDhqZEVzdzl3UEtiUDA0Z0lFX1JHbGtzUE9HekdHRFk4dXBOb2gxemJBeW0wZE9uRnJicmcyVy1qY3FTV0hHXzVyclNacF9zNDZmLUhYZXE3N080amVUemxZZjh1QQ": 1798647363.1257,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE00ZDNYdVB4UlVwakthb19PZGF4OWRsU241YW9WOV83U2Npb3lEQWYwRU8teDN0WHBSbFZ5c0Fqc3VrNHVEdGtVUEhfYkhLempFMzNOSERzUVZtck5oZ04xaXJLZVJJek8tb0daM2oySjlkZw": 1798647363.1257,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNEdmUHBQQmRHeVFrWGZPM0NIaFVjMTNSOTYxcGNxaTVIcFdTT25UOXVRS3NTNGV4aW56WVdBejVHbEFJYzYxaFVBN3lqdnVKeE5Ic0hmcnpMNlBpOTAzaFJmTTdJQ2hQRmlXRmRscGVJdw": 1798647363.1257,
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsSms5bF9ZUGtSWkZaRW9xT3RXcnprMXN5TGdsRjd5TTNhcXZRbkVxR3M2eFEwYlBPLVBSdEhBMWRXVVREZ3M2aDlDMHJFdnBsQjB6aU1oSFRGaFpOdThtZC1RX3JreGg4WXlvaF9fTEY3SGE4My1F": 1798647363.1257
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsSms5bF9ZUGtSWkZaRW9xT3RXcnprMXN5TGdsRjd5TTNhcXZRbkVxR3M2eFEwYlBPLVBSdEhBMWRXVVREZ3M2aDlDMHJFdnBsQjB6aU1oSFRGaFpOdThtZC1RX3JreGg4WXlvaF9fTEY3SGE4My1F": 1798647363.1257,
+    "https://dantri.com.vn/giao-duc/dai-hoc-ngoai-thuong-khong-cong-diem-ielts-20261230153451587.htm": 1798649158.1841657,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBtQ3dNM1pRZHV0bS1IekVEaDRrdHFCTlFOX0NYZV9kWVh6MkFWLXpYbjZGUGNpZnN3MU4xV0lhcHJjX0tYRXZrLVBlTlVvbjN1ZlpseFYtTmsyX21tbURZME1qUTVvQXZfSmRDekJlQndudw": 1798649158.1841657,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9pd1ZsQXVndXIyRHZKOFE4T2ljeGhhTWk1WEZfOW5fNk1POENlalhoTmxUdVJzTkJxQlZvdXNiVVpXTkktaXJJOUNGR1RhYXFWaE9IN3dyXzhBYU5vR1VwSEhLMFp0OXpkVHI4WHRTNHVBQQ": 1798649158.1841657
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3743,25 +3746,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431218536422216\"",
+      "etag": "W/\"134431227331396648\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8a3b5cd27898dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 16:14:18 GMT",
+      "etag": "\"26a7b8987b98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 16:34:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "215da25852217d5472b89aadaf781e6e",
+      "etag": "ec2a3dc7f23a9887f14a15676334cace",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b6be6b491542cd50ecb8ecc898092440",
+      "etag": "c934e2648695ef1dc03ee4338f2041ff",
       "modified": "",
       "errors": 0,
       "alerted": false
