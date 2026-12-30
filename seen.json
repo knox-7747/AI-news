@@ -3806,7 +3806,8 @@
     "https://thanhnien.vn/giang-duong-ngay-tai-hien-truong-185261230182420055.htm": 1798672563.9783692,
     "https://dantri.com.vn/giao-duc/con-lop-6-da-goi-nhau-vo-chong-phu-huynh-keu-cuu-20261230194422990.htm": 1798672563.9783692,
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vQWFTSUEzQ2Q4UGtxaG9xNUZzY2NjVHZvRFNodmhhRk5WXy1tS3h1cDZQNmVZMEYtVk1yX3lLVFVxNjktQUxXeWx5bXZCUQ": 1798672563.9783692,
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFAweFRMTHVJSjVlQmh4c2RkYVhLRDhsbzI2aXJKWW5vRllycjNVTjBNazYwejY0alkxQUxZM1BXdTlxcWJSVUM1ZTNqVk56ZVVScUFnM3Zub0dsQkdaZVRSXzNCLUFaa3pRbXRBTHp0N25kYU0": 1798672563.9783692
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFAweFRMTHVJSjVlQmh4c2RkYVhLRDhsbzI2aXJKWW5vRllycjNVTjBNazYwejY0alkxQUxZM1BXdTlxcWJSVUM1ZTNqVk56ZVVScUFnM3Zub0dsQkdaZVRSXzNCLUFaa3pRbXRBTHp0N25kYU0": 1798672563.9783692,
+    "https://tienphong.vn/gap-rut-giai-bai-toan-thieu-giao-vien-post1907834.tpo": 1798673479.375271
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3828,25 +3829,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431461598998342\"",
+      "etag": "W/\"134431470007234158\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1a3242feb198dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 23:03:33 GMT",
+      "etag": "\"364f4985b398dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 23:14:29 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8957f17ec80b8549702fb50847e3b0f1",
+      "etag": "97fe001e8c24b315e575d1c0d1ea845e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "23b2276a23896cc41087b81c6ad65609",
+      "etag": "eb6bca92d71e4cb6602217ca67e355a3",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3890,7 +3891,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
