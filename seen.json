@@ -3795,7 +3795,9 @@
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNE1sRDFjRmx1LTIzQTFmTFl4a2FFQnBmSWhzcy0wRDVzckNRT1ZRbFRkRUlaYkxRRzI5RU1fOU5FdHB6eFRMdERYMWdkdjZJeUZtTWtGOXJlMnRvWF9tNEhGRERRdXBMSmNnOWZyN2ZuRVV0R3hOQTJrbWlZR2ZsbXp3MVNwdE0tVEhxMmRacFdrdlQwRlZBQjA5X09SM3U2dHlBQUo4LUNEczVUU3BJNXp5VXNaWjNhZGJGUlFNSDAtUQ": 1798668964.0635788,
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vU2NXNkdHMVNYS2RRLWRnRlRNTjNpT2g4Z1c4ODR4YUE3amRpVHlwaUtiekY2X2U1Z1Q3bENaUUtkeUtpN3Bob0YwTy1rU2JCNnVvOTZmNXRaOFYyWlNibnF2U0NNenM": 1798669889.8534682,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBhV0xDMTN4c0lQakt6RW8tbF9jelJZQ3liajdGQVJkZC1KNHRVWkJQRmJUMGFWM3NaY201TUhlSTJhUGM2Yzd1UEdfbFRkZ0tUbWlZdV9xZFl6Z0lTcUxhYzA4X2libXZRcy05XzNjSHE1Zw": 1798669889.8534682,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE8xM3dhY0FZbXFEWDBJTUdEbEYzaUNhRUtXTUJNTTVGQlZsUTJzdnViZVVnUkJsc1NlT2pYcDRMcG9GSU1PX1ozT0M5VjhpNGpIaW9UWEZsTi1vNXV6OFNhbHRySmUyM1BUYUZRTERCc283UQ": 1798669889.8534682
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE8xM3dhY0FZbXFEWDBJTUdEbEYzaUNhRUtXTUJNTTVGQlZsUTJzdnViZVVnUkJsc1NlT2pYcDRMcG9GSU1PX1ozT0M5VjhpNGpIaW9UWEZsTi1vNXV6OFNhbHRySmUyM1BUYUZRTERCc283UQ": 1798669889.8534682,
+    "https://thanhnien.vn/doi-moi-day-hoc-mon-giao-duc-cong-dan-185261230153835572.htm": 1798670756.939143,
+    "https://vietnamnet.vn/hon-40-dai-hoc-tren-ca-nuoc-cong-bo-phuong-an-tuyen-sinh-nam-2027-2590038.html": 1798670793.3017564
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3817,25 +3819,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431434449945209\"",
+      "etag": "W/\"134431442002740612\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"34168eb5a998dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 22:04:15 GMT",
+      "etag": "\"50689822ab98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 22:14:27 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "002668b5307c811bf7db0fe517901dc8",
+      "etag": "d94c325f6459090ac180ff0dcdc272a0",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "93708854d1c379e8c57a12493448fbd8",
+      "etag": "90d72ed4236d5c36e02d62d693885026",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3879,7 +3881,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3910,20 +3912,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798666311.5866728,
   "recent_titles": [
-    {
-      "title": "Loạt đại học quy đổi điểm IELTS từ 5.0 trong năm 2027",
-      "tokens": [
-        "2027",
-        "dai",
-        "diem",
-        "doi",
-        "hoc",
-        "ielts",
-        "loat",
-        "quy"
-      ],
-      "ts": 1798497986.9562507
-    },
     {
       "title": "Thí sinh chật vật trước những thay đổi tuyển sinh",
       "tokens": [
@@ -4346,6 +4334,26 @@
         "thuong"
       ],
       "ts": 1798650990.5055413
+    },
+    {
+      "title": "Hơn 40 trường đại học trên cả nước công bố phương án tuyển sinh năm 2027",
+      "tokens": [
+        "2027",
+        "40",
+        "an",
+        "bo",
+        "ca",
+        "cong",
+        "dai",
+        "hoc",
+        "hon",
+        "nuoc",
+        "phuong",
+        "sinh",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798670793.3017564
     }
   ]
 }
