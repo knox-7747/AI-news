@@ -3699,7 +3699,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE83ZG9vcERLTjRDZjFFbGdXVHNXN1pYWnVVdWFnalZCU0d2RzNGQmpuOVZ5QW94VVdqcVBiNTJDYkxrc29lOFQ2QmlMa0NYN3dlYk9qN2NDVWEtUnBpN05vY2ZzVVhob3lTMHE5RW4yMTBQUQ": 1798641963.6941094,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE0wN0J3QWUzdThpRWYzbkNlOXV4OWQ1S19IRlFwX3JVZHRUYVI5ck00TkFuNEtrOEFKWjVCVkp2LW9pQ0tJZjhEZ0U0Yk05VHpRRHZQeGRkZ1ZweUJRYVJTODBFR1FhSklNWWtacVI0bm1Jdw": 1798641963.6941094,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1hd3ZzNWhCYXJ0VVp2cEpQSENrekw5RFNGM0dxVWc2UmhRS0NvclhxdXRzSm1wZlpDSUlfbHFxZHYwc3dfekdHd3lvYnNDTGlCbU9ObUdILVBZM0haVE1GZXB3RGR0TU55SW1CWlF3bGx5QQ": 1798641963.6941094,
-    "https://vnexpress.net/ham-dim-vuot-song-lon-nhat-dong-nam-a-o-dau-5162000.html": 1798642900.4258895
+    "https://vnexpress.net/ham-dim-vuot-song-lon-nhat-dong-nam-a-o-dau-5162000.html": 1798642900.4258895,
+    "https://thanhnien.vn/tu-nu-sinh-hoc-rat-binh-thuong-den-thu-khoa-dh-duoc-ruc-ro-theo-cach-cua-rieng-minh-185261230210050064.htm": 1798643765.2572405,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE95elFXakh6a2d5aTZXTVN0UjNFelM2ejhfZmRGUFpNMWlZQ1QwMVRXSV95MV9qUmJ3bGw4YzZaOWdVWUVyMkNIS1VmcFZpZHFTQThLV2NablZTZi1aRWctMjdldmlaY1RBTGRsSmpiTjdBUQ": 1798643765.2572405,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE0xYWhCRVBYc19ZUWdtTkVrU2F0RnV3NERUR0xfQnZHVEtWakF3Y3ZWOE0xTzIwUVpkU0Z2Q04zMWYzMHBnZWw0LXdWTmVDejZraVJaRUw0VnZhUDVVaURCTV85THpwUS1PNW40azI3Z2NRZw": 1798643765.2572405,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1SVHl4eGR1R3VvVWlpaWxvQ3VjbldrSGZSMGJQb1Q1OWFOMkR2cjAwTnZBWGZsR0t4REUtQVI0b05fWkNPQzl0b3UxU0xfaGZ1VkJNMUhTa0JLWkxTM3pFSU96ak50NDFKMFJlLXVZODlKUQ": 1798643765.2572405
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3721,7 +3725,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431164800241401\"",
+      "etag": "W/\"134431172365046907\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3733,13 +3737,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e78b5ed7ade228944126b57858bd5ef8",
+      "etag": "d1a8bad1fe589c9c444fd245b5f8b1d1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "677ecd5967848dd3661916df17c5e5ed",
+      "etag": "8c2f8ac13fba5216791b86cfa1b4b8d4",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3777,7 +3781,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
