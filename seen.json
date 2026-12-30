@@ -3477,7 +3477,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5OeDlTdjRjZENCTXNqVjZINXVsMnpTQlN0NkVoOUZpaXg1MG1McXlTR2VCdmxVVXRmUFJJVlREcWlrMm80TDZYWkx4ZWp6TTNGVXBrTGpTcFVQOVRTbEhQWm1HV18tdzc3al9JM21lY3NyZw": 1798600565.1364267,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9nWDIxeUJxNmhxeGRiS25lUnRZNV8yWHFjeWp2bDVrU1RLTERldmMtSmRrWTVpNUZDT1g2TWdSdkthUXRWVXRZVENpQ2M0aWs2TFM2VnFMSmxMY0ZXWDY4WjdSX1pzNTNiT1M2OGhBOHNYQQ": 1798600565.1364267,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFB6ZGpYcGFUcU56U1BEdjlaRmxjX19VTGxOOGMwTHhITWR0YVlMalJjdHFVX0pad00xOEdaUDNNTDhHLTIwek83dE9UdFkwTEdnS1dKaGZtZ2Q1UnFlM1VnNjN4blptenNYeWlrUTNBWk5hQQ": 1798600565.1364267,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBBcEN5Z1NtY1FOaG9RLUFrVUtWSG5jd2l2QUNfV1ZER2ZGWURmM0ZycVdkckE5bThpRTdfY0FiMjFUMElOSHpoQkxzZy1KZmk2dWxOMF9BSU41TmwxRDZ6M1VXeDk1Vm8zQjNtWEtrY1FqUQ": 1798600565.1364267
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBBcEN5Z1NtY1FOaG9RLUFrVUtWSG5jd2l2QUNfV1ZER2ZGWURmM0ZycVdkckE5bThpRTdfY0FiMjFUMElOSHpoQkxzZy1KZmk2dWxOMF9BSU41TmwxRDZ6M1VXeDk1Vm8zQjNtWEtrY1FqUQ": 1798600565.1364267,
+    "https://vietnamnet.vn/hang-chuc-truong-o-tphcm-cho-hoc-sinh-nghi-tet-16-ngay-2589829.html": 1798601488.9181306,
+    "https://dantri.com.vn/giao-duc/nghe-giao-tang-suc-hut-so-giao-vien-nghi-viec-giam-manh-20261230094535151.htm": 1798601488.9181306,
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGY5T0ZRTVhPZnlUTUtWUHRXZjZVLTdvRXMyRk1rOE9lRU5LcDIwSHlPMm45alBZUzVveEZlM19XQlIxSGN3MzNqVTliaDl0YTBqSnZGcm1EOXRTaEpZTXVuUk1rblN2eU9wM3dIQzdzMzVTbzFVNlBMSjZ1eGVERzZEaXhCUjFKMEVxMVl4UUY1SXdTLVNJeEtmc2lYQlJtUFI4WWdRV3B5TTM5OXRPN0FyLTktXzZMNHFkenQ0R2p1d2h3dEhaYQ": 1798601488.9181306,
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRXdkUm5vUjRITHBHOXdxcEc5SUJLZEw4V24yaE5JSFI2RHZoQ2JLUG5JSm1BTWsxanA3MkNiTFB5ZlFQSEh4UE1xbFpIc1dYbTBZa2c3T0hDQmEzSXV0V1lMSjBYS09aQl9xdEFjVExvVTZjZTNtM045MHZBLXBEVVhWMzVYU0hZclZHcVhuWnFyU3FyZ0F1b2xVaENTMHJU": 1798601488.9181306
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3499,25 +3503,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430741199921415\"",
+      "etag": "W/\"134430750238492995\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f133041a98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 03:02:49 GMT",
+      "etag": "\"ae61b659c98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 03:17:50 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "4c68005c3370dabf454f328ebe248dc5",
+      "etag": "2fa8b025ee5f886c15f9bfa606129e5a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a5537bfdc734a0d48b76f0e07fdd6ee7",
+      "etag": "815f23fec51dab9870128db1e764286e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3590,7 +3594,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798579924.1395576,
+  "last_idle_notify": 1798601515.820587,
   "recent_titles": [
     {
       "title": "TP.HCM chính thức công bố môn thi thứ 3, cấu trúc đề thi lớp 10 năm 2027",
