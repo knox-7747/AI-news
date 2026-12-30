@@ -3526,7 +3526,14 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZlJEOU9ObElJdUg4WlpTejRwTnB4V3BsSi05Z2xwanQ1NUpKY3NFWE55WXM2TXR3LWFMUzhrelZ3UlN2emZDdl9tOHIyTUNyNnNkV1AzWGJXc0dFbjJqRzNTNDJYUktJSFFjbll4bGFFUQ": 1798607764.9141023,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9fMThsMVh5WUhwWXg5akRpa0l6aHFxRHpCVm1CbmNSblZ0LUJvMDk5SnF4eVByVlhCc3puZXFCVF9XbEZQRWNybGl3RE9YLUFwNWVqcm9rZE1wbFhPX1BRVENkdm1COWFfSE1qUWFQWklNUQ": 1798608679.3559797,
     "https://vnexpress.net/loi-giai-mon-toan-thi-hoc-sinh-gioi-quoc-gia-ngay-1-5161672.html": 1798608712.4096792,
-    "https://dantri.com.vn/giao-duc/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-20261230112249102.htm": 1798609566.19173
+    "https://dantri.com.vn/giao-duc/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-20261230112249102.htm": 1798609566.19173,
+    "https://tuoitre.vn/tphcm-ra-mat-cam-nang-suc-khoe-trang-bi-ky-nang-tu-bao-ve-cho-hoc-sinh-thcs-100261230113637527.htm": 1798610501.5047665,
+    "https://tuoitre.vn/sap-nhap-4-truong-nghe-truong-cao-dang-vinh-long-co-hieu-truong-moi-100261230102004208.htm": 1798610501.5047665,
+    "https://tuoitre.vn/nhung-tinh-nang-an-toan-tren-tiktok-ma-cha-me-va-con-nen-biet-100261230105846922.htm": 1798610501.5047665,
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlUtZEUxcGlCelRHb2ZoV0VVd19PZmt6RmFjRnB6YnVWUzRTTFEwSWJwTC1wVXRjT3VYNW1idE9nUFNpNUFkSm9lNkdsTGhVbjM1NEY0ZnVtQzZxYnJkTUF1bmszVzRkMjVpMm50MHRIWlVoTldoMXNMTWdMZ2lELV9QR1NZZXExMkUwOElBNk00WjBFZ3JVMU9ZTmtRUHc": 1798610501.5047665,
+    "https://giaoducthoidai.vn/6-buoc-xay-dung-va-chuan-hoa-ngan-hang-cau-hoi-thi-v-sat-post804645.html": 1798610527.4373403,
+    "https://giaoducthoidai.vn/v-sat-ky-thi-danh-gia-dau-vao-dai-hoc-tren-may-tinh-post804646.html": 1798610527.4373403,
+    "https://vietnamnet.vn/de-thi-va-loi-giai-mon-toan-hoc-sinh-gioi-quoc-gia-nam-2026-2027-2589895.html": 1798610527.4373403
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3548,7 +3555,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430830846599179\"",
+      "etag": "W/\"134430840654363371\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3560,13 +3567,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "19e57d1ea342374639ee4e31062953ef",
+      "etag": "e4fede4065272176b427acc9eba69b21",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a10f6359b98824077a9a6927ef577d6d",
+      "etag": "3be9db256e6abff0d676a30df8058539",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3585,7 +3592,7 @@
     },
     "https://neu.edu.vn/feed/": {
       "etag": "\"d6363c6597efea30d7fecfbdbd7e173a\"",
-      "modified": "Wed, 30 Dec 2026 02:16:01 GMT",
+      "modified": "Wed, 30 Dec 2026 04:43:02 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3936,6 +3943,57 @@
         "xac"
       ],
       "ts": 1798606928.630831
+    },
+    {
+      "title": "6 bước xây dựng và chuẩn hóa ngân hàng câu hỏi thi V-SAT",
+      "tokens": [
+        "buoc",
+        "cau",
+        "chuan",
+        "dung",
+        "hang",
+        "hoa",
+        "hoi",
+        "ngan",
+        "sat",
+        "thi",
+        "xay"
+      ],
+      "ts": 1798610527.4373403
+    },
+    {
+      "title": "V-SAT – Kỳ thi đánh giá đầu vào đại học trên máy tính",
+      "tokens": [
+        "dai",
+        "danh",
+        "dau",
+        "gia",
+        "hoc",
+        "ky",
+        "may",
+        "sat",
+        "thi",
+        "tinh"
+      ],
+      "ts": 1798610527.4373403
+    },
+    {
+      "title": "Đề thi và lời giải môn Toán học sinh giỏi quốc gia năm 2026-2027",
+      "tokens": [
+        "2026",
+        "2027",
+        "gia",
+        "giai",
+        "gioi",
+        "hoc",
+        "loi",
+        "mon",
+        "quoc",
+        "sinh",
+        "thi",
+        "toan"
+      ],
+      "ts": 1798610527.4373403
     }
   ]
 }
