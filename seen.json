@@ -3802,7 +3802,11 @@
     "https://vietnamnet.vn/sinh-vien-bi-giang-vien-ngan-vao-lop-vi-mac-quan-short-2590090.html": 1798671701.800144,
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckZvLXZRd0xwaEIzSnU4XzhuTG9QOGh3WXhpNy05UWNPb19selJDS1d6bTM1S09UTzRHRnlGY0UzeDZZUmVvV0JZU2xTbmxXTnZlNFNyVXFlRmZ5UGFUWms1UFdyQklqbkJDa2FTcUc0R0lidDRMVWNKa2w1Rzk2bDNXOVdJRDZieW5pWXhCbTFNZC10MTdnT2xUV1IxYUxtYjEyZTl6N21qekVUZXlOekZ0SQ": 1798671701.800144,
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhzM1FiS3pROEJHVmpCWW5DUjQxVFdzeTE3SWgxcmRzOXFSTVB5NGdkN2paSXhZOTlmUUZDNTlKTWRCUGkyQUxzMl9mS2RjWWhvME9fOUhrQ3JXRWpqVzhIVHBjMDJnUGh5c2NpUXdBUFd0c3FndjRjczRlMXk0MWpGVE55bElRNDRSOGFDSWgwRUNjSnhEZ3BCN0NhWlFScWRvZFhxb2c2a251bUxxbG5lS3k4VDZBMDZFdVpha3lyQjg": 1798671701.800144,
-    "https://tienphong.vn/lo-hong-quan-ly-du-lieu-dai-hoc-post1907788.tpo": 1798671730.5386395
+    "https://tienphong.vn/lo-hong-quan-ly-du-lieu-dai-hoc-post1907788.tpo": 1798671730.5386395,
+    "https://thanhnien.vn/giang-duong-ngay-tai-hien-truong-185261230182420055.htm": 1798672563.9783692,
+    "https://dantri.com.vn/giao-duc/con-lop-6-da-goi-nhau-vo-chong-phu-huynh-keu-cuu-20261230194422990.htm": 1798672563.9783692,
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vQWFTSUEzQ2Q4UGtxaG9xNUZzY2NjVHZvRFNodmhhRk5WXy1tS3h1cDZQNmVZMEYtVk1yX3lLVFVxNjktQUxXeWx5bXZCUQ": 1798672563.9783692,
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFAweFRMTHVJSjVlQmh4c2RkYVhLRDhsbzI2aXJKWW5vRllycjNVTjBNazYwejY0alkxQUxZM1BXdTlxcWJSVUM1ZTNqVk56ZVVScUFnM3Zub0dsQkdaZVRSXzNCLUFaa3pRbXRBTHp0N25kYU0": 1798672563.9783692
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3824,25 +3828,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431452616371047\"",
+      "etag": "W/\"134431461598998342\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c1ee50ffaf98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 22:49:16 GMT",
+      "etag": "\"1a3242feb198dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 23:03:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "359e0f7f39b611b3278764ccf0244433",
+      "etag": "8957f17ec80b8549702fb50847e3b0f1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6e0f35cd96b17c726d4f49e3d4e2f7d7",
+      "etag": "23b2276a23896cc41087b81c6ad65609",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3917,20 +3921,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798666311.5866728,
   "recent_titles": [
-    {
-      "title": "Thí sinh chật vật trước những thay đổi tuyển sinh",
-      "tokens": [
-        "chat",
-        "doi",
-        "sinh",
-        "thay",
-        "thi",
-        "truoc",
-        "tuyen",
-        "vat"
-      ],
-      "ts": 1798499787.4406023
-    },
     {
       "title": "HƯỚNG DẪN THÍ SINH TỐT NGHIỆP THPT QUÁ 3 NĂM TÍNH ĐẾN NĂM THI HSA NĂM 2027",
       "tokens": [
