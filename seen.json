@@ -3520,7 +3520,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9raEpJSUp2TkdJX0tZSTZvaWh3YjhUNHBNbnhjbG40R05IS2I4TExvZUFqUEtxU3FmRjFFaTFMQVZMWWg2UURhSmlrSld1eVZrelJHb2hGeHdGdldJMWttSGFkZEtzMGlVMjVpQmk4VGhFQQ": 1798606902.941495,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE05Y1dWNkt2OWFPSzBodFJHbS1ENEdJdXpDVE5aMldvTW5uekE3RnI1QkQtdDFKMmRLZVFxdkxYcmZwSTBkSmtDU0NBQlhuLTZVU1FqT25vT195VlhOTmVLcjNJUUg3dDV4VXBlNXdpcVdJUQ": 1798606902.941495,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9OZlNlMTBEcGg1bFdEREJLMkYwbXhVek8wNHNjYmVlVnJtdG1IcWk5cWFCMVFidG53NkpsXzY3OGFiQmQyQlpXZ1N0M1JKaXJGdGVzdGNHS1RoQXc0UnhQUUdmR2QtMUw3MmlpSG1nbmV6Zw": 1798606902.941495,
-    "https://giaoducthoidai.vn/trien-khai-dot-cao-diem-ve-xac-thuc-van-bang-chung-chi-tren-ung-dung-vneid-post804638.html": 1798606928.630831
+    "https://giaoducthoidai.vn/trien-khai-dot-cao-diem-ve-xac-thuc-van-bang-chung-chi-tren-ung-dung-vneid-post804638.html": 1798606928.630831,
+    "https://vietnamnet.vn/muc-luong-nganh-ke-toan-co-the-nhan-toi-35-trieu-dong-thang-2589652.html": 1798607764.9141023,
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hOFJ0d2k5NEtSMmtvV19kQkpILUxmU0xndjllcFdFeHZ5ODNlNEtLR1RiS0t5OUNQQjl6VVdMb2NieE16cVpqTGI1TlEyS2plZmRPcGVIRW9wMFktaDAzUEdjWlU1MnQ4MWx4SVV1U1FLME00QXNhLQ": 1798607764.9141023,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZlJEOU9ObElJdUg4WlpTejRwTnB4V3BsSi05Z2xwanQ1NUpKY3NFWE55WXM2TXR3LWFMUzhrelZ3UlN2emZDdl9tOHIyTUNyNnNkV1AzWGJXc0dFbjJqRzNTNDJYUktJSFFjbll4bGFFUQ": 1798607764.9141023
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3542,25 +3545,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430804424549684\"",
+      "etag": "W/\"134430813020643762\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"654e1aee1898dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 04:47:53 GMT",
+      "etag": "\"cc9f8a641898dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 04:44:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e8fcfa025c490c741435153bba61f7c2",
+      "etag": "901858ab64d5355ab54ee041cf27cca6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2872ab4423a6c4fd43a74b83d78072fc",
+      "etag": "903a855c4abe7ccc9640667edb2605a6",
       "modified": "",
       "errors": 0,
       "alerted": false
