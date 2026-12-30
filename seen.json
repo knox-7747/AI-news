@@ -3500,7 +3500,8 @@
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMndKeXBpY2l0NnVsMDVLN2Z6VHk0YWdJX3JuMlpZeHoxRzZLbHRVM0J3ZnJvNThTU2U1TDNRZHpSNnFSLTZCV1A5RFk4NXdsVHh2NVJMU1VzM0ZRTHcyOW1GZlRHTmw0Z0VfbVRZX3pPVkJiOXM3Q1J2MXZ3WjFEQ3BKN1RpM092NmRLVFBHZThYMDd4dHIyay1LcEM5Z3ctcG5EaENjMHNqZkpYTVZtWGRB": 1798603303.4844234,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9mSEg4Vm1jSWxJekVIOHFBSEdEM1J6eDd5Q01pZDVrUWl1LWNjbFFCTzVLNUh2bXczbUhobW9TYzhDaXpNdjVOR2MtR0NGOW5OdDI1dGE0T3lDdXNRYXl0Wm9GdmlGbHU4ZER3SmdNS0g3QQ": 1798603303.4844234,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE53UGViVlJSN1ZpSUhXV19QYThYVHNFTnVlZFZfa29Pd3pzUkRrMFFpcVg5SVJ5Y0dyRF8td2ZwckkxeE95WkVsYmJ1dFJPWU1xbG1zVXNKNVRwM2stZzlQbkJTckI1T0tSWEtocHpqRHdUQQ": 1798603303.4844234,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFAyN2g5VGlZYkRDY1NuZXhYRTBMWG04cTRjaWZ3a3U2TUZjeU9LLUdQY1duLXFEbVQtS3hyTnBQalBDSWY3MVZ2YUtkdExicXJiamFqb2c1Y2dYOTg0WUpaMHlOVzlpQzE1b25HMlNyemFUZw": 1798603303.4844234
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAyN2g5VGlZYkRDY1NuZXhYRTBMWG04cTRjaWZ3a3U2TUZjeU9LLUdQY1duLXFEbVQtS3hyTnBQalBDSWY3MVZ2YUtkdExicXJiamFqb2c1Y2dYOTg0WUpaMHlOVzlpQzE1b25HMlNyemFUZw": 1798603303.4844234,
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFJvY2h4NF90UE5FYUF2d3ltZjY1bWdBS0RfZER2a3gxN3NScHVLWkZ6U2g0eXN4alF2OFV0dmVWRTc4ZVFNSmVCeXNtWk9sVGZvQzRaS0hxalBvWVY5ZmN3eTlsU3B4eGZsUnVaYTVaVzZOMTJIekl3Mks5YVEtUE5HcmpVTkEwRWhkQnhhTy11UVJzdkFva1FZTWtOZlFoQkh2eTJCNGt0TVdkVTczQlhOVGRDMHFNLUY4TF82TzdWQQ": 1798605098.6789262
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3522,25 +3523,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430776848730206\"",
+      "etag": "W/\"134430786346892747\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"c622e8b1098dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 03:47:51 GMT",
+      "etag": "\"f426aebc1498dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 04:17:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "6c049f320d79e62ac81610f6e480c3a7",
+      "etag": "57d024b555d101c5f11cd40fdad5dcb6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d30b5adfdb24b23ea99e81f3adde1f70",
+      "etag": "3d80bbd181f9e5eedbeb56f5edb8e6cf",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3615,42 +3616,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798601515.820587,
   "recent_titles": [
-    {
-      "title": "Những tỉnh, thành nào chọn môn thi thứ 3 là ngoại ngữ vào lớp 10 năm 2027?",
-      "tokens": [
-        "10",
-        "2027",
-        "chon",
-        "lop",
-        "mon",
-        "nao",
-        "ngoai",
-        "ngu",
-        "thanh",
-        "thi",
-        "thu",
-        "tinh"
-      ],
-      "ts": 1798431393.8924868
-    },
-    {
-      "title": "TPHCM yêu cầu siết an toàn thực phẩm tại bếp ăn trường học dịp Tết",
-      "tokens": [
-        "an",
-        "bep",
-        "cau",
-        "dip",
-        "hoc",
-        "pham",
-        "siet",
-        "tet",
-        "toan",
-        "tphcm",
-        "truong",
-        "yeu"
-      ],
-      "ts": 1798431393.8924868
-    },
     {
       "title": "Thi vào lớp 10 ở TPHCM: Thí sinh làm bài chuyên 150 phút",
       "tokens": [
