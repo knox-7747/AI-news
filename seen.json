@@ -3582,7 +3582,14 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBEVTZ0ZWxUTFRMNXlQLVQ0UmNlWEVEcVIwdzRFdEI0b1pMb3J6dlRzZzA5YzhVTkFhckR2ekRYM1VKanhXVzQtTVFwQzhMZGhTSXd1cmUxYV9yLUEzYW5zQ0h1WkJhb1hqUUVXQzFleVNyUQ": 1798621299.390528,
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE43MWJfUldUVXRWYlJSTmVTbnZvOTAxSWpiTzQtY3NzQThUeWdNVlItb3VmY3hmdDNWRVRTSy1rdXVRbDdHcHZDOEFaZEhXVDFXc1NxWEYwN2pULU9rbk1jOWh4bjVSWG0zZThkb1RnRDNJQldjSmVRYg": 1798621299.390528,
     "https://dantri.com.vn/giao-duc/de-thi-hoc-sinh-gioi-quoc-gia-2026-20261230152849135.htm": 1798622167.0359893,
-    "https://tienphong.vn/sap-nhap-truong-cao-dang-kinh-te-ky-thuat-thai-nguyen-vao-dai-hoc-thai-nguyen-post1907700.tpo": 1798622167.0359893
+    "https://tienphong.vn/sap-nhap-truong-cao-dang-kinh-te-ky-thuat-thai-nguyen-vao-dai-hoc-thai-nguyen-post1907700.tpo": 1798622167.0359893,
+    "https://dantri.com.vn/giao-duc/thanh-tich-cua-4-thay-co-o-tphcm-vua-duoc-phong-tang-nha-giao-nhan-dan-20261230155519751.htm": 1798623087.0968087,
+    "https://tienphong.vn/cong-bo-27-nguoi-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-post1907688.tpo": 1798623087.0968087,
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aVkVHMUtyN0hadGhScFNvWDE4eVBjdjFCa2poQ3k5LXNhTjVEdTR0UEtrZEVpOTlhWWhaYmQwQ3p0ZkNVcVVJdQ": 1798623087.0968087,
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aMm5HdExlQ1BnbUpKSkRleFV5VDY1eGhiYU1oUm1oeFlEV1FOSlJ4WHR3eHQ2UkdUYmU1bHhVOTUxUFF3dzNiTk5OZW14Uy10UnVPcTRHWWViUQ": 1798623087.0968087,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9VNmlKQXFUZy1OWTR0clh0MElQX3BFbUdmNDl1LVZyd3UzMUl3QktaTmdwc1h0eDJCMDBGczhTS3ptYlU5U0ZHa2FLSEUwbGNObHFFM0hTV0tqelM2UEFVRUhZaTNRQ2tRRExuakp6WEpfUQ": 1798623087.0968087,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBYdEZpRGFTR0xwRnNqVFBnN21kZTVhSlRSNnZObzNlcGlyb2RUM2dUSmVCXzVqVW43VzlnOFk3Y2VLeXJrSXBqNk42cmFRc3hUWmRyci0ydVNzSlB0SDYxVk00X0ZmSW5JdDFvdWx5S2tvdw": 1798623087.0968087,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5jYWM0cDhUX2IwSDBYbWdBckdkUXUxSmI3YkY5M0pvdmEyT1pWWmdTY0JnWlFvbFNFNDczVzJQZmI3Yk5sV2pCX2JZNlM3N05JNGR4Y1duVHdJMEJPbnFtSm1aSVNKWFp2YWxzWnI3UGFCdw": 1798623087.0968087
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3604,25 +3611,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430957624924083\"",
+      "etag": "W/\"134430966151218969\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8e92d8793a98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 08:48:01 GMT",
+      "etag": "\"36e9931f3e98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 09:14:07 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "585c155140c45e88598690af94d4c017",
+      "etag": "127eeed1414ce21d75ea6f444b8d93a9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b69958669bcb03de01ed85aa43939863",
+      "etag": "b4e249c04206e260c00b0485c23806dd",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3695,7 +3702,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798601515.820587,
+  "last_idle_notify": 1798623115.717393,
   "recent_titles": [
     {
       "title": "Thi lớp 10 TP.HCM: Trường công lập đầu tiên tính tăng chỉ tiêu tuyển sinh",
