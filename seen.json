@@ -3523,7 +3523,9 @@
     "https://giaoducthoidai.vn/trien-khai-dot-cao-diem-ve-xac-thuc-van-bang-chung-chi-tren-ung-dung-vneid-post804638.html": 1798606928.630831,
     "https://vietnamnet.vn/muc-luong-nganh-ke-toan-co-the-nhan-toi-35-trieu-dong-thang-2589652.html": 1798607764.9141023,
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hOFJ0d2k5NEtSMmtvV19kQkpILUxmU0xndjllcFdFeHZ5ODNlNEtLR1RiS0t5OUNQQjl6VVdMb2NieE16cVpqTGI1TlEyS2plZmRPcGVIRW9wMFktaDAzUEdjWlU1MnQ4MWx4SVV1U1FLME00QXNhLQ": 1798607764.9141023,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZlJEOU9ObElJdUg4WlpTejRwTnB4V3BsSi05Z2xwanQ1NUpKY3NFWE55WXM2TXR3LWFMUzhrelZ3UlN2emZDdl9tOHIyTUNyNnNkV1AzWGJXc0dFbjJqRzNTNDJYUktJSFFjbll4bGFFUQ": 1798607764.9141023
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZlJEOU9ObElJdUg4WlpTejRwTnB4V3BsSi05Z2xwanQ1NUpKY3NFWE55WXM2TXR3LWFMUzhrelZ3UlN2emZDdl9tOHIyTUNyNnNkV1AzWGJXc0dFbjJqRzNTNDJYUktJSFFjbll4bGFFUQ": 1798607764.9141023,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9fMThsMVh5WUhwWXg5akRpa0l6aHFxRHpCVm1CbmNSblZ0LUJvMDk5SnF4eVByVlhCc3puZXFCVF9XbEZQRWNybGl3RE9YLUFwNWVqcm9rZE1wbFhPX1BRVENkdm1COWFfSE1qUWFQWklNUQ": 1798608679.3559797,
+    "https://vnexpress.net/loi-giai-mon-toan-thi-hoc-sinh-gioi-quoc-gia-ngay-1-5161672.html": 1798608712.4096792
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3545,25 +3547,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430813020643762\"",
+      "etag": "W/\"134430822524081825\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"cc9f8a641898dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 04:44:02 GMT",
+      "etag": "\"bd5d7461d98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 05:18:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "901858ab64d5355ab54ee041cf27cca6",
+      "etag": "1166d6785076c49e69d95816ced31411",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "903a855c4abe7ccc9640667edb2605a6",
+      "etag": "1193a44443b2819b51b7e8b38ea5215a",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3638,22 +3640,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798601515.820587,
   "recent_titles": [
-    {
-      "title": "Thi vào lớp 10 ở TPHCM: Thí sinh làm bài chuyên 150 phút",
-      "tokens": [
-        "10",
-        "150",
-        "bai",
-        "chuyen",
-        "lam",
-        "lop",
-        "phut",
-        "sinh",
-        "thi",
-        "tphcm"
-      ],
-      "ts": 1798435908.492682
-    },
     {
       "title": "Sở GD&ĐT TPHCM công bố thông tin về Kỳ thi tuyển sinh lớp 10 năm 2027",
       "tokens": [
