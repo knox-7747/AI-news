@@ -3533,7 +3533,9 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlUtZEUxcGlCelRHb2ZoV0VVd19PZmt6RmFjRnB6YnVWUzRTTFEwSWJwTC1wVXRjT3VYNW1idE9nUFNpNUFkSm9lNkdsTGhVbjM1NEY0ZnVtQzZxYnJkTUF1bmszVzRkMjVpMm50MHRIWlVoTldoMXNMTWdMZ2lELV9QR1NZZXExMkUwOElBNk00WjBFZ3JVMU9ZTmtRUHc": 1798610501.5047665,
     "https://giaoducthoidai.vn/6-buoc-xay-dung-va-chuan-hoa-ngan-hang-cau-hoi-thi-v-sat-post804645.html": 1798610527.4373403,
     "https://giaoducthoidai.vn/v-sat-ky-thi-danh-gia-dau-vao-dai-hoc-tren-may-tinh-post804646.html": 1798610527.4373403,
-    "https://vietnamnet.vn/de-thi-va-loi-giai-mon-toan-hoc-sinh-gioi-quoc-gia-nam-2026-2027-2589895.html": 1798610527.4373403
+    "https://vietnamnet.vn/de-thi-va-loi-giai-mon-toan-hoc-sinh-gioi-quoc-gia-nam-2026-2027-2589895.html": 1798610527.4373403,
+    "https://vnexpress.net/de-thi-hoc-sinh-gioi-quoc-gia-nam-2026-5161738.html": 1798610821.495438,
+    "https://tuoitre.vn/tphcm-de-hoc-sinh-vi-pham-giao-thong-gia-tang-keo-dai-hieu-truong-phai-chiu-trach-nhiem-100261230093445077.htm": 1798610854.563884
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3555,14 +3557,14 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430840654363371\"",
+      "etag": "W/\"134430843399870607\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"229662ae1e98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 05:29:03 GMT",
+      "etag": "\"fa483b772198dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 05:48:59 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3573,7 +3575,7 @@
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3be9db256e6abff0d676a30df8058539",
+      "etag": "9c12d56eaaee910335a412feca58992d",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3648,24 +3650,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798601515.820587,
   "recent_titles": [
-    {
-      "title": "Sở GD&ĐT TPHCM công bố thông tin về Kỳ thi tuyển sinh lớp 10 năm 2027",
-      "tokens": [
-        "10",
-        "2027",
-        "bo",
-        "cong",
-        "gddt",
-        "ky",
-        "lop",
-        "sinh",
-        "so",
-        "thi",
-        "tphcm",
-        "tuyen"
-      ],
-      "ts": 1798437769.978968
-    },
     {
       "title": "3 đại học công lập ở TPHCM công bố tuyển sinh 2027, nhiều điểm mới đáng chú ý",
       "tokens": [
@@ -3994,6 +3978,28 @@
         "toan"
       ],
       "ts": 1798610527.4373403
+    },
+    {
+      "title": "TP.HCM: Để học sinh vi phạm giao thông gia tăng, kéo dài, hiệu trưởng phải chịu trách nhiệm",
+      "tokens": [
+        "chiu",
+        "dai",
+        "gia",
+        "giao",
+        "hieu",
+        "hoc",
+        "keo",
+        "nhiem",
+        "phai",
+        "pham",
+        "sinh",
+        "tang",
+        "tphcm",
+        "trach",
+        "truong",
+        "vi"
+      ],
+      "ts": 1798610854.563884
     }
   ]
 }
