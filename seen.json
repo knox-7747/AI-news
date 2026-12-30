@@ -3461,25 +3461,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430659483984481\"",
+      "etag": "W/\"134430669630367394\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ea6a2cc2f497dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 00:28:57 GMT",
+      "etag": "\"91b88462f797dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 00:47:45 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "bcaad1814f88fef59b92b24339c33f06",
+      "etag": "bfe7545b4bad93ace70ab8e08080103c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a714b23c7acbbd0707fa0e58d613ae9d",
+      "etag": "d45010a9d609811db33bb13e00eed6bb",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3517,13 +3517,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3547,34 +3547,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798579924.1395576,
   "recent_titles": [
-    {
-      "title": "Cuộc thi toán quốc tế do một công ty tổ chức, Sở GD-ĐT TP.HCM có 5 yêu cầu",
-      "tokens": [
-        "cau",
-        "chuc",
-        "co",
-        "cong",
-        "cuoc",
-        "gddt",
-        "quoc",
-        "so",
-        "te",
-        "thi",
-        "to",
-        "toan",
-        "tphcm",
-        "ty",
-        "yeu"
-      ],
-      "ts": 1798419737.799921
-    },
     {
       "title": "Hơn 9.400 thí sinh đăng ký thi đánh giá đầu vào đại học trên máy tính V-SAT",
       "tokens": [
