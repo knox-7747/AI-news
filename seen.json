@@ -3525,7 +3525,8 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hOFJ0d2k5NEtSMmtvV19kQkpILUxmU0xndjllcFdFeHZ5ODNlNEtLR1RiS0t5OUNQQjl6VVdMb2NieE16cVpqTGI1TlEyS2plZmRPcGVIRW9wMFktaDAzUEdjWlU1MnQ4MWx4SVV1U1FLME00QXNhLQ": 1798607764.9141023,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZlJEOU9ObElJdUg4WlpTejRwTnB4V3BsSi05Z2xwanQ1NUpKY3NFWE55WXM2TXR3LWFMUzhrelZ3UlN2emZDdl9tOHIyTUNyNnNkV1AzWGJXc0dFbjJqRzNTNDJYUktJSFFjbll4bGFFUQ": 1798607764.9141023,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9fMThsMVh5WUhwWXg5akRpa0l6aHFxRHpCVm1CbmNSblZ0LUJvMDk5SnF4eVByVlhCc3puZXFCVF9XbEZQRWNybGl3RE9YLUFwNWVqcm9rZE1wbFhPX1BRVENkdm1COWFfSE1qUWFQWklNUQ": 1798608679.3559797,
-    "https://vnexpress.net/loi-giai-mon-toan-thi-hoc-sinh-gioi-quoc-gia-ngay-1-5161672.html": 1798608712.4096792
+    "https://vnexpress.net/loi-giai-mon-toan-thi-hoc-sinh-gioi-quoc-gia-ngay-1-5161672.html": 1798608712.4096792,
+    "https://dantri.com.vn/giao-duc/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-20261230112249102.htm": 1798609566.19173
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3547,25 +3548,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430822524081825\"",
+      "etag": "W/\"134430830846599179\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bd5d7461d98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 05:18:58 GMT",
+      "etag": "\"229662ae1e98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 05:29:03 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1166d6785076c49e69d95816ced31411",
+      "etag": "19e57d1ea342374639ee4e31062953ef",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1193a44443b2819b51b7e8b38ea5215a",
+      "etag": "a10f6359b98824077a9a6927ef577d6d",
       "modified": "",
       "errors": 0,
       "alerted": false
