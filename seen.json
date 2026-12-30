@@ -3797,7 +3797,12 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBhV0xDMTN4c0lQakt6RW8tbF9jelJZQ3liajdGQVJkZC1KNHRVWkJQRmJUMGFWM3NaY201TUhlSTJhUGM2Yzd1UEdfbFRkZ0tUbWlZdV9xZFl6Z0lTcUxhYzA4X2libXZRcy05XzNjSHE1Zw": 1798669889.8534682,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE8xM3dhY0FZbXFEWDBJTUdEbEYzaUNhRUtXTUJNTTVGQlZsUTJzdnViZVVnUkJsc1NlT2pYcDRMcG9GSU1PX1ozT0M5VjhpNGpIaW9UWEZsTi1vNXV6OFNhbHRySmUyM1BUYUZRTERCc283UQ": 1798669889.8534682,
     "https://thanhnien.vn/doi-moi-day-hoc-mon-giao-duc-cong-dan-185261230153835572.htm": 1798670756.939143,
-    "https://vietnamnet.vn/hon-40-dai-hoc-tren-ca-nuoc-cong-bo-phuong-an-tuyen-sinh-nam-2027-2590038.html": 1798670793.3017564
+    "https://vietnamnet.vn/hon-40-dai-hoc-tren-ca-nuoc-cong-bo-phuong-an-tuyen-sinh-nam-2027-2590038.html": 1798670793.3017564,
+    "https://thanhnien.vn/dung-chi-lay-giai-thuong-hoc-sinh-gioi-lam-thuoc-do-chat-luong-giao-duc-185261230224003223.htm": 1798671701.800144,
+    "https://vietnamnet.vn/sinh-vien-bi-giang-vien-ngan-vao-lop-vi-mac-quan-short-2590090.html": 1798671701.800144,
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckZvLXZRd0xwaEIzSnU4XzhuTG9QOGh3WXhpNy05UWNPb19selJDS1d6bTM1S09UTzRHRnlGY0UzeDZZUmVvV0JZU2xTbmxXTnZlNFNyVXFlRmZ5UGFUWms1UFdyQklqbkJDa2FTcUc0R0lidDRMVWNKa2w1Rzk2bDNXOVdJRDZieW5pWXhCbTFNZC10MTdnT2xUV1IxYUxtYjEyZTl6N21qekVUZXlOekZ0SQ": 1798671701.800144,
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhzM1FiS3pROEJHVmpCWW5DUjQxVFdzeTE3SWgxcmRzOXFSTVB5NGdkN2paSXhZOTlmUUZDNTlKTWRCUGkyQUxzMl9mS2RjWWhvME9fOUhrQ3JXRWpqVzhIVHBjMDJnUGh5c2NpUXdBUFd0c3FndjRjczRlMXk0MWpGVE55bElRNDRSOGFDSWgwRUNjSnhEZ3BCN0NhWlFScWRvZFhxb2c2a251bUxxbG5lS3k4VDZBMDZFdVpha3lyQjg": 1798671701.800144,
+    "https://tienphong.vn/lo-hong-quan-ly-du-lieu-dai-hoc-post1907788.tpo": 1798671730.5386395
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3819,25 +3824,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431442002740612\"",
+      "etag": "W/\"134431452616371047\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"50689822ab98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 22:14:27 GMT",
+      "etag": "\"c1ee50ffaf98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 22:49:16 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d94c325f6459090ac180ff0dcdc272a0",
+      "etag": "359e0f7f39b611b3278764ccf0244433",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "90d72ed4236d5c36e02d62d693885026",
+      "etag": "6e0f35cd96b17c726d4f49e3d4e2f7d7",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4354,6 +4359,20 @@
         "tuyen"
       ],
       "ts": 1798670793.3017564
+    },
+    {
+      "title": "Lỗ hổng quản lý dữ liệu đại học",
+      "tokens": [
+        "dai",
+        "du",
+        "hoc",
+        "hong",
+        "lieu",
+        "lo",
+        "ly",
+        "quan"
+      ],
+      "ts": 1798671730.5386395
     }
   ]
 }
