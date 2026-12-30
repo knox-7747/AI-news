@@ -3556,7 +3556,13 @@
     "https://ulis.vnu.edu.vn/ra-mat-website-khoa-ngon-ngu-va-van-hoa-nga": 1798616761.4551926,
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Xa0dXOHRUek1BTnlETlJvaTgwR21rcTlJWXdSeWk0VDExbjBRUnBLVVZVUkZJWDNDc3pJTG43SlFHSzdjSklzb1BRY2FNNDNBUlhZN1BrZmYwcVlHZFFj": 1798616761.4551926,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1KTW5xZUR4NzlyamxMSnFWVng0VEdQMjQwdVF3eFNhaDJTTl9qb3N5VVM0a0ZrU0wxVkg3MUY3NXp1V3d5SzRoOU1vdllFeDEwcXJYcEJSRmd5SUs1S3FoRTRmVUdXV0pXNWpnbFpYdXFsdw": 1798616761.4551926,
-    "https://giaoducthoidai.vn/xay-dung-truong-hoc-xa-hoi-chu-nghia-huong-toi-doi-moi-giao-duc-toan-dien-post804647.html": 1798616790.909388
+    "https://giaoducthoidai.vn/xay-dung-truong-hoc-xa-hoi-chu-nghia-huong-toi-doi-moi-giao-duc-toan-dien-post804647.html": 1798616790.909388,
+    "https://tuoitre.vn/bi-quyet-mo-rong-von-tu-tieng-anh-chi-bang-nhung-mui-ten-100261230114641164.htm": 1798617697.6913183,
+    "https://tuoitre.vn/sinh-vien-truong-dh-nguyen-tat-thanh-gianh-quan-quan-sinh-vien-kinh-doanh-so-100261230113434501.htm": 1798617697.6913183,
+    "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-huan-chuong-ho-chi-minh-cho-hoc-vien-quoc-phong-100261230110110754.htm": 1798617697.6913183,
+    "https://thanhnien.vn/sv-duy-tan-gianh-giai-nhat-cuoc-thi-hung-bien-tieng-trung-toan-quoc-2026-18526123014260493.htm": 1798617697.6913183,
+    "https://thanhnien.vn/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-185261230143613465.htm": 1798617697.6913183,
+    "https://vietnamnet.vn/vu-cat-tien-thuong-o-ha-tinh-hang-chuc-giao-vien-da-nhan-du-tien-2589915.html": 1798617697.6913183
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3578,7 +3584,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430902612998142\"",
+      "etag": "W/\"134430912873661840\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3590,13 +3596,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3e2f372a417a198faff0fce773e73389",
+      "etag": "4586987c83cad97182ffda623a6156a6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8806eaec34673c57a796d21530caad60",
+      "etag": "b5fa698a13a63e2c324b771143bbc557",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3640,7 +3646,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
