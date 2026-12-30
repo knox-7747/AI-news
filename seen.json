@@ -3550,7 +3550,13 @@
     "https://dantri.com.vn/giao-duc/cau-hoc-tro-truong-lang-o-da-nang-gianh-huy-chuong-vang-robotics-quoc-te-20261230131855391.htm": 1798614960.2477467,
     "https://giaoducthoidai.vn/tu-chu-truong-nhan-van-den-hien-thuc-hoa-uoc-mo-cho-hoc-sinh-vung-bien-post804640.html": 1798614960.2477467,
     "https://ulis.vnu.edu.vn/tap-chi-nghien-cuu-nuoc-ngoai-so-6-2026": 1798615887.1933784,
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QX1BGeHBoRG5pWlBLZ1B2TUFQODlzaHhFbmRvZlc5TGF4c1FySFpTUjBZb1BIcEdHUzd6UV90Y2FDVUhCck1JLUhBcW82SHRZOTdmT0U0dzFOVFU": 1798615887.1933784
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QX1BGeHBoRG5pWlBLZ1B2TUFQODlzaHhFbmRvZlc5TGF4c1FySFpTUjBZb1BIcEdHUzd6UV90Y2FDVUhCck1JLUhBcW82SHRZOTdmT0U0dzFOVFU": 1798615887.1933784,
+    "https://vietnamnet.vn/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-2589911.html": 1798616761.4551926,
+    "https://giaoducthoidai.vn/27-nha-giao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-post804658.html": 1798616761.4551926,
+    "https://ulis.vnu.edu.vn/ra-mat-website-khoa-ngon-ngu-va-van-hoa-nga": 1798616761.4551926,
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Xa0dXOHRUek1BTnlETlJvaTgwR21rcTlJWXdSeWk0VDExbjBRUnBLVVZVUkZJWDNDc3pJTG43SlFHSzdjSklzb1BRY2FNNDNBUlhZN1BrZmYwcVlHZFFj": 1798616761.4551926,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1KTW5xZUR4NzlyamxMSnFWVng0VEdQMjQwdVF3eFNhaDJTTl9qb3N5VVM0a0ZrU0wxVkg3MUY3NXp1V3d5SzRoOU1vdllFeDEwcXJYcEJSRmd5SUs1S3FoRTRmVUdXV0pXNWpnbFpYdXFsdw": 1798616761.4551926,
+    "https://giaoducthoidai.vn/xay-dung-truong-hoc-xa-hoi-chu-nghia-huong-toi-doi-moi-giao-duc-toan-dien-post804647.html": 1798616790.909388
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3572,25 +3578,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430894078820969\"",
+      "etag": "W/\"134430902612998142\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8156b85a2d98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 07:14:05 GMT",
+      "etag": "\"f84521fe2f98dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 07:32:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f70403e6052f622439c5dcb9a8ec4025",
+      "etag": "3e2f372a417a198faff0fce773e73389",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1d860ede8a8b79279b32f7388969ef9e",
+      "etag": "8806eaec34673c57a796d21530caad60",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3602,8 +3608,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"b30c776578f24d5dff04e62be55ceb90-gzip\"",
-      "modified": "Wed, 30 Dec 2026 07:27:23 GMT",
+      "etag": "\"747992afb3a85771845f88b23babc983-gzip\"",
+      "modified": "Wed, 30 Dec 2026 07:42:28 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3634,7 +3640,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 2,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3665,23 +3671,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798601515.820587,
   "recent_titles": [
-    {
-      "title": "3 đại học công lập ở TPHCM công bố tuyển sinh 2027, nhiều điểm mới đáng chú ý",
-      "tokens": [
-        "2027",
-        "bo",
-        "chu",
-        "cong",
-        "dai",
-        "diem",
-        "hoc",
-        "lap",
-        "sinh",
-        "tphcm",
-        "tuyen"
-      ],
-      "ts": 1798443112.5844567
-    },
     {
       "title": "Thi lớp 10 TP.HCM: Trường công lập đầu tiên tính tăng chỉ tiêu tuyển sinh",
       "tokens": [
@@ -4031,6 +4020,27 @@
         "yeu"
       ],
       "ts": 1798612326.7855957
+    },
+    {
+      "title": "Xây dựng trường học xã hội chủ nghĩa, hướng tới đổi mới giáo dục toàn diện",
+      "tokens": [
+        "chu",
+        "dien",
+        "doi",
+        "duc",
+        "dung",
+        "giao",
+        "hoc",
+        "hoi",
+        "huong",
+        "nghia",
+        "toan",
+        "toi",
+        "truong",
+        "xa",
+        "xay"
+      ],
+      "ts": 1798616790.909388
     }
   ]
 }
