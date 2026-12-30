@@ -3730,7 +3730,11 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWk1qSWlDS1dkcm1JMUY4NTBEOTRrQVlKT2pvaTl0QlJ1eXZMZldMT2QxRkltd0Rud2NYNXJYOEJNZndPcnA3WVdsR1VwWXJlT3BjRDhMMUZ2azRRMTc1dU9RcUg0a3ZDeENDUFdfb3ZFM09MYThZb0gtQ0FVaHEtQjU5aUVwXzJHZW85bXdqc0FaR2VaWFRJeGJVb1JaRGpOXzhVcVBpWkw": 1798650962.4383073,
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmhhR1JsRDJhTXBwampyaXM1MjRuMFVic0QwUVA2S0VXRVgzakdXSVRzRjFUby1jalhyd1pHY3Q5VGdVVGl6RERCNFFPcXpvSTlDbkVHQkptRE9Yb1c3a056UHBYZHNkMUE2R1oyUk55WTVYdDQyWG84NUU5R0x4eGliOWZDYnJWdTRQczhSSktVaC1TVFAyd3g0bGlwbHlCS0VsNnBucGFCOXJBY3RtVnNB": 1798650962.4383073,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFA5dzBXajRLTHJEb2poa0VIbFdkMGxQdXdvd0hnRVM0ZW81NVNpOTl5MFZ2cVBocVVsYVkxcFJTclRCeUZvanRYTnlfMmh3RlpVTEIzcFRBV1YtZVNXOXZ4V0gzSmJkbWczcVBIZWFxdE1OQQ": 1798650962.4383073,
-    "https://vnexpress.net/phuong-thuc-tuyen-sinh-xet-diem-sat-va-ielts-cua-dai-hoc-ngoai-thuong-2027-chi-tiet-5162003.html": 1798650990.5055413
+    "https://vnexpress.net/phuong-thuc-tuyen-sinh-xet-diem-sat-va-ielts-cua-dai-hoc-ngoai-thuong-2027-chi-tiet-5162003.html": 1798650990.5055413,
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWFjVko5Q1VJX200OVljMFNBUmNFVjlEUTZGU0xEOUU1OG5KV0xqdW9rS1RBLWNXXzJEUzVfdEt2VzJUNlVrQ1J2aDZmLUZaczh3bTNzN2M2M19ua1pzQUtnYkhVNkF1R3dzSlVTc1hKdjgyR1Z6Z2plekd2c2tVWEd3Q0dSMmQzc3l6R21OeFNSalZfQ0dlOGN2d1BQWTNtQ0lRaU9mYzIza1lJX1gzQmxieTR4VENmY1E": 1798652763.202803,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcjZIQjc4U3J0WWZ2TkRtelhiWGFjNEE0c1Niay1JNmtOQmZ5TGtEZVZlOGI3Y2JmMnRqUFpKM3ViTWJqVDIydkZjWEF2OFZGN3NkQTVBUk5IR3otRVJXbU5XNFhpV3E4Z2lkc1NJeXBDdw": 1798652763.202803,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5MMWtYVWNYTWhRSVMyaG8yaXctZnYtUFI4MENMRk9SNXVUM0Y1Unh6bDY0Z2E3OWpqNDE5Mk5SS3ZXWVN3OXRQcUltME9VRXViZDd2OU9DU1JabE84TEdPbEFDT0ZPQ2JWcEk0aVdWVlNCZw": 1798652763.202803,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5EZmpZb2hHYnRHMFRUUms3NURaQkxWVXBLMHREeXJVQzNGamtaSVExVDR4YWREQVBFQlpBcGpxTDRPVUk4WTA0TFZXREJRX3RfRUtBSlN6OUNiemVwTmpkWDUwc1haUGVlVnNsQy1odGhfQQ": 1798652763.202803
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3752,25 +3756,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431254516029021\"",
+      "etag": "W/\"134431263077116370\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"b8bfb358198dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 17:14:19 GMT",
+      "etag": "\"3269bfb8398dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 17:34:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "bf19e7e49c07f4e80a8a0376abb4010a",
+      "etag": "7689d11b00cf7f6cf47fa8eb5b999ea8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f580804741e393132b9ce543a0cf1319",
+      "etag": "7e784be885d088ac739520aeaceb85d0",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3808,7 +3812,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -3838,7 +3842,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
