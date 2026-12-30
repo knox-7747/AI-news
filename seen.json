@@ -3591,7 +3591,15 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBYdEZpRGFTR0xwRnNqVFBnN21kZTVhSlRSNnZObzNlcGlyb2RUM2dUSmVCXzVqVW43VzlnOFk3Y2VLeXJrSXBqNk42cmFRc3hUWmRyci0ydVNzSlB0SDYxVk00X0ZmSW5JdDFvdWx5S2tvdw": 1798623087.0968087,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5jYWM0cDhUX2IwSDBYbWdBckdkUXUxSmI3YkY5M0pvdmEyT1pWWmdTY0JnWlFvbFNFNDczVzJQZmI3Yk5sV2pCX2JZNlM3N05JNGR4Y1duVHdJMEJPbnFtSm1aSVNKWFp2YWxzWnI3UGFCdw": 1798623087.0968087,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBtTkFieF9DWk05aHk5cEpQTm00TUxTSEU4eVFMVGNidHZJY0dBNlRxcm43OEFPZkZUMkppdkFJWnM5NWYtbVVCLVVibV9kbmtUbzVWZ3ItaG5DeWpSY2Nnb1Q2MU1DdXVMVUtBR3hOcW41Zw": 1798623964.9063907,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBDSElkYUV0bUU1ajY1YnBBX0Fqa3N5LWZYNTdYcVo0WkpQT1ZpcVRQTFZ5WkhjUzRVcnVtdVVvVFJiblU1RW1GcHE4N3lkVWhQa1hhMV8yNlBZeW9qQkxwUE1uNG1rYjloZXloc3lkdzludw": 1798623964.9063907
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBDSElkYUV0bUU1ajY1YnBBX0Fqa3N5LWZYNTdYcVo0WkpQT1ZpcVRQTFZ5WkhjUzRVcnVtdVVvVFJiblU1RW1GcHE4N3lkVWhQa1hhMV8yNlBZeW9qQkxwUE1uNG1rYjloZXloc3lkdzludw": 1798623964.9063907,
+    "https://tuoitre.vn/khi-nao-sinh-vien-nen-thuyet-trinh-trong-gio-hoc-mon-hoc-100261230140848199.htm": 1798624900.6287668,
+    "https://tuoitre.vn/27-nha-giao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-tphcm-co-4-nguoi-100261230144414219.htm": 1798624900.6287668,
+    "https://vietnamnet.vn/hoc-robotics-gan-2-thang-hoc-sinh-truong-lang-da-nang-gianh-hc-vang-quoc-te-2589929.html": 1798624900.6287668,
+    "https://vietnamnet.vn/vuon-tween-vtv3-ke-chuyen-nhung-ngoi-truong-hanh-phuc-2589986.html": 1798624900.6287668,
+    "https://dantri.com.vn/giao-duc/tang-le-phi-thi-ietls-tu-112027-20261230161959862.htm": 1798624900.6287668,
+    "https://tienphong.vn/cong-bo-27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-post1907688.tpo": 1798624900.6287668,
+    "https://ulis.vnu.edu.vn/hoi-nghi-lan-thu-23-ban-chap-hanh-dang-bo-truong-khoa-xx-nhiem-ky-2025-2030-va-hoi-nghi-giao-ban-cong-tac-quy-iv-2026": 1798624900.6287668,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5DMGV0UmVLbE5iZXJSd3V0REVNNzVQYklDZGhMVHFCM3I0Rm45QVVMSlhBeHNFY1RBQTUzeHc5dy1rQ0M3SVRIU3M1eFhLdjhjelBOLWplemZfTkZPMjNsdHVsVVVKSWN3X3hzUFZiOG5rQQ": 1798624900.6287668
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3613,25 +3621,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134430975017919346\"",
+      "etag": "W/\"134430984323693374\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"4fe536ab3e98dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 09:18:01 GMT",
+      "etag": "\"cfe7ad04398dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 09:49:03 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "6e21d651c429f1602fdf77cf15c90374",
+      "etag": "018608df6a3d453ffb41a8c4cef51d6f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c223d6ff6cc5c596d02b9b6d673a5c7a",
+      "etag": "c73a0e3d232a95d4dac93eff555851f5",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3643,8 +3651,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"747992afb3a85771845f88b23babc983-gzip\"",
-      "modified": "Wed, 30 Dec 2026 07:42:28 GMT",
+      "etag": "\"1de79a576188b33b6200a925e91fe961-gzip\"",
+      "modified": "Wed, 30 Dec 2026 09:57:41 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3675,7 +3683,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
