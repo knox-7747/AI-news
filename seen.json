@@ -3896,7 +3896,11 @@
     "https://dantri.com.vn/giao-duc/nhung-truong-thpt-co-diem-chuan-vao-lop-10-cao-nhat-tphcm-nam-2026-20261230201637690.htm": 1798695114.984585,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wVjUzUE9TU1ZRZWZTZGpCX3hqdmVCWVVSZTBaazQzZC1EY2NVUXM1RDEtVWxfZ1J0MzM2T3VOR0FmQU03MmY0a2pkOTFrTElnSnI0OUpraktlamo3bEU3eVhEcVFUNWotTDI2WWZyd0RFR3pBamc": 1798695962.2889285,
     "https://giaoducthoidai.vn/truong-dai-hoc-lam-nghiep-tuyen-4860-chi-tieu-nam-2027-post804757.html": 1798695998.828317,
-    "https://vnexpress.net/to-hop-phuong-thuc-xet-tuyen-hoc-vien-canh-sat-nhan-dan-nam-2027-cap-nhat-nhat-5162269.html": 1798695998.828317
+    "https://vnexpress.net/to-hop-phuong-thuc-xet-tuyen-hoc-vien-canh-sat-nhan-dan-nam-2027-cap-nhat-nhat-5162269.html": 1798695998.828317,
+    "https://tuoitre.vn/truong-dai-hoc-cong-nghe-thong-tin-tphcm-bo-diem-hoc-ba-trong-xet-tuyen-nam-2027-100261231110723294.htm": 1798696921.7147667,
+    "https://dantri.com.vn/giao-duc/it-nhat-200000-giao-vien-phai-dao-tao-de-dap-ung-day-tieng-anh-20261231121547405.htm": 1798696921.7147667,
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGdmMFVpc3Rna0Q1VVp6bGtxdktmTFpJQVU3ZlZPNzFfRnJXTHBTc3JwaVQyc3V0N25fYU56OTJKX3QxTVhsa2VyQ09Td0pSaTdaeGxOd3VnRHNxcWJTNkp5VWdGc1phelZOajJTS3EwU2EtNjlRNUtqNTJXSXpGNmRjc3U4aWZXMDltWWdYYkYwTlB3NHI1bkRQU0hxXzVIeC1wcw": 1798696921.7147667,
+    "https://tuoitre.vn/bang-quy-doi-ielts-cua-cac-truong-dai-hoc-cung-60-noi-tinh-825-diem-noi-cho-10-diem-100261231103248101.htm": 1798696943.8497052
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3918,25 +3922,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431695018082972\"",
+      "etag": "W/\"134431705104711078\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"89112d69e698dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 05:18:46 GMT",
+      "etag": "\"bcd6de3ea98dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 05:44:34 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3e42b0b362745f504a608a452c46136f",
+      "etag": "ceb728a5deb870457490fbefb57170b5",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4d86a9a9acf248b7d1b6ee403691ec4b",
+      "etag": "0259bf6a0461b8093e32cc9b90f9346b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4011,27 +4015,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798687920.5294316,
   "recent_titles": [
-    {
-      "title": "Đại học Y Hà Nội lần đầu xét tuyển kết hợp SAT với điểm thi tốt nghiệp THPT",
-      "tokens": [
-        "dai",
-        "dau",
-        "diem",
-        "hanoi",
-        "hoc",
-        "hop",
-        "ket",
-        "lan",
-        "nghiep",
-        "sat",
-        "thi",
-        "thpt",
-        "tot",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798524127.9753463
-    },
     {
       "title": "Trường đại học Y Hà Nội dự kiến mở rộng xét tuyển SAT tất cả các ngành năm 2027",
       "tokens": [
@@ -4535,6 +4518,25 @@
         "xet"
       ],
       "ts": 1798695998.828317
+    },
+    {
+      "title": "Bảng quy đổi IELTS của các trường đại học: Cùng 6.0, nơi tính 8,25 điểm, nơi cho 10 điểm",
+      "tokens": [
+        "10",
+        "25",
+        "bang",
+        "cung",
+        "dai",
+        "diem",
+        "doi",
+        "hoc",
+        "ielts",
+        "noi",
+        "quy",
+        "tinh",
+        "truong"
+      ],
+      "ts": 1798696943.8497052
     }
   ]
 }
