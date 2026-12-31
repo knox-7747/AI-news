@@ -4107,13 +4107,16 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WQW9sNUxHREZUbUV6c1J2RmxVWTlKeHpsZTZZdjFEVjRDZUZXUE16VnplN1JOaU40WmxtYzYybGQ0NHhtNVFSRUNHS2phVDAtQWJFVUtOTktDTW5FaDlhVGdaY2tkSk95X2lXS2E5ZE8": 1798739158.4087467,
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtc3dxcFJka3lxYllSWnNQbXdEeEtiaDR4QjhPSU91MFpmTEctZk1hemhwbzl4R1VRalJxcWl0SF8xLTFVSmJWWmhsTjcxNnF2cURHR3hxWWQ2LXNrTFc4dHRRYWw": 1798739158.4087467,
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5idTEyS1FwT1NOMFN0X1pMeEFIUDRVU0UwcnBhc01tUWxKZ3pOX295TkJ2M0pJeV9CUmt3U1dmT3FMM1FIR0hEa3VxRkgxZGpESnhSYVJHM2tQUy1WQ1VKTHFjQQ": 1798739158.4087467,
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNakpiWDNwUkJkVG1MbUF3TXNVeTFOSGRSOEgtYklyeGxab3hGUWM2aWxidDI2LS1EWmswUGwxUnVCRDdZUnFRMkRZV01kaWp3YmJHV3RfQlU5R05wM3d0S21TZVdEQQ": 1798739158.4087467
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNakpiWDNwUkJkVG1MbUF3TXNVeTFOSGRSOEgtYklyeGxab3hGUWM2aWxidDI2LS1EWmswUGwxUnVCRDdZUnFRMkRZV01kaWp3YmJHV3RfQlU5R05wM3d0S21TZVdEQQ": 1798739158.4087467,
+    "https://vnexpress.net/20-loi-chuc-mung-nam-moi-ngoai-happy-new-year-5161315.html": 1798740096.8444798,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1mZXFENzc2ZGlNQS1LY2oxQUZsQnktY2JMUTRMeGVlaWpvUEM4OFU5U29aclV0NUQ1MExhVFlBYjE0OTNGNFBWbjBHUzQyQTB2eDJVdUk1MTRKZGcxZ0U3c3QxTThidTZTSWluUmlncWlFdw": 1798740096.8444798,
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xLVZ3cVRkY1FkY251bFl6X19hR0lfcHFNZzhrbTlmUGhJY0ozTW40bXNJOFBDX2lvQjBITzNOWkVMR2llNndTdDF2R0hCbjlUamJKeFU3bHhPSzNHX0tyMktPbzdkaXJzbUhIYlNYbw": 1798740096.8444798
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4129,25 +4132,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432126970978832\"",
+      "etag": "W/\"134432137012058377\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e3a7ff1a4b99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 17:19:34 GMT",
+      "etag": "\"87a33e9e4e99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 17:44:43 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e5a13d1e4d8f9bd4c00bf2d1ed648fbd",
+      "etag": "d29eea9f73d14e9473e6ddfc743ff2d7",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "193ff1b13b70771739799883295c1dae",
+      "etag": "9318ace38bfcf8ee3aed258229d26535",
       "modified": "",
       "errors": 0,
       "alerted": false
