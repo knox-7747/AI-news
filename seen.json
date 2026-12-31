@@ -4059,7 +4059,8 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRXlhUHlBZjk2X1JiWU9LZUpjTjdWdjJHZGEwdVpKTHdsNG9vMVBLTEVmcldlTTI3V3U4RHZQb0dMRU5ySHIwZThhTkRWWVQ5Vm5BTzdpWlN3ZFAyQnEyVVJsZUdQZk1ZQTU5R0lZZmtzMmlDMWc": 1798722119.2834427,
     "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html": 1798722143.883485,
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RMG5LTTNlTGt5U2wzMmlVckpKNVotM3F1X3BJMmJBR1NfN2d6R2ZMRGMxeklKelhZWC1lYTljMGRmUUVNeF92XzU5cU5UTkE": 1798723902.7367013,
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFBYUTluRlpzTTNpOC1TUDZDN0Fqa21HMFlrbE9qaUNMWHNNVHJtaHZpSy1IbHo5ZzhwUFJTZ2VqV3FybENWNGFMeTQ4cTVBTjYyQVpfc1ltRkVzdmd2NXNTWmZuM2VGUGJnTnVVYnlIZUVEcTNXR2RVeHlBVVFvSXRLSnYtMlZkblZ5N3c3Z1NjZ3hSTkE": 1798723902.7367013
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFBYUTluRlpzTTNpOC1TUDZDN0Fqa21HMFlrbE9qaUNMWHNNVHJtaHZpSy1IbHo5ZzhwUFJTZ2VqV3FybENWNGFMeTQ4cTVBTjYyQVpfc1ltRkVzdmd2NXNTWmZuM2VGUGJnTnVVYnlIZUVEcTNXR2RVeHlBVVFvSXRLSnYtMlZkblZ5N3c3Z1NjZ3hSTkE": 1798723902.7367013,
+    "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html": 1798724764.2382357
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4081,25 +4082,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431974180807083\"",
+      "etag": "W/\"134431983081045301\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"edf29812999dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 13:19:03 GMT",
+      "etag": "\"6c7442fc2a99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 13:29:39 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "0151a904d81499284cee30a2d27451b8",
+      "etag": "7719e467655cd508fed1e69274ce3817",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "97bef14cef27104895e318c3f0baf546",
+      "etag": "12cbd409ff78802fc49d535cfa7cf348",
       "modified": "",
       "errors": 0,
       "alerted": false
