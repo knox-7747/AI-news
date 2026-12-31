@@ -3903,7 +3903,14 @@
     "https://tuoitre.vn/bang-quy-doi-ielts-cua-cac-truong-dai-hoc-cung-60-noi-tinh-825-diem-noi-cho-10-diem-100261231103248101.htm": 1798696943.8497052,
     "https://tuoitre.vn/khi-nguoi-tre-song-ao-quen-suc-khoe-100261231120200952.htm": 1798697781.407062,
     "https://tuoitre.vn/hoc-sinh-nao-duoc-tuyen-vao-truong-van-hoa-cong-an-nhan-dan-x-o-quang-tri-100261231111126216.htm": 1798697781.407062,
-    "https://tuoitre.vn/nhung-truong-cong-an-dau-tien-cong-bo-phuong-thuc-tuyen-sinh-2027-100261231125245407.htm": 1798697781.407062
+    "https://tuoitre.vn/nhung-truong-cong-an-dau-tien-cong-bo-phuong-thuc-tuyen-sinh-2027-100261231125245407.htm": 1798697781.407062,
+    "https://vnexpress.net/loi-giai-de-toan-thi-hoc-sinh-gioi-quoc-gia-ngay-2-5162164.html": 1798698687.890626,
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vcEd3ZDFsZzRBdjFZM2paODUxODVkNWNNS2pNSkFqMTJyWG52eWhWeTFPYWRBQ2p5amx1YnU0MDkwSjlHNEF0SFRNSFNyeWM": 1798698687.890626,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ud19tWUFkZHV4V2w5eXpUUlFYZWtVVXpobzM2VUNzSG1qRHFZdF82aElZQTFQUVZSRkRDSGlZYWR2OTQ1XzVxOGFVVnp5UXprQ2Jncy1jWHlRWWdYNDdFWVgwOEZfSEhfbXE4UWcxOHNZcWMxQmc": 1798698687.890626,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQzd6c2JxbDhkdU5xcXI5NHFkUUtrcHJpLXJ1dEpkZDM2MzA4blMzOGh3QXBndk5sUk9KendwaW84dlRmNXE5VVB5cjdDNVpzVWFKcXVfT0pQQUZQVW1OOWdGTDVQTnBVZmNGTk1iUWtBS0Izdnc": 1798698687.890626,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwdGwxaERzeEQzcG5ldTJYTWpQVVFLUFNDNlh2cjdyYVNNajJMYm9OUW1mWmdiR3Z4OG4xVjRaZ3h6SGxQOTc1WGQ1YVZrN3VFVnFnR215ZU5SVEstZ0Y5SkxmR2tMUFg5eC1halB3M3FSQTZfalE": 1798698687.890626,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE4xcng0bHhZckhBNnVuM1RYMmRqbDNVbS1TWS1zWVFMbHVCQThvMFBER1dnSXhLZXFKcW4zVUg2RDJvSlZQWHlZUmFYOUFWT0NLUENqTmdFUlJfZkNKRk1zVGMwOGM2X3E3T3IwV3Bibk5zQQ": 1798698687.890626,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5hN05fWVpCLTdZNmVuYkd5NmEwbXBfWlp4bTF2VlJSdDYyaWhIYTZvQlJQY09oaVI2ZU1QR2N5azdtc01jeUxUY0ZCS0hGSFQ1NjFrWFllSEdEWFhLTjR2eGU3YWNGdHBxWWNCSzdrVjdhQQ": 1798698687.890626
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3925,7 +3932,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431713190254484\"",
+      "etag": "W/\"134431722308323068\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3937,13 +3944,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a98b793b004bbf9fab09bb79d28be01b",
+      "etag": "e65f090cf4104acc4a93fe7bbf11d006",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "01c99b461ea4bf84634478236d9bc973",
+      "etag": "311557f500f79a4d2225fa0a4e5da6a1",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3963,7 +3970,7 @@
     "https://neu.edu.vn/feed/": {
       "etag": "\"f7d4f78ad8a1d62671cc67b2dd742333\"",
       "modified": "Thu, 31 Dec 2026 03:21:07 GMT",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://ptit.edu.vn/feed/": {
@@ -3981,13 +3988,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4011,34 +4018,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798687920.5294316,
   "recent_titles": [
-    {
-      "title": "Trường đại học Y Hà Nội dự kiến mở rộng xét tuyển SAT tất cả các ngành năm 2027",
-      "tokens": [
-        "2027",
-        "ca",
-        "dai",
-        "du",
-        "hanoi",
-        "hoc",
-        "kien",
-        "mo",
-        "nganh",
-        "rong",
-        "sat",
-        "tat",
-        "truong",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798525914.473313
-    },
     {
       "title": "Đại học Kinh tế TPHCM sử dụng đánh giá năng lực làm phương thức độc lập",
       "tokens": [
