@@ -3893,7 +3893,10 @@
     "https://giaoducthoidai.vn/truong-dh-y-khoa-pham-ngoc-thach-lan-dau-xet-tuyen-mon-tieng-trung-nam-2027-post804752.html": 1798695086.4155154,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YaHVvU3VJT0RqY09GNXlHb2RYQldMSk11SDVpTENoZGtMOWRYeTMwekROUlk4UjR1UTZ5VUhEempuNXQ1U3VJcFNqR1AtR2dIelhDM1BkdElCZlNESVRxY3F6d042VlBwZGNncmI1dnFGOFVwNGc": 1798695086.4155154,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M2ptYl9YSjIyM1NHYmFfRDZEdzYyMUkxaVNXOGloTVkyTFZRc0syYmlWX2R0bzdRV1ZCSDVuaGZ1ZVVKSGtuWmJfcjVHZ2RMVjF5aHhrTWRqSDNsbGFkdXU2VkxmelZ1ZXFCOThMQ254c25EcFE": 1798695086.4155154,
-    "https://dantri.com.vn/giao-duc/nhung-truong-thpt-co-diem-chuan-vao-lop-10-cao-nhat-tphcm-nam-2026-20261230201637690.htm": 1798695114.984585
+    "https://dantri.com.vn/giao-duc/nhung-truong-thpt-co-diem-chuan-vao-lop-10-cao-nhat-tphcm-nam-2026-20261230201637690.htm": 1798695114.984585,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wVjUzUE9TU1ZRZWZTZGpCX3hqdmVCWVVSZTBaazQzZC1EY2NVUXM1RDEtVWxfZ1J0MzM2T3VOR0FmQU03MmY0a2pkOTFrTElnSnI0OUpraktlamo3bEU3eVhEcVFUNWotTDI2WWZyd0RFR3pBamc": 1798695962.2889285,
+    "https://giaoducthoidai.vn/truong-dai-hoc-lam-nghiep-tuyen-4860-chi-tieu-nam-2027-post804757.html": 1798695998.828317,
+    "https://vnexpress.net/to-hop-phuong-thuc-xet-tuyen-hoc-vien-canh-sat-nhan-dan-nam-2027-cap-nhat-nhat-5162269.html": 1798695998.828317
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3915,25 +3918,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431686731901818\"",
+      "etag": "W/\"134431695018082972\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3b1cb0d2e598dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 05:14:34 GMT",
+      "etag": "\"89112d69e698dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 05:18:46 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e951ec330f651cc74ab030069bbee3df",
+      "etag": "3e42b0b362745f504a608a452c46136f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5cf2b9798415c3c9fd72de2babb2b4f0",
+      "etag": "4d86a9a9acf248b7d1b6ee403691ec4b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3977,7 +3980,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4008,60 +4011,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798687920.5294316,
   "recent_titles": [
-    {
-      "title": "Nhiều ngành tuyển sinh 2027 của HUNRE thuộc danh mục ngành trọng điểm quốc gia",
-      "tokens": [
-        "2027",
-        "danh",
-        "diem",
-        "gia",
-        "hunre",
-        "muc",
-        "nganh",
-        "quoc",
-        "sinh",
-        "thuoc",
-        "tuyen"
-      ],
-      "ts": 1798523192.8690176
-    },
-    {
-      "title": "Trường Đại học CMC công bố phương án tuyển sinh, quỹ học bổng 68 tỷ đồng",
-      "tokens": [
-        "68",
-        "an",
-        "bo",
-        "bong",
-        "cmc",
-        "cong",
-        "dai",
-        "dong",
-        "hoc",
-        "phuong",
-        "quy",
-        "sinh",
-        "truong",
-        "tuyen",
-        "ty"
-      ],
-      "ts": 1798523192.8690176
-    },
-    {
-      "title": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
-      "tokens": [
-        "chi",
-        "dai",
-        "hanoi",
-        "hoc",
-        "phuong",
-        "tang",
-        "them",
-        "tieu",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798523192.8690176
-    },
     {
       "title": "Đại học Y Hà Nội lần đầu xét tuyển kết hợp SAT với điểm thi tốt nghiệp THPT",
       "tokens": [
@@ -4553,6 +4502,39 @@
         "truong"
       ],
       "ts": 1798695114.984585
+    },
+    {
+      "title": "Trường Đại học Lâm nghiệp tuyển 4.860 chỉ tiêu năm 2027",
+      "tokens": [
+        "2027",
+        "860",
+        "chi",
+        "dai",
+        "hoc",
+        "lam",
+        "nghiep",
+        "tieu",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798695998.828317
+    },
+    {
+      "title": "Trường công an đầu tiên công bố tổ hợp xét tuyển năm 2027",
+      "tokens": [
+        "2027",
+        "an",
+        "bo",
+        "cong",
+        "dau",
+        "hop",
+        "tien",
+        "to",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798695998.828317
     }
   ]
 }
