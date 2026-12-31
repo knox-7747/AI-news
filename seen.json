@@ -3850,7 +3850,12 @@
     "https://hcmus.edu.vn/gs-ts-chau-van-tao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan": 1798686107.774138,
     "https://vietnamnet.vn/truong-thpt-ha-noi-dau-an-gan-30-nam-doi-moi-giao-duc-2590168.html": 1798686963.456261,
     "https://neu.edu.vn/hoi-nghi-doi-thoai-giua-lanh-dao-dai-hoc-kinh-te-quoc-dan-voi-sinh-vien-nam-2026": 1798686963.456261,
-    "https://vnexpress.net/chi-tieu-hoc-phi-truong-dai-hoc-cong-nghe-uet-nam-2027-chi-tiet-nhat-5162124.html": 1798686992.8957822
+    "https://vnexpress.net/chi-tieu-hoc-phi-truong-dai-hoc-cong-nghe-uet-nam-2027-chi-tiet-nhat-5162124.html": 1798686992.8957822,
+    "https://thanhnien.vn/nhung-cau-hoi-chua-viet-trong-giao-trinh-truyen-thong-185261230202923601.htm": 1798687894.1861122,
+    "https://tienphong.vn/truong-song-ngu-lac-hong-15-nam-giup-moi-hoc-sinh-toa-sang-theo-cach-rieng-post1907895.tpo": 1798687894.1861122,
+    "https://giaoducthoidai.vn/truong-dai-hoc-top-dau-khong-cong-diem-ielts-trong-tuyen-sinh-nam-2027-post804740.html": 1798687894.1861122,
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0c1hETHBQMHRKRGNJc0tzZzZnLU5yLThXelhiaDRIVU9JRjZTVUZTVU9xR1VaSTlnZUoycWZPWnpKR25wVFlhWVN3cm9fTXpFTlpWOUFmYU4zZlk": 1798687894.1861122,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9pdlc1VVdNZERoN2RDNy1hbHhXOEdfZF9mamRXTHlydVFidEdaQWd1QXh4U1h4ZkE2MmxWay13SFlLOHU5VlJhVnliQmhqWmY1SHFjSjc3MzNPMk5McEptdDB3SDk1ZDBxb3hqU1I5V1Jvdw": 1798687894.1861122
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3872,25 +3877,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431604912126772\"",
+      "etag": "W/\"134431614460093955\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"5758a371d198dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 02:48:41 GMT",
+      "etag": "\"3bb836a3d598dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 03:18:42 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f323ac74216fc73dc8950b036685c55a",
+      "etag": "9e293c4d662a354b7ec2c5c970664bc2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "e292a2b4f89177eca2933a53164f56ee",
+      "etag": "32c2ed70416945e23901e09d531d5c1f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3908,8 +3913,8 @@
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"2dea1aacd032f8a9c1c1e605ddea42b1\"",
-      "modified": "Thu, 31 Dec 2026 03:15:45 GMT",
+      "etag": "\"f7d4f78ad8a1d62671cc67b2dd742333\"",
+      "modified": "Thu, 31 Dec 2026 03:21:07 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -3963,7 +3968,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798666311.5866728,
+  "last_idle_notify": 1798687920.5294316,
   "recent_titles": [
     {
       "title": "Nhiều ngành tuyển sinh 2027 của HUNRE thuộc danh mục ngành trọng điểm quốc gia",
