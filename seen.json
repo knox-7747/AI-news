@@ -4060,7 +4060,11 @@
     "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html": 1798722143.883485,
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RMG5LTTNlTGt5U2wzMmlVckpKNVotM3F1X3BJMmJBR1NfN2d6R2ZMRGMxeklKelhZWC1lYTljMGRmUUVNeF92XzU5cU5UTkE": 1798723902.7367013,
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFBYUTluRlpzTTNpOC1TUDZDN0Fqa21HMFlrbE9qaUNMWHNNVHJtaHZpSy1IbHo5ZzhwUFJTZ2VqV3FybENWNGFMeTQ4cTVBTjYyQVpfc1ltRkVzdmd2NXNTWmZuM2VGUGJnTnVVYnlIZUVEcTNXR2RVeHlBVVFvSXRLSnYtMlZkblZ5N3c3Z1NjZ3hSTkE": 1798723902.7367013,
-    "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html": 1798724764.2382357
+    "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html": 1798724764.2382357,
+    "https://tuoitre.vn/truong-dai-hoc-khoa-hoc-tu-nhien-bo-8-to-hop-xet-tuyen-xet-them-a-level-act-100261231195432489.htm": 1798725691.3391268,
+    "https://tuoitre.vn/day-nghe-cho-nguoi-cai-nghien-man-han-tu-phai-hoi-doanh-nghiep-can-gi-100261231190032292.htm": 1798725691.3391268,
+    "https://tuoitre.vn/truong-hoc-khong-duoc-thu-phu-huynh-khoan-tien-suat-an-da-co-nguon-ho-tro-100261231185558755.htm": 1798725691.3391268,
+    "https://tuoitre.vn/truong-dai-hoc-su-pham-tphcm-tuyen-sinh-5-phuong-thuc-them-danh-gia-nang-luc-100261231201027928.htm": 1798725718.07802
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4082,25 +4086,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431983081045301\"",
+      "etag": "W/\"134431991876105949\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"6c7442fc2a99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 13:29:39 GMT",
+      "etag": "\"67bd9142d99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 13:44:39 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7719e467655cd508fed1e69274ce3817",
+      "etag": "eedb2854470d3cc3ee452976cd4b132b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "12cbd409ff78802fc49d535cfa7cf348",
+      "etag": "f58bd4c4d06ca94a29b733ca590a88bf",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4168,7 +4172,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -4780,6 +4784,26 @@
         "van"
       ],
       "ts": 1798722143.883485
+    },
+    {
+      "title": "Trường đại học Sư phạm TP.HCM tuyển sinh 5 phương thức, thêm đánh giá năng lực",
+      "tokens": [
+        "dai",
+        "danh",
+        "gia",
+        "hoc",
+        "luc",
+        "nang",
+        "pham",
+        "phuong",
+        "sinh",
+        "su",
+        "them",
+        "tphcm",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798725718.07802
     }
   ]
 }
