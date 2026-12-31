@@ -3870,7 +3870,12 @@
     "https://tuoitre.vn/truong-dai-hoc-cong-nghe-bo-to-hop-toan-ly-sinh-ielts-tu-55-duoc-quy-doi-hoac-cong-diem-100261231084508585.htm": 1798690559.45252,
     "https://tuoitre.vn/truong-dai-hoc-y-khoa-pham-ngoc-thach-tuyen-2233-chi-tieu-lan-dau-dua-tieng-trung-vao-to-hop-xet-tuyen-100261231072805665.htm": 1798690559.45252,
     "https://vietnamnet.vn/sap-xep-truong-hoc-giam-hon-18-900-dau-moi-them-21-000-giao-vien-dung-lop-2585320.html": 1798690559.45252,
-    "https://giaoducthoidai.vn/tuyen-quang-tao-chuyen-bien-trong-day-va-hoc-ngoai-ngu-tu-nam-2027-post804743.html": 1798690559.45252
+    "https://giaoducthoidai.vn/tuyen-quang-tao-chuyen-bien-trong-day-va-hoc-ngoai-ngu-tu-nam-2027-post804743.html": 1798690559.45252,
+    "https://vnexpress.net/nam-sinh-xuat-sac-cua-xuat-sac-bung-no-khi-nhan-thuong-150-trieu-dong-5161599.html": 1798691489.158555,
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlVROXR6SFlubTlkOERJQ2pES0RvRGpMMEVDSDJsNFpNMkJCbVBwWHV0ek0zdjJYdmxyalAtblJ2LTA4WkIwNlFyRERWZHpWNFNmcV9fRXlMTXV2Zk1vbUJJbk5mSVpFX2VpeDh3WFNLOVIyWnluX3Q4Ri1ZWFJCUnVMTHk2dDVQd0E": 1798691489.158555,
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGJmOUxDY1g3RGw5TVF2OGRXM1ZrWllkWGR3QWpTaHh5QkREemNsVURCYmE5bmpVMmRMamtqUlJZOUdINmhNWlI2RmMzODJzYkNPNWpScmVwa2V3VUtZdFE5X29DRW9ndTBSZ21nTDB3Mkl0dEQ1Yld5SnppTFQ3bGs5XzlOd1R3blhyZw": 1798691489.158555,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE95X2NaZHJMdWxhWjJ6ZDNLNVh5dzVWUzFJRzBXdEdjOTRPcGRMTkZUSzJFWlB3N1JtOEtrQ3cwSnRwX2Fkd2FudHdTQ2NhcEdTMFlFOVpnUmplYXFiVzVLMnY5TnJzcE5sNUhzOVdoR3ltUQ": 1798691489.158555,
+    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dh-mo-6-nganh-hoc-moi-su-dung-50-to-hop-mon-185261231103133447.htm": 1798691513.286726
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3892,25 +3897,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431641185640969\"",
+      "etag": "W/\"134431650078419610\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7df2b4d4d998dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 03:48:43 GMT",
+      "etag": "\"6f64b557db98dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 03:59:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1905a225717353c63969c7b476d8d951",
+      "etag": "d65a22b37c91f2c37581b9e903905f38",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ce0a8d3ca70366ab41a6a7b9a9f23ad8",
+      "etag": "8f3626ae03d3d32d108c9cbbba944f6b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3948,13 +3953,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4476,6 +4481,26 @@
         "xet"
       ],
       "ts": 1798688801.4967062
+    },
+    {
+      "title": "Tuyển sinh 2027: Một trường ĐH mở 6 ngành học mới, sử dụng 50 tổ hợp môn",
+      "tokens": [
+        "2027",
+        "50",
+        "dh",
+        "dung",
+        "hoc",
+        "hop",
+        "mo",
+        "mon",
+        "nganh",
+        "sinh",
+        "su",
+        "to",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798691513.286726
     }
   ]
 }
