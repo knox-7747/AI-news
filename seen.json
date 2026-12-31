@@ -3855,7 +3855,14 @@
     "https://tienphong.vn/truong-song-ngu-lac-hong-15-nam-giup-moi-hoc-sinh-toa-sang-theo-cach-rieng-post1907895.tpo": 1798687894.1861122,
     "https://giaoducthoidai.vn/truong-dai-hoc-top-dau-khong-cong-diem-ielts-trong-tuyen-sinh-nam-2027-post804740.html": 1798687894.1861122,
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0c1hETHBQMHRKRGNJc0tzZzZnLU5yLThXelhiaDRIVU9JRjZTVUZTVU9xR1VaSTlnZUoycWZPWnpKR25wVFlhWVN3cm9fTXpFTlpWOUFmYU4zZlk": 1798687894.1861122,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9pdlc1VVdNZERoN2RDNy1hbHhXOEdfZF9mamRXTHlydVFidEdaQWd1QXh4U1h4ZkE2MmxWay13SFlLOHU5VlJhVnliQmhqWmY1SHFjSjc3MzNPMk5McEptdDB3SDk1ZDBxb3hqU1I5V1Jvdw": 1798687894.1861122
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9pdlc1VVdNZERoN2RDNy1hbHhXOEdfZF9mamRXTHlydVFidEdaQWd1QXh4U1h4ZkE2MmxWay13SFlLOHU5VlJhVnliQmhqWmY1SHFjSjc3MzNPMk5McEptdDB3SDk1ZDBxb3hqU1I5V1Jvdw": 1798687894.1861122,
+    "https://vietnamnet.vn/50-loi-chuc-tet-duong-lich-thay-co-giao-mung-nam-moi-2027-2589655.html": 1798688764.3324287,
+    "https://giaoducthoidai.vn/dao-tao-stem-can-chon-dung-mui-nhon-dau-tu-dung-cho-post804744.html": 1798688764.3324287,
+    "https://giaoducthoidai.vn/nganh-giao-duc-no-luc-hoan-thien-chinh-sach-mo-rong-co-hoi-phat-trien-cho-nguoi-hoc-post804747.html": 1798688764.3324287,
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalo2SGN3RXBnMFJXTDVibjBvOTVNZ1ZxMHpGNGJRUllWcXlHeXhRd0p5QThtRE5PdDJqbldJTXJCdDNTZE0zX3dRUktoZVN5N1MzcUtCWkRJZUwzOWR4WXptNVNHTHJmd2VPVlZHeVl3VFFZcll2dTFyY3JrWmthWENiTG9UVHdUVlFXZ19ZazF4VEFPbG5sdDUybUphQjVLdU9aOEo1X04yc1F5M1hZNHdzdFZhTXYzTjkta250c3ZZY0xn": 1798688764.3324287,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAza3lwdGI1WWFBeHpITms2ZFIwMjFWUjBGdXl2bUtoYTRxYUJFYkZPMGdpOVhaNE5MeXl6RkJHQTg0WXJKMzVXWE01U0xwMl8tSnBzTEVhX2lNZF9aZGtBS01EbWxGa0h4dHh5dkRjU3E3dw": 1798688764.3324287,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9qa1d3enFzVm50dnVDOWJ6UGpJdkxxUUcxcENXV1o1S1ozNE9neEdnaE9UNkJzR3dJaDRHLXEtTUR4UTJSWEdkWWdYdmgtZjB2cWVFN1pWNjJjS3NsVGxieDlIbl8yZ1g5VmI0TkVXRUZqUQ": 1798688764.3324287,
+    "https://thanhnien.vn/truong-dh-y-khoa-pham-ngoc-thach-lan-dau-dung-tieng-trung-trong-to-hop-xet-tuyen-185261231101002672.htm": 1798688801.4967062
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3877,25 +3884,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431614460093955\"",
+      "etag": "W/\"134431623385522636\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3bb836a3d598dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 03:18:42 GMT",
+      "etag": "\"f7518426d798dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 03:29:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9e293c4d662a354b7ec2c5c970664bc2",
+      "etag": "925b8425c8acf4ab0888c40e78f529dd",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "32c2ed70416945e23901e09d531d5c1f",
+      "etag": "de8671eb5a54de04721e762cd34daf90",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4440,6 +4447,27 @@
         "xet"
       ],
       "ts": 1798686992.8957822
+    },
+    {
+      "title": "Trường ĐH Y khoa Phạm Ngọc Thạch lần đầu dùng tiếng Trung trong tổ hợp xét tuyển",
+      "tokens": [
+        "dau",
+        "dh",
+        "dung",
+        "hop",
+        "khoa",
+        "lan",
+        "ngoc",
+        "pham",
+        "thach",
+        "tieng",
+        "to",
+        "trung",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798688801.4967062
     }
   ]
 }
