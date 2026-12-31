@@ -4057,7 +4057,9 @@
     "https://vietnamnet.vn/truong-dai-hoc-khoa-hoc-tu-nhien-xoa-so-8-to-hop-2590494.html": 1798722119.2834427,
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWp6OTFEelFNOG1QTGpWWlR3QTBSb1RRNUE3TndweFlKTzVodVBRVzNtV25DLU5rU0hVQTBlWGRrMXRiM2VQYWh0Sk5XcDEwMXlOVDFCNmVidWJLc2Vac2JRX2w2OVVYa1ZaZHpSMWF2S2JKZEZ6NjJNelExNC1hbXhyaGZmOGt1amlfbHpZZXVMb195Ykl4UjluS3pwVDRpQ1Y0dklGWWtUNVNfeXk5WGtucE5yU2Zza1RkMkFBbEFLaXM": 1798722119.2834427,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRXlhUHlBZjk2X1JiWU9LZUpjTjdWdjJHZGEwdVpKTHdsNG9vMVBLTEVmcldlTTI3V3U4RHZQb0dMRU5ySHIwZThhTkRWWVQ5Vm5BTzdpWlN3ZFAyQnEyVVJsZUdQZk1ZQTU5R0lZZmtzMmlDMWc": 1798722119.2834427,
-    "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html": 1798722143.883485
+    "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html": 1798722143.883485,
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RMG5LTTNlTGt5U2wzMmlVckpKNVotM3F1X3BJMmJBR1NfN2d6R2ZMRGMxeklKelhZWC1lYTljMGRmUUVNeF92XzU5cU5UTkE": 1798723902.7367013,
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFBYUTluRlpzTTNpOC1TUDZDN0Fqa21HMFlrbE9qaUNMWHNNVHJtaHZpSy1IbHo5ZzhwUFJTZ2VqV3FybENWNGFMeTQ4cTVBTjYyQVpfc1ltRkVzdmd2NXNTWmZuM2VGUGJnTnVVYnlIZUVEcTNXR2RVeHlBVVFvSXRLSnYtMlZkblZ5N3c3Z1NjZ3hSTkE": 1798723902.7367013
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4079,25 +4081,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431964533400392\"",
+      "etag": "W/\"134431974180807083\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"64b47cb22499dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 12:44:38 GMT",
+      "etag": "\"edf29812999dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 13:19:03 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "160143ac60b3cb8ec9f14f0eb683ac6b",
+      "etag": "0151a904d81499284cee30a2d27451b8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3e34d0ec6614f6ac189fcc6ab53e5017",
+      "etag": "97bef14cef27104895e318c3f0baf546",
       "modified": "",
       "errors": 0,
       "alerted": false
