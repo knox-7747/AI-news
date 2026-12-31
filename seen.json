@@ -3925,7 +3925,11 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDSVViUUZqTXAxaGw4amhnQ29jYWlaMXl0UWZLb1hKM0JKNkNoLVdCNmh2eHh2WFY1Qnl3Z05KdlJUWTBoMTV2SXR0ckpWNGltdm1hZVJQUGh6NlVqSlNoeXBQMHA0YWh3N3g5VGJvcnZSVXc": 1798701360.7060363,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE8xMWt1X1hmUVNwWGhGQ3NQNWhJSnQxakVXWDJFQ1A5cEVsN0FJbkxDM3gzWTdmTlA0Z0dmc2N2ejF6NGtWT1RFNl9SckFlbm5PSThnVzV1VWZNU09xVHNHU1dPYjNvSGdHYTMzX0JKNGRXdw": 1798701360.7060363,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBxcW1rQXpmN0pBWVJKcnFHRHZISU8wNnQ0ejM5VXlnaU1zWm1QUUwtaWpBM08yV2Y0RzNhNUpaNWVlSGNzZjREVW1yNHZFYnRIMjhDZnhOY3BMT1paS1dxczYwRkFCSHEtVnpENHRzNW9FUQ": 1798701360.7060363,
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmtZcG9rNTdzRUVDNnhTTHk5RGhidkFJbVpjMjNVMEJpRGxkSDFyQ2kzUW01aTF0Tklwa09rTmtLb3M3QUVqSFFZbFRUVjVQMDNpdlhPZGhlX3dlVlNPTWNqZFBfZFdhYjJTS2dEeTQ0cjNlX2tkMDR0cnE1aTJZTVRuU2pvaXNnZW1RYUlsU2tyUktGS18zaUNMakJzVm8": 1798701360.7060363
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmtZcG9rNTdzRUVDNnhTTHk5RGhidkFJbVpjMjNVMEJpRGxkSDFyQ2kzUW01aTF0Tklwa09rTmtLb3M3QUVqSFFZbFRUVjVQMDNpdlhPZGhlX3dlVlNPTWNqZFBfZFdhYjJTS2dEeTQ0cjNlX2tkMDR0cnE1aTJZTVRuU2pvaXNnZW1RYUlsU2tyUktGS18zaUNMakJzVm8": 1798701360.7060363,
+    "https://thanhnien.vn/truong-dh-y-duoc-tphcm-cong-bo-cach-tinh-diem-cong-tuyen-sinh-2027-18526123114113172.htm": 1798702288.0354981,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WTB2Nmxud2JDR0NVelhQd1JDeHpybVQyT3l1UDRSUzhQc0ZFLXE1SFFWN05idEtYZElnY3FTOEVHcWF5SC1uY0pzcjFZeXdVdjRlWjdtX0Z0bmRrNnBWN0ZaLUVQMEtFY3NDMEt6c1pSRVZGVVE": 1798702288.0354981,
+    "https://hcmus.edu.vn/gs-ts-chau-van-tao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-2": 1798702288.0354981,
+    "https://tienphong.vn/mot-truong-dai-hoc-o-tphcm-dat-dieu-kien-diem-toan-thuoc-top-20-ca-nuoc-post1907961.tpo": 1798702320.5371032
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3947,25 +3951,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431749423572895\"",
+      "etag": "W/\"134431758552297251\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1539ed7ef498dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 06:59:35 GMT",
+      "etag": "\"26996f16f598dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 07:03:50 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "9d65afafb52feffd0bf8729a67c98416",
+      "etag": "6762fb105a1ca57736d8446a03634c2d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b6c1b824350dab692ba2866f040cb3f3",
+      "etag": "1f8315b66c299ae9af65f2a42195d181",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4541,6 +4545,26 @@
         "truong"
       ],
       "ts": 1798696943.8497052
+    },
+    {
+      "title": "Một trường đại học ở TPHCM đặt điều kiện điểm Toán thuộc top 20% cả nước",
+      "tokens": [
+        "20",
+        "ca",
+        "dai",
+        "dat",
+        "diem",
+        "dieu",
+        "hoc",
+        "kien",
+        "nuoc",
+        "thuoc",
+        "toan",
+        "top",
+        "tphcm",
+        "truong"
+      ],
+      "ts": 1798702320.5371032
     }
   ]
 }
