@@ -3875,7 +3875,11 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlVROXR6SFlubTlkOERJQ2pES0RvRGpMMEVDSDJsNFpNMkJCbVBwWHV0ek0zdjJYdmxyalAtblJ2LTA4WkIwNlFyRERWZHpWNFNmcV9fRXlMTXV2Zk1vbUJJbk5mSVpFX2VpeDh3WFNLOVIyWnluX3Q4Ri1ZWFJCUnVMTHk2dDVQd0E": 1798691489.158555,
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGJmOUxDY1g3RGw5TVF2OGRXM1ZrWllkWGR3QWpTaHh5QkREemNsVURCYmE5bmpVMmRMamtqUlJZOUdINmhNWlI2RmMzODJzYkNPNWpScmVwa2V3VUtZdFE5X29DRW9ndTBSZ21nTDB3Mkl0dEQ1Yld5SnppTFQ3bGs5XzlOd1R3blhyZw": 1798691489.158555,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE95X2NaZHJMdWxhWjJ6ZDNLNVh5dzVWUzFJRzBXdEdjOTRPcGRMTkZUSzJFWlB3N1JtOEtrQ3cwSnRwX2Fkd2FudHdTQ2NhcEdTMFlFOVpnUmplYXFiVzVLMnY5TnJzcE5sNUhzOVdoR3ltUQ": 1798691489.158555,
-    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dh-mo-6-nganh-hoc-moi-su-dung-50-to-hop-mon-185261231103133447.htm": 1798691513.286726
+    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dh-mo-6-nganh-hoc-moi-su-dung-50-to-hop-mon-185261231103133447.htm": 1798691513.286726,
+    "https://dantri.com.vn/giao-duc/truong-dai-hoc-y-khoa-pham-ngoc-thach-dua-tieng-trung-vao-xet-tuyen-20261231101806723.htm": 1798692358.0343874,
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlpwNWlZa2dqdmk2R0Rva0FyaGJyblEtdkRQMkZweFBDRDZKTlZwbUtIMWNySlNEZTBaRFowTEZjTjBlbHMtOHBucmp0Z1lKbmZYbWVqYjY4c0JuNnhfNUpoa0xrejNOd1VWM1R2TzRKZHdPWlVtbWsteEpRaEFhMUEzSXJjX2ZqdTAyVEFoMWV1VV9JbjdjRFdYSFJsUlBRSVdqYkJMNUFjeWxwNlVvRlJpNlVHY3YyOHc": 1798692358.0343874,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE84aFFMUFlJallnVnJFeGpmUk43RzZCQTRUSy1RYmJKYXlfaFBNUEgtQ2l4SXFZRkYwbmNwMTJpQkFMNE5FY2tCTXhrQnpScFdHa0F0dEpDdi1ObWxiMXZvWjlvc2pjZGIzblV5Vlo0WVRRY3J1bVE": 1798692358.0343874,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5qbi00b1g1Nmc0dlJSZ0V5bU81U19QS1NsajUxNzRmRnhvbUE2TFUyOVh2ei0zV3FKRjJ1dlp4WGdZUUZ0dGFhbDdHMW9tRHNSallPRC1mdjQ0cWl3bXJEVlh4b0REaE9PTkVSazgwTnh5Zw": 1798692358.0343874
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3897,25 +3901,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431650078419610\"",
+      "etag": "W/\"134431659540592902\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"6f64b557db98dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 03:59:32 GMT",
+      "etag": "\"e4baec88df98dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 04:29:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d65a22b37c91f2c37581b9e903905f38",
+      "etag": "75b846d310388f1877cb4defc0328600",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8f3626ae03d3d32d108c9cbbba944f6b",
+      "etag": "8e00770f6d6d167f2fc285d4924154fb",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3959,7 +3963,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
