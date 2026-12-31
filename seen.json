@@ -3847,13 +3847,16 @@
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lUUZiV2NsZmxCcEt3cFNuZl9xZ1M2YXFYY3B1UlpHV3hpUm5POERQTkRwVXotVEVtODZUYVlIWmxJaWN0V2RkVm9uV0ZaSHQtVnN5U2U2d2JJSnJZbnlzcU9lc3V6UTVMZzFPWDJn": 1798686107.774138,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5PLUFFNzBnTmU0TkRNZU12Y0J5a2tvck1JS0VPbVZTZm01ZVhHMlFoOTcxVXhmSVNBOVFfT1AxZGZNU0NlUmNzTzBCUkZ0TGpBVElKT0xudVpxdGh2ZmZsNzdzMmlmUnNpQzRUZnk0ZlBfdw": 1798686107.774138,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1WTkM1OVI5VE1KbnY1b2lqV1dMWThFTDNjTkJSWmJLN1dyYnlsaWZyMi1HNS1RZTR4QVNrSUlVQjdwbmVhTml5cTRQdDJndzdyU0wtMDFtNUR5c0xYRHUyYmRFRlZFcmY1OVNraU5DMmREZw": 1798686107.774138,
-    "https://hcmus.edu.vn/gs-ts-chau-van-tao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan": 1798686107.774138
+    "https://hcmus.edu.vn/gs-ts-chau-van-tao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan": 1798686107.774138,
+    "https://vietnamnet.vn/truong-thpt-ha-noi-dau-an-gan-30-nam-doi-moi-giao-duc-2590168.html": 1798686963.456261,
+    "https://neu.edu.vn/hoi-nghi-doi-thoai-giua-lanh-dao-dai-hoc-kinh-te-quoc-dan-voi-sinh-vien-nam-2026": 1798686963.456261,
+    "https://vnexpress.net/chi-tieu-hoc-phi-truong-dai-hoc-cong-nghe-uet-nam-2027-chi-tiet-nhat-5162124.html": 1798686992.8957822
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -3869,25 +3872,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431596491432611\"",
+      "etag": "W/\"134431604912126772\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8d50e758cf98dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 02:33:40 GMT",
+      "etag": "\"5758a371d198dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 02:48:41 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "650945864d53f3212993322ba6646b4d",
+      "etag": "f323ac74216fc73dc8950b036685c55a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "dc157ad784554ac4baef8325fdb743b6",
+      "etag": "e292a2b4f89177eca2933a53164f56ee",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3905,8 +3908,8 @@
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"d6363c6597efea30d7fecfbdbd7e173a\"",
-      "modified": "Wed, 30 Dec 2026 04:43:02 GMT",
+      "etag": "\"2dea1aacd032f8a9c1c1e605ddea42b1\"",
+      "modified": "Thu, 31 Dec 2026 03:15:45 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -4416,6 +4419,22 @@
         "uit"
       ],
       "ts": 1798681594.9965775
+    },
+    {
+      "title": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
+      "tokens": [
+        "cong",
+        "dai",
+        "giam",
+        "hoc",
+        "hop",
+        "nghe",
+        "to",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798686992.8957822
     }
   ]
 }
