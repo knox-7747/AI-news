@@ -4015,7 +4015,8 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNXJvaWJkeTFFODdsdm1pd3ZMemk0a3FlcnlqbUpURXVMM0p4OEw4aUhKRmdZMWdRTlNoTnpRMTRFVHFiMzduQnNxM0V2S0hvVGJVZ0labWNPWDQ": 1798713967.8630695,
     "https://giaoducthoidai.vn/quy-dinh-to-chuc-bua-an-dich-vu-cang-tin-trong-truong-mam-non-pho-thong-post804792.html": 1798714914.8155344,
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSU2Voc2E1ZlJuaTdId21RaHNRdTdyUUlZZzBPLVA3UnJZVERILW91SUFhLXEwVDB5Q0hlb1FHWHFzbDJlZl9HVw": 1798714914.8155344,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NU5fczRBTmhCRDRENVRYYUYwZDlsVVhFTHhRUzlrQlFGdjczZFBiZksyek1JWGZrNl9TLVZTYlptVHREVDBIMjRQYVFQUnhxdFcyUU1xYWZ1R3V4QTFFdmQ3Z3p5RXRmTThuV0E5S0pwODNkUkE": 1798714914.8155344
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NU5fczRBTmhCRDRENVRYYUYwZDlsVVhFTHhRUzlrQlFGdjczZFBiZksyek1JWGZrNl9TLVZTYlptVHREVDBIMjRQYVFQUnhxdFcyUU1xYWZ1R3V4QTFFdmQ3Z3p5RXRmTThuV0E5S0pwODNkUkE": 1798714914.8155344,
+    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-quy-doi-ielts-50-thanh-8-diem-185261231175911487.htm": 1798715758.6976838
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4037,25 +4038,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431883952363283\"",
+      "etag": "W/\"134431893399948406\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"42af30f01399dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 10:44:40 GMT",
+      "etag": "\"8783906a1099dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 10:19:27 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "49fc27609c4e923a174c49d5b8b91ccf",
+      "etag": "64ad46f8a19f71af2adc93d8e539dc21",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c85ad1736ddd555459e39145b00109d7",
+      "etag": "22178f321fd16afd315c0098ef5c32bb",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4123,33 +4124,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798710393.16682,
   "recent_titles": [
-    {
-      "title": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
-      "tokens": [
-        "cach",
-        "dai",
-        "diem",
-        "doi",
-        "hoc",
-        "ielts",
-        "kinh",
-        "phuong",
-        "tang",
-        "te",
-        "tinh",
-        "tphcm",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798542168.9203181
-    },
     {
       "title": "Đề thi Ngữ văn lớp 10 TPHCM năm 2027 khác năm 2026 ra sao?",
       "tokens": [
