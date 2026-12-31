@@ -4064,7 +4064,8 @@
     "https://tuoitre.vn/truong-dai-hoc-khoa-hoc-tu-nhien-bo-8-to-hop-xet-tuyen-xet-them-a-level-act-100261231195432489.htm": 1798725691.3391268,
     "https://tuoitre.vn/day-nghe-cho-nguoi-cai-nghien-man-han-tu-phai-hoi-doanh-nghiep-can-gi-100261231190032292.htm": 1798725691.3391268,
     "https://tuoitre.vn/truong-hoc-khong-duoc-thu-phu-huynh-khoan-tien-suat-an-da-co-nguon-ho-tro-100261231185558755.htm": 1798725691.3391268,
-    "https://tuoitre.vn/truong-dai-hoc-su-pham-tphcm-tuyen-sinh-5-phuong-thuc-them-danh-gia-nang-luc-100261231201027928.htm": 1798725718.07802
+    "https://tuoitre.vn/truong-dai-hoc-su-pham-tphcm-tuyen-sinh-5-phuong-thuc-them-danh-gia-nang-luc-100261231201027928.htm": 1798725718.07802,
+    "https://giaoducthoidai.vn/truong-dh-giao-thong-van-tai-du-kien-tuyen-sinh-nam-2027-post804799.html": 1798726617.6756825
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4082,29 +4083,29 @@
     "https://thanhnien.vn/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431991876105949\"",
+      "etag": "W/\"134432001525044653\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"67bd9142d99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 13:44:39 GMT",
+      "etag": "\"1269dbc22d99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 13:49:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "eedb2854470d3cc3ee452976cd4b132b",
+      "etag": "aec8bdfa22879deb152779193d118ee1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f58bd4c4d06ca94a29b733ca590a88bf",
+      "etag": "8242a48c4a3089931c692eb2836be590",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4172,7 +4173,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
@@ -4804,6 +4805,21 @@
         "tuyen"
       ],
       "ts": 1798725718.07802
+    },
+    {
+      "title": "Trường ĐH Giao thông vận tải dự kiến tuyển sinh năm 2027",
+      "tokens": [
+        "2027",
+        "dh",
+        "du",
+        "giao",
+        "kien",
+        "sinh",
+        "truong",
+        "tuyen",
+        "van"
+      ],
+      "ts": 1798726617.6756825
     }
   ]
 }
