@@ -4167,25 +4167,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432262662297261\"",
+      "etag": "W/\"134432271471761000\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d25eaf8b6a99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 21:04:38 GMT",
+      "etag": "\"9e1858526699dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 20:34:23 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "212ed829105b8583cf0ed51746d054a8",
+      "etag": "b6f61f97c9768aec8353aa40e28bd783",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "af4432abc7f5c3cd58b8e7390b31ef17",
+      "etag": "f6213e5f7c60599d5feee3b01ef7c0bd",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4258,7 +4258,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798731991.8994293,
+  "last_idle_notify": 1798753599.7138066,
   "recent_titles": [
     {
       "title": "Đề thi Ngữ văn lớp 10 TPHCM năm 2027 khác năm 2026 ra sao?",
