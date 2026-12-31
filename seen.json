@@ -4053,7 +4053,11 @@
     "https://thanhnien.vn/cach-tinh-diem-xet-tuyen-nam-2027-truong-dh-khoa-hoc-xa-hoi-nhan-van-tphcm-185261231184927548.htm": 1798721162.4405184,
     "https://tienphong.vn/ban-dai-dien-phu-huynh-duoc-tham-gia-y-kien-chon-nha-cung-cap-suat-an-ban-tru-post1908126.tpo": 1798721162.4405184,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9LbzIxYklVdkhmMk5SSjZrZU1XbVJuSnpjcG84ZVZIWi1oRGxINnUxRlpwRUJ2bkFpTjRZM0hZcTc0RURFX25NY082Z2hiUDExYVdTdml6VDJQcHdqb3h2aGs2dk9VbnFyeUhGT2htYjJadw": 1798721162.4405184,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xcmxKVEF5d3M3UjMxaURoNjNuSXJwNEROVE00aXVGdUxrTzlmZUthd20xU0cyUFVhUDZBN0pibnJyMmlFZUxibklWSURYLXFDOExHRGhwSXZQSXBLQ3QxcFFPOUFzdVFuMTJUY00yT0xYZkdaQ2c": 1798721162.4405184
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xcmxKVEF5d3M3UjMxaURoNjNuSXJwNEROVE00aXVGdUxrTzlmZUthd20xU0cyUFVhUDZBN0pibnJyMmlFZUxibklWSURYLXFDOExHRGhwSXZQSXBLQ3QxcFFPOUFzdVFuMTJUY00yT0xYZkdaQ2c": 1798721162.4405184,
+    "https://vietnamnet.vn/truong-dai-hoc-khoa-hoc-tu-nhien-xoa-so-8-to-hop-2590494.html": 1798722119.2834427,
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWp6OTFEelFNOG1QTGpWWlR3QTBSb1RRNUE3TndweFlKTzVodVBRVzNtV25DLU5rU0hVQTBlWGRrMXRiM2VQYWh0Sk5XcDEwMXlOVDFCNmVidWJLc2Vac2JRX2w2OVVYa1ZaZHpSMWF2S2JKZEZ6NjJNelExNC1hbXhyaGZmOGt1amlfbHpZZXVMb195Ykl4UjluS3pwVDRpQ1Y0dklGWWtUNVNfeXk5WGtucE5yU2Zza1RkMkFBbEFLaXM": 1798722119.2834427,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRXlhUHlBZjk2X1JiWU9LZUpjTjdWdjJHZGEwdVpKTHdsNG9vMVBLTEVmcldlTTI3V3U4RHZQb0dMRU5ySHIwZThhTkRWWVQ5Vm5BTzdpWlN3ZFAyQnEyVVJsZUdQZk1ZQTU5R0lZZmtzMmlDMWc": 1798722119.2834427,
+    "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html": 1798722143.883485
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4075,25 +4079,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431946972093991\"",
+      "etag": "W/\"134431956938520826\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"a5ea392f2199dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 12:19:29 GMT",
+      "etag": "\"9af1ae4f2599dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 12:49:02 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1ba58f5e0f5a97d39bc49ae0f523aa6f",
+      "etag": "4f5e57599bc9793fbeb9f5ba3db3d56c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bad75fa5cbb353efcf277d6e15ef4f1c",
+      "etag": "ea7144daf36a73f5b435e1711e74ba8e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4757,6 +4761,22 @@
         "xet"
       ],
       "ts": 1798720307.2384932
+    },
+    {
+      "title": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
+      "tokens": [
+        "bo",
+        "dai",
+        "doi",
+        "giao",
+        "hoc",
+        "ielts",
+        "lai",
+        "quy",
+        "tro",
+        "van"
+      ],
+      "ts": 1798722143.883485
     }
   ]
 }
