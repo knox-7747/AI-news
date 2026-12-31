@@ -3836,7 +3836,11 @@
     "https://thanhnien.vn/tuyen-sinh-2027-truong-dai-hoc-ngoai-thuong-khong-cong-diem-chung-chi-ielts-185261231002255704.htm": 1798683367.1078908,
     "https://thanhnien.vn/mung-nam-moi-2027-voi-nhung-cau-chuc-tieng-anh-vua-bat-trend-vua-y-nghia-185261231085333817.htm": 1798683367.1078908,
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVTcxa0lQUkpvUGh0cXMzdXhqalM5NHdBUnE5OFJOZzdxbjZ3Vnkyb1NzNWpvSEZxdlZWQUgyc3Y3aTFRY1lUUG9zc0hFRC12ZUlmREdrejRqUU01Z3hPVnM0RjVsTzFMQ3hmSFhEcjR4eWgyOUtEYVk5MkQxOExWemZUMWdjNEVHLW93Wlg5RHRFQ3hiX29NNTJXN0cycWFxTTQxMEVNWnF5ZVBHZ1A5NWRBeDFPdWM": 1798683367.1078908,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9LY2pxQ3ZTY0N5NzU0WElhZGZGVzRqRDVuWGp4MWFGbGVRd3N2VUhwZ2dMODJaVHpvU2ZfeHlPWmhqR201dWVTZFpOakVPeFBaMldVUnFBVFg5LXlLZlNha0ZfMGd3d1RWb091NDVzZGx2Zw": 1798683367.1078908
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9LY2pxQ3ZTY0N5NzU0WElhZGZGVzRqRDVuWGp4MWFGbGVRd3N2VUhwZ2dMODJaVHpvU2ZfeHlPWmhqR201dWVTZFpOakVPeFBaMldVUnFBVFg5LXlLZlNha0ZfMGd3d1RWb091NDVzZGx2Zw": 1798683367.1078908,
+    "https://vietnamnet.vn/truong-dh-lam-nghiep-cong-bo-phuong-thuc-tuyen-sinh-dai-hoc-nam-2027-2590174.html": 1798685170.6638818,
+    "https://vietnamnet.vn/thu-khoa-hv-ky-thuat-quan-su-va-anh-trai-nhan-bang-khen-cua-chu-tich-gia-lai-2590159.html": 1798685170.6638818,
+    "https://tienphong.vn/dai-hoc-ngoai-thuong-khong-cong-diem-ielts-nam-2027-post1907867.tpo": 1798685170.6638818,
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXI4QzdaVVhCcnQ0UnphYnFubVRmUDBQb0JQUlhiZGY3LXZULVoxMUdfMHViOENMU2wyaHFrVnVsNkNWNFBRTTdSSkxFY0F6MjlDV2xxYlZ4dWxibDhQVl84OWpTeFdnNjYxR0xYZFl0OGRiUHlZaWpXWUxTWFdqMDItZy0xRUpnRzhTMDRad0cwdDkzbUxz": 1798685170.6638818
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3858,25 +3862,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431578686407299\"",
+      "etag": "W/\"134431586952986684\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f93e9857cd98dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 02:19:19 GMT",
+      "etag": "\"316d7fabcc98dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 02:14:30 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "eab2d8773c333162b96d78931810b24f",
+      "etag": "ce5376570379c1c234fc2e56799b7fab",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "eb9aac507acdcba738fb97bb9be93ef2",
+      "etag": "67b740990d5e08129a3a98cbb81675d4",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3914,13 +3918,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -3944,7 +3948,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 2,
       "alerted": false
     }
   },
