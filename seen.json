@@ -4098,7 +4098,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE0yVWtEQml1eGxrQW1HY3VoSWczNXkycjNCMUxhLTZxQzFkUkgyQnZMT3FDdzZva3RoQy1Kb2xOWFRsRWxPQi11N19wMUpHYVlxSmFBa1M0aVE3SWFqS0txRzAwUElpeUktbDRJdm5aQ1dNdw": 1798733776.550684,
     "https://dantri.com.vn/giao-duc/truong-dh-khxhnv-tphcm-tuyen-hon-4400-chi-tieu-2-phuong-thuc-xet-tuyen-20261231191604847.htm": 1798733800.437095,
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Sd3duOHlOVGE3dF9femM0RElmMlduWS1EVVg0azlpVlEtUTZVSHg2RDRRWG54ZVU1c0RzUTZoMUpoNnNZQmxWQWtZdWVWRHhUaDFLN0NRMUUwU0xvR3BBYllmLS0": 1798735563.6862617,
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFhJemZyMWg1QTM4aEhwdkYzY3NrQVE1ekRaQ0pkanlFeDlMSHlXWnVnNTQtWmRpeE0xWGY2YjQ1bjBKZ080WGhTMlo3d1J6UjEtR0JPNjRneDBtbGpMVHl4ZXVwVTJHYWRWeHVWend2V2lpN2hWV25HRDNpalJ4ZXlsMG1sM1o0YTVLck9CRllNSzFKbWVac1BfV1liQklndUtWMHpGTDFPWHcxbTl3Q1BB": 1798735563.6862617
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFhJemZyMWg1QTM4aEhwdkYzY3NrQVE1ekRaQ0pkanlFeDlMSHlXWnVnNTQtWmRpeE0xWGY2YjQ1bjBKZ080WGhTMlo3d1J6UjEtR0JPNjRneDBtbGpMVHl4ZXVwVTJHYWRWeHVWend2V2lpN2hWV25HRDNpalJ4ZXlsMG1sM1o0YTVLck9CRllNSzFKbWVac1BfV1liQklndUtWMHpGTDFPWHcxbTl3Q1BB": 1798735563.6862617,
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IamRaM2d0N0ZxMktJZ01yd2J2ZURuWi1jLTdaRjFHVkJTMVZSalJPME5DNlBWQmRoa0gtdVNLeWVtWnMxcFNTdA": 1798736499.460066,
+    "https://thanhnien.vn/tuyen-sinh-2027-hoc-vien-ngoai-giao-quy-doi-ielts-ra-sao-ai-duoc-cong-diem-185261231230943303.htm": 1798736521.9997463
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4120,25 +4122,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432091456269831\"",
+      "etag": "W/\"134432100675431943\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ab1816a04099dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 16:04:33 GMT",
+      "etag": "\"9f8444d14499dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 16:34:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "59ab8a67db08bce699df14814bd8136f",
+      "etag": "bb98630a76979e286bd73404fc4394c4",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "494120193b5b74563b14e40e6c8a3e84",
+      "etag": "08aa5a138a7d73339040c425be406890",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4890,6 +4892,26 @@
         "xet"
       ],
       "ts": 1798733800.437095
+    },
+    {
+      "title": "Tuyển sinh 2027: Học viện Ngoại giao quy đổi IELTS ra sao, ai được cộng điểm?",
+      "tokens": [
+        "2027",
+        "ai",
+        "cong",
+        "diem",
+        "doi",
+        "giao",
+        "hoc",
+        "ielts",
+        "ngoai",
+        "quy",
+        "sao",
+        "sinh",
+        "tuyen",
+        "vien"
+      ],
+      "ts": 1798736521.9997463
     }
   ]
 }
