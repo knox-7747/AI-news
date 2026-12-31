@@ -4165,7 +4165,10 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlZBSDVocXpjcmQzNE9LRlViVVpKSXNvUUlOYVVWYzBxM2xSS09IZ3M3RlJFYV9xZjJNbWhZcFZoblVtSnZKZENmMEpfMHJyaXFGM1pDZm5SR1I1YS0wdk5SNWtjdC1DUHBVYWtvamFyMG1vck84dHZFU2hqdFk5RGV5QUwtY3JZeDVhdVByMDZRM1hxcG5TMFliWkpVWnc1dWNZ": 1798758975.2197683,
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVFVZUFVGcTlRWDJZVktmOURqdm5XbFdCM3NWdXRraEdXLUNvVm5GWFpTQzhERFU5TTg5MDVUdUQxZkg2TThRdV8zeklSTjJONHpYOVhIdVZ2RDhjS0EzS3c1Mml6MHRrRmxvVHAyMWE2aktzU1NUWUx0cmllaUUxamMwUEJRR2ZoZXRZWk9KbzZac3FvQXpqcFFGSmdQc3phT3U5RTdZaTlFMVdEUjFIUERaSVVVYmZoNm5rekUwY2FjQmpBdGhOdWhSQ2EwcDhuSTR2c09QOEY4cThuLWNQNzJoSUo": 1798758975.2197683,
     "https://dantri.com.vn/giao-duc/nhung-doi-moi-ve-giao-duc-dang-chu-y-nam-2027-20261231011705307.htm": 1798759726.5710316,
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJSTJCQ1lzWnMyaHRCRVVwY3h4RFNoLWNIMkFSWlp0ck9sQjZhNnpmTG9aOWtka2xqd3YxM1NUWjB2dFVGVDhlRF8zNFQ4N0pZR21ndTkwRWdmdlJ0ckVja2NDRDdYcHplNTdxU2dR": 1798759875.887943
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJSTJCQ1lzWnMyaHRCRVVwY3h4RFNoLWNIMkFSWlp0ck9sQjZhNnpmTG9aOWtka2xqd3YxM1NUWjB2dFVGVDhlRF8zNFQ4N0pZR21ndTkwRWdmdlJ0ckVja2NDRDdYcHplNTdxU2dR": 1798759875.887943,
+    "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html": 1798760757.5456533,
+    "https://vietnamnet.vn/quoc-gia-co-hon-18-7-trieu-giao-vien-de-xuat-tang-che-tai-bao-ve-nha-giao-2590111.html": 1798760757.5456533,
+    "https://thanhnien.vn/phuong-thuc-tuyen-sinh-dh-2027-nhung-xu-huong-dang-chu-y-185261231225813974.htm": 1798760789.2819643
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4187,25 +4190,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432333771609019\"",
+      "etag": "W/\"134432343032316398\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8c9b58507b99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 23:04:39 GMT",
+      "etag": "\"44368c637d99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 23:19:31 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c6f786a9348d2274c2862718dd9ee615",
+      "etag": "ffab824c6a26f6c4938728b2a7ca0a8f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ddc94db63ad4831208a67b64978eeccd",
+      "etag": "2467b908d655dc369cdc4b0f5f77a8c4",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4273,7 +4276,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
@@ -4961,6 +4964,20 @@
         "vien"
       ],
       "ts": 1798736521.9997463
+    },
+    {
+      "title": "Phương thức tuyển sinh ĐH 2027: Những xu hướng đáng chú ý",
+      "tokens": [
+        "2027",
+        "chu",
+        "dh",
+        "huong",
+        "phuong",
+        "sinh",
+        "tuyen",
+        "xu"
+      ],
+      "ts": 1798760789.2819643
     }
   ]
 }
