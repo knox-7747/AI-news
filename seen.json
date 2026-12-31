@@ -4028,7 +4028,12 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjhyWVBwWmdpNGcxY2U1T2pWRjUzQlA1MWtMU0NQekxsYmlFUUFka0JQaTVTWGJGZ3g4eFNfTTBiLVQ2S1hkQW9wUVg5dFF1RjdLdGttanM0WHFEREQ2S0t4SC13QUNZM3F2ZHJ5Y0x5ellHSi05Rm9PMVJhYjJzeg": 1798717563.8648584,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBWMHh4T1Z4LUxEejRsTHFqWTZaSkVZZW8zbldVTnA1TmxMYWVJMVV1eWFEZ25NeXhfby1RbnBMQzAydEw0bVhOc1UzQkg0RVZoNVZmZzB0Snlyb3JzMkFiaEZXR3o4S1ZiZzZkazhhbnVFdw": 1798717563.8648584,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QWUZCdlhhLUdja3hhN0Foa25oTEw4aGN3eDhnSnZKelBpWjZNQ2xQSzk2U1JSMmdFRzE4Z0NmUnpyNmdUckpCYUNESVlKRGRKMEp1cWJYMnBXOC1zbDdzeTBneWU1N1U4QXg5VVhPeHpfYmVmNXc": 1798717591.563476,
-    "https://dantri.com.vn/giao-duc/truong-dh-giao-thong-van-tai-tuyen-6500-chi-tieu-quy-doi-ielts-tu-50-20261231175235769.htm": 1798717591.563476
+    "https://dantri.com.vn/giao-duc/truong-dh-giao-thong-van-tai-tuyen-6500-chi-tieu-quy-doi-ielts-tu-50-20261231175235769.htm": 1798717591.563476,
+    "https://vietnamnet.vn/dai-hoc-kinh-te-quoc-dan-bo-cong-diem-ielts-2590476.html": 1798718501.1576838,
+    "https://vietnamnet.vn/truong-dh-cong-thuong-tphcm-cong-bo-phuong-an-tuyen-sinh-nam-2027-2590473.html": 1798718501.1576838,
+    "https://thanhnien.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-khong-xet-hoc-ba-khong-cong-diem-185261231183258998.htm": 1798718533.9132762,
+    "https://tuoitre.vn/dai-hoc-kinh-te-quoc-dan-bo-toan-bo-diem-cong-giam-11-chi-tieu-tuyen-sinh-100261231173906631.htm": 1798718533.9132762,
+    "https://tuoitre.vn/truong-dai-hoc-su-pham-ha-noi-bo-phuong-thuc-xet-tuyen-thi-sinh-vuot-troi-thi-spt-tren-may-tinh-1002612311705338.htm": 1798718533.9132762
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4050,25 +4055,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431910945152798\"",
+      "etag": "W/\"134431920466283022\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"78e17ae51a99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 11:34:28 GMT",
+      "etag": "\"1e89e7d31a99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 11:33:59 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "317309d689ec7f17e6098ffa0c098165",
+      "etag": "c91a09d7d00f1680999e0a755b115074",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a18bdfb6e90e33cd5727949da5055264",
+      "etag": "fecf7881d4323828cfaec0538d1011e0",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4106,13 +4111,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4654,6 +4659,49 @@
         "van"
       ],
       "ts": 1798717591.563476
+    },
+    {
+      "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
+      "tokens": [
+        "2027",
+        "ba",
+        "cong",
+        "dai",
+        "dan",
+        "diem",
+        "hoc",
+        "khong",
+        "kinh",
+        "quoc",
+        "sinh",
+        "te",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798718533.9132762
+    },
+    {
+      "title": "Trường đại học Sư phạm Hà Nội bỏ phương thức xét tuyển thí sinh vượt trội, thi SPT trên máy tính",
+      "tokens": [
+        "bo",
+        "dai",
+        "hanoi",
+        "hoc",
+        "may",
+        "pham",
+        "phuong",
+        "sinh",
+        "spt",
+        "su",
+        "thi",
+        "tinh",
+        "troi",
+        "truong",
+        "tuyen",
+        "vuot",
+        "xet"
+      ],
+      "ts": 1798718533.9132762
     }
   ]
 }
