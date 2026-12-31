@@ -4065,7 +4065,9 @@
     "https://tuoitre.vn/day-nghe-cho-nguoi-cai-nghien-man-han-tu-phai-hoi-doanh-nghiep-can-gi-100261231190032292.htm": 1798725691.3391268,
     "https://tuoitre.vn/truong-hoc-khong-duoc-thu-phu-huynh-khoan-tien-suat-an-da-co-nguon-ho-tro-100261231185558755.htm": 1798725691.3391268,
     "https://tuoitre.vn/truong-dai-hoc-su-pham-tphcm-tuyen-sinh-5-phuong-thuc-them-danh-gia-nang-luc-100261231201027928.htm": 1798725718.07802,
-    "https://giaoducthoidai.vn/truong-dh-giao-thong-van-tai-du-kien-tuyen-sinh-nam-2027-post804799.html": 1798726617.6756825
+    "https://giaoducthoidai.vn/truong-dh-giao-thong-van-tai-du-kien-tuyen-sinh-nam-2027-post804799.html": 1798726617.6756825,
+    "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html": 1798726966.78908,
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVdLM29vM3B3Tkw0WVEwMDRVQTBLeGpNcUNjd3BUVzJhZjhIYjZaVDBoZ2t4aVp2UXhTVnhZdFViS3Z4bFhrQ2ZoYm5VLWFsbkRUUjB6NE1fc1FMbWtpVTBEQ1g2VDkxRVZaWjNFNWRhNEFILWJFeUhxR21PWlJtMGEybmhjY2NvbldLaGpWVkVrMGE4U3c1ejlDRmVLWG94UlQ5SFkxSnZfWWJCNFo2T0JrZ0U": 1798726966.78908
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4083,18 +4085,18 @@
     "https://thanhnien.vn/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432001525044653\"",
+      "etag": "W/\"134432004662478627\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1269dbc22d99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 13:49:31 GMT",
+      "etag": "\"daf485cb2f99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 14:04:04 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -4105,7 +4107,7 @@
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8242a48c4a3089931c692eb2836be590",
+      "etag": "d228518510a001a942680ddcf57d46fd",
       "modified": "",
       "errors": 0,
       "alerted": false
