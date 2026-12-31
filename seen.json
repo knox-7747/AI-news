@@ -4016,7 +4016,9 @@
     "https://giaoducthoidai.vn/quy-dinh-to-chuc-bua-an-dich-vu-cang-tin-trong-truong-mam-non-pho-thong-post804792.html": 1798714914.8155344,
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSU2Voc2E1ZlJuaTdId21RaHNRdTdyUUlZZzBPLVA3UnJZVERILW91SUFhLXEwVDB5Q0hlb1FHWHFzbDJlZl9HVw": 1798714914.8155344,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NU5fczRBTmhCRDRENVRYYUYwZDlsVVhFTHhRUzlrQlFGdjczZFBiZksyek1JWGZrNl9TLVZTYlptVHREVDBIMjRQYVFQUnhxdFcyUU1xYWZ1R3V4QTFFdmQ3Z3p5RXRmTThuV0E5S0pwODNkUkE": 1798714914.8155344,
-    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-quy-doi-ielts-50-thanh-8-diem-185261231175911487.htm": 1798715758.6976838
+    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-quy-doi-ielts-50-thanh-8-diem-185261231175911487.htm": 1798715758.6976838,
+    "https://vnexpress.net/dai-hoc-kinh-te-quoc-dan-bo-cong-diem-ielts-va-giai-quoc-gia-5162434.html": 1798716686.5821557,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE16ZXA2a1lLX3dvSGUtdElXSGxJMmhPRjBxZmREcUdrQlU2SVF5S1ZTdnNnRlNLN1VqYUFZdThzeEFrNTR5bmlQYkdyTml6dlBVV2ZCdm9BQm02Q1ZvV1lqRHlmNUFIbmVqbXRodXlYLUxadw": 1798716686.5821557
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4038,25 +4040,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431893399948406\"",
+      "etag": "W/\"134431902677552326\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8783906a1099dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 10:19:27 GMT",
+      "etag": "\"a3d352b41699dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 11:04:28 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "64ad46f8a19f71af2adc93d8e539dc21",
+      "etag": "235043ab49e3a7b81e334f2cdc42d967",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "22178f321fd16afd315c0098ef5c32bb",
+      "etag": "ca032d131551d0bd874519759beb0f78",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4100,7 +4102,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
