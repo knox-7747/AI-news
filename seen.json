@@ -3933,13 +3933,23 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqOXlsMWZxMWc1NzV5TmdCa1A5Tk9iQjRuc3J5YS1iRGlPd0c4TkR2OElCRDZZQ1BkbVdtbEhaZTVkeFpKRlhKaE9tZEgzRnk2empLaTFCSHM0Q3hPUG1XWXQtZzUwSnV6bV9JQVhGLUdJWnV4RHc": 1798703158.3122811,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE13eXFSUndzdVZMVmduVDJUNUo5czY0MTJ5a3NOZWFIUXJ3Z1ctRE01RXBCUHJ1Y0lQSThPcWFWeUJuSDR4SnJMQ20tNnBjczI5WFBfTlF2NDJOcDdkOGxSVDhUMlFMdEFlNXE4THFtcnNWeWtUY1E": 1798703158.3122811,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE4ydFlDOGNCQkFMa2tlMWxSTFRFV3plR1VmNHMyTmF5SUJTeHVBbHBkOVlWeGNWZVZla0VuZ0FpdzlLeGFrZnZaWEpnUm92ajg5OTN0NVd6d2tzcjljSG1veW5UcngzVWZ3cmVyRWJQc2M2Zw": 1798703158.3122811,
-    "https://hcmus.edu.vn/ket-qua-xet-hoan-tat-chuong-trinh-dot-thang-12-2026": 1798703158.3122811
+    "https://hcmus.edu.vn/ket-qua-xet-hoan-tat-chuong-trinh-dot-thang-12-2026": 1798703158.3122811,
+    "https://vietnamnet.vn/cuu-hieu-truong-tung-tuyen-bo-co-100-cach-buoc-giao-su-roi-truong-2590097.html": 1798704098.785801,
+    "https://dantri.com.vn/giao-duc/10-dieu-uoc-bang-tieng-anh-khi-theo-trend-an-12-qua-nho-dem-giao-thua-20261231134357132.htm": 1798704098.785801,
+    "https://dantri.com.vn/giao-duc/sinh-vien-dai-hoc-duy-tan-gianh-giai-nhat-cuoc-thi-hung-bien-tieng-trung-toan-quoc-2026-20261231135258963.htm": 1798704098.785801,
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE45M3NWcG9laXBwclpPVlF1UUZBRi1maC1CN1VqZXJURnU4THRNRElkRVRKaVptMzlOUjRhMUpGR0ZrU3JoRzYza285eGZ1Yno0Smx5aEp0c21LSnAxWk5IelNjUUxoRXJudlFoY1lCX2xwY3ZPRjU4QUdwRmc": 1798704098.785801,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKRDJYUmtMVWxsdl9tOGQyNjdnS2NXc2wxMnhYajE2NGJsQlpxbzhWcExhUDk1UmNnUURqYkpybktQNDF5NVo4OElNWDJGUTFMRmRIc28zZHo2QWxZSjU2MHhka0hXdU54djNOYnNwTy1fZ2ZKaUE": 1798704098.785801,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYnhPbjdBRjhTdnZ3b0tMeTgyeGZMMXl3TVgxWHZpNTM3ZDZYVWhfMWdiaUplZkJWMXNRaXFkdHlBSHI3ZWtYa3NaNzNENDdEUHVOQU85V2xDSno2bzRudWhRdnlUNk8wbHNKZ3BqVXZ1YWwzbUE": 1798704098.785801,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BeDJyekdKdFYwbG5mbXoyazVzNHYwOVJzMnJPYXZVYkplQkRocFhILXNBTTdpOC1PSUJ4UDgwT3hHTmJ2em5fNkduRjNCNU5fZjQxUUVDcU8wNHVRT3pvTWFUN0NUY09ET2hHVGd2U0tvSnRJTUE": 1798704098.785801,
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbUpHMUxZZXVpTDU1a1NVME8xYl80MUU3ckVzQWR3WGhoUGpvN2JfUTN4bGROV0dMVllDaGF4aHhZeDExUjg5QWVYQUZuX0FCYzNjWjBYbXJkNTBDNzVEcXk2Z1hyMnRLYXVXN3pwYVg5UE5wUDYxaE5BTENtZVp1cWpyMk82aDZhNkNuN3NBXzlEenlxbE9PS3FGdmpBVEx2UmlWenVjOExBOFZYTjdJbTBsNUh0d3Rfb2dTaw": 1798704098.785801,
+    "https://hcmus.edu.vn/lich-su-dung-phong-hop-tuan-04-01-2027-den-10-01-2027": 1798704098.785801,
+    "https://dantri.com.vn/giao-duc/hoc-vien-canh-sat-nhan-dan-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261231134057931.htm": 1798704137.4003048
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -3955,25 +3965,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431767479286895\"",
+      "etag": "W/\"134431776463573847\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"de4eaafdf298dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 06:48:49 GMT",
+      "etag": "\"71ffaa74fb98dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 07:49:25 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7973d6e97f4245596e8d31e4640a9e32",
+      "etag": "338906f282725afac14618d1774cf8d9",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "56963c05a5d6c8ff1f7dbf4194ac716b",
+      "etag": "7a8e7a20cd5899cc9119023bb4fe4516",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3991,7 +4001,7 @@
       "alerted": false
     },
     "https://neu.edu.vn/feed/": {
-      "etag": "\"f7d4f78ad8a1d62671cc67b2dd742333\"",
+      "etag": "\"763cdf1d0e98dc9704e87c0742955a32\"",
       "modified": "Thu, 31 Dec 2026 03:21:07 GMT",
       "errors": 0,
       "alerted": false
@@ -4569,6 +4579,24 @@
         "truong"
       ],
       "ts": 1798702320.5371032
+    },
+    {
+      "title": "Học viện Cảnh sát nhân dân công bố phương thức tuyển sinh năm 2027",
+      "tokens": [
+        "2027",
+        "bo",
+        "canh",
+        "cong",
+        "dan",
+        "hoc",
+        "nhan",
+        "phuong",
+        "sat",
+        "sinh",
+        "tuyen",
+        "vien"
+      ],
+      "ts": 1798704137.4003048
     }
   ]
 }
