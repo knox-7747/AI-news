@@ -3808,7 +3808,11 @@
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vQWFTSUEzQ2Q4UGtxaG9xNUZzY2NjVHZvRFNodmhhRk5WXy1tS3h1cDZQNmVZMEYtVk1yX3lLVFVxNjktQUxXeWx5bXZCUQ": 1798672563.9783692,
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFAweFRMTHVJSjVlQmh4c2RkYVhLRDhsbzI2aXJKWW5vRllycjNVTjBNazYwejY0alkxQUxZM1BXdTlxcWJSVUM1ZTNqVk56ZVVScUFnM3Zub0dsQkdaZVRSXzNCLUFaa3pRbXRBTHp0N25kYU0": 1798672563.9783692,
     "https://tienphong.vn/gap-rut-giai-bai-toan-thieu-giao-vien-post1907834.tpo": 1798673479.375271,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsWnJ1TXQ0UXM0WlJmMzh1U0thRzVjMmdSM0xJWm43QXFjbHpkUXBrSmdzVmItc3lHeEprNjRhM1F0cDFVRU11MFRGSXp2ejBJazh0UXFZM2Nydm5VWHVJLUJZNVFtNmp6YlJyLUFBQjRidHJEanc": 1798673547.5426946
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsWnJ1TXQ0UXM0WlJmMzh1U0thRzVjMmdSM0xJWm43QXFjbHpkUXBrSmdzVmItc3lHeEprNjRhM1F0cDFVRU11MFRGSXp2ejBJazh0UXFZM2Nydm5VWHVJLUJZNVFtNmp6YlJyLUFBQjRidHJEanc": 1798673547.5426946,
+    "https://vnexpress.net/chi-tieu-ma-nganh-phuong-thuc-va-to-hop-xet-tuyen-dai-hoc-y-khoa-pham-ngoc-thach-2027-chi-tiet-nhat-5162027.html": 1798675301.106177,
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkFYZ21td0FMY2x4cGtOV1M4a3hJNVdER21SYXN3MF9pLTJ1ZTBEaElUQXl4Rkp4RGx2bmRxTS1CdnlxSTNhcU9hYnhHb3ZtVHdKbjB6ejV2bEo3bzdwM2lUNmU5MEQyeGxPMGpPU0d3UlhsTEJQM2xRalMySm1URE5qM2l3MUxTQTNOeDZlbFpTbWlackMzQ2M0RGRtQU5EazBZaXdWRS1JcWpiZTQwaFM3RXR2VDJZVEVHSEs5RGJYc2tqWTY3cURBeHA3YlNwMnhKaFlsTUxrSklXaE1uaU1tcVBBem5YdllLWE1kZi0": 1798675301.106177,
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUncxT3NKMHBUSDZCYXFjZnZkdTdiaGprVFplLXlQV0VBYldnY1htZ05GR1VZZzhjazNVdUx1X0pCUkZ1SkFoN1g4OVQwa2plc1paSHNLX2piNjd5eTFmWlVYbEltYUpTTXBPQWo0MmYxQVBuTGxWSDNaM0J1bnNIeV9xQ1NmSkJRcGFORnF6SE9DUTNDUnQ3M2ZIM2t6WWoxX2ZjZEROTDMxa1ZsanV1eG9yVm5ob2NybHl5MUNqNmFIRGdVTTFoVC1vWWpJaTFGQ2c": 1798675301.106177,
+    "https://dantri.com.vn/giao-duc/tuyen-sinh-cac-truong-y-duoc-2027-nhieu-diem-moi-ve-phuong-thuc-chi-tieu-20261230222958952.htm": 1798675332.736362
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -3830,25 +3834,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431478818581733\"",
+      "etag": "W/\"134431488225147735\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"975c7930b498dd1:0\"",
-      "modified": "Wed, 30 Dec 2026 23:19:16 GMT",
+      "etag": "\"7d62a561b898dd1:0\"",
+      "modified": "Wed, 30 Dec 2026 23:49:17 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d0abe82111f6f2073e460a6a1cb5c41a",
+      "etag": "179c99c9c361fed04df0078a57bcd4f6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ead454642c7381913ba8c34d97ca49d4",
+      "etag": "1d02550c9404d270e89119408679d6c3",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3916,7 +3920,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -4365,6 +4369,20 @@
         "quan"
       ],
       "ts": 1798671730.5386395
+    },
+    {
+      "title": "Tuyển sinh các trường Y Dược 2027: Nhiều điểm mới về phương thức, chỉ tiêu",
+      "tokens": [
+        "2027",
+        "chi",
+        "diem",
+        "phuong",
+        "sinh",
+        "tieu",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798675332.736362
     }
   ]
 }
