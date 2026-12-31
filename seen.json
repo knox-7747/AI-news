@@ -3840,13 +3840,20 @@
     "https://vietnamnet.vn/truong-dh-lam-nghiep-cong-bo-phuong-thuc-tuyen-sinh-dai-hoc-nam-2027-2590174.html": 1798685170.6638818,
     "https://vietnamnet.vn/thu-khoa-hv-ky-thuat-quan-su-va-anh-trai-nhan-bang-khen-cua-chu-tich-gia-lai-2590159.html": 1798685170.6638818,
     "https://tienphong.vn/dai-hoc-ngoai-thuong-khong-cong-diem-ielts-nam-2027-post1907867.tpo": 1798685170.6638818,
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXI4QzdaVVhCcnQ0UnphYnFubVRmUDBQb0JQUlhiZGY3LXZULVoxMUdfMHViOENMU2wyaHFrVnVsNkNWNFBRTTdSSkxFY0F6MjlDV2xxYlZ4dWxibDhQVl84OWpTeFdnNjYxR0xYZFl0OGRiUHlZaWpXWUxTWFdqMDItZy0xRUpnRzhTMDRad0cwdDkzbUxz": 1798685170.6638818
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXI4QzdaVVhCcnQ0UnphYnFubVRmUDBQb0JQUlhiZGY3LXZULVoxMUdfMHViOENMU2wyaHFrVnVsNkNWNFBRTTdSSkxFY0F6MjlDV2xxYlZ4dWxibDhQVl84OWpTeFdnNjYxR0xYZFl0OGRiUHlZaWpXWUxTWFdqMDItZy0xRUpnRzhTMDRad0cwdDkzbUxz": 1798685170.6638818,
+    "https://giaoducthoidai.vn/con-benh-binh-hoc-dai-hoc-tu-thuc-co-duoc-mien-hoc-phi-post804733.html": 1798686107.774138,
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkxyeG1TODZlNmw4cGZvYk1kMm9NMnZwbm5hMHVxNjdHOWs0OTVHaFd0RG1lbHp0TzhDZzJ4Y2VzSkhnRWVqWDBTWUNnRHRLNF92OTVrVEl5NlBwam04eVRHa3V0a185cHRVYzBtaHhRN3JtYWR1WDJHSE9UbUNmcHBfYkNCdWRtd21BR0NRMU9YNDRTLTF5d0dVQXFNcU5xTUVZR3dCTERLa3RTSlYtZHQ0NDY3bWU1eUE2MnFB": 1798686107.774138,
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSjBMZWgzV2NuelF4TUlvRllpQVJuS0dtQk12Y1k0LUpkN2FGRS1oYXRZQ2hHUnhOTkJjZEt0U3hPdFhuVXIzdHBORDhQMzVSTWRUYzZsc3lZZmttZUlMUWlxYnV0TUd1TW82QV92WXUtc055WURlVXBqbGlDNkp2MWxXeGxueDluWXdfT0lWWGt6NzZsMnc": 1798686107.774138,
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lUUZiV2NsZmxCcEt3cFNuZl9xZ1M2YXFYY3B1UlpHV3hpUm5POERQTkRwVXotVEVtODZUYVlIWmxJaWN0V2RkVm9uV0ZaSHQtVnN5U2U2d2JJSnJZbnlzcU9lc3V6UTVMZzFPWDJn": 1798686107.774138,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5PLUFFNzBnTmU0TkRNZU12Y0J5a2tvck1JS0VPbVZTZm01ZVhHMlFoOTcxVXhmSVNBOVFfT1AxZGZNU0NlUmNzTzBCUkZ0TGpBVElKT0xudVpxdGh2ZmZsNzdzMmlmUnNpQzRUZnk0ZlBfdw": 1798686107.774138,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1WTkM1OVI5VE1KbnY1b2lqV1dMWThFTDNjTkJSWmJLN1dyYnlsaWZyMi1HNS1RZTR4QVNrSUlVQjdwbmVhTml5cTRQdDJndzdyU0wtMDFtNUR5c0xYRHUyYmRFRlZFcmY1OVNraU5DMmREZw": 1798686107.774138,
+    "https://hcmus.edu.vn/gs-ts-chau-van-tao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan": 1798686107.774138
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -3862,25 +3869,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431586952986684\"",
+      "etag": "W/\"134431596491432611\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"316d7fabcc98dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 02:14:30 GMT",
+      "etag": "\"8d50e758cf98dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 02:33:40 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ce5376570379c1c234fc2e56799b7fab",
+      "etag": "650945864d53f3212993322ba6646b4d",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "67b740990d5e08129a3a98cbb81675d4",
+      "etag": "dc157ad784554ac4baef8325fdb743b6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -3948,29 +3955,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 2,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798666311.5866728,
   "recent_titles": [
-    {
-      "title": "HƯỚNG DẪN THÍ SINH TỐT NGHIỆP THPT QUÁ 3 NĂM TÍNH ĐẾN NĂM THI HSA NĂM 2027",
-      "tokens": [
-        "2027",
-        "dan",
-        "hsa",
-        "huong",
-        "nghiep",
-        "sinh",
-        "thi",
-        "thpt",
-        "tinh",
-        "tot"
-      ],
-      "ts": 1798513334.9407592
-    },
     {
       "title": "Nhiều ngành tuyển sinh 2027 của HUNRE thuộc danh mục ngành trọng điểm quốc gia",
       "tokens": [
