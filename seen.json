@@ -4033,7 +4033,16 @@
     "https://vietnamnet.vn/truong-dh-cong-thuong-tphcm-cong-bo-phuong-an-tuyen-sinh-nam-2027-2590473.html": 1798718501.1576838,
     "https://thanhnien.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-khong-xet-hoc-ba-khong-cong-diem-185261231183258998.htm": 1798718533.9132762,
     "https://tuoitre.vn/dai-hoc-kinh-te-quoc-dan-bo-toan-bo-diem-cong-giam-11-chi-tieu-tuyen-sinh-100261231173906631.htm": 1798718533.9132762,
-    "https://tuoitre.vn/truong-dai-hoc-su-pham-ha-noi-bo-phuong-thuc-xet-tuyen-thi-sinh-vuot-troi-thi-spt-tren-may-tinh-1002612311705338.htm": 1798718533.9132762
+    "https://tuoitre.vn/truong-dai-hoc-su-pham-ha-noi-bo-phuong-thuc-xet-tuyen-thi-sinh-vuot-troi-thi-spt-tren-may-tinh-1002612311705338.htm": 1798718533.9132762,
+    "https://thanhnien.vn/tuyen-sinh-2027-truong-dh-kinh-te-tai-chinh-tphcm-xet-tuyen-5520-chi-tieu-185261231182956202.htm": 1798719362.287044,
+    "https://dantri.com.vn/giao-duc/them-2-truong-dai-hoc-o-tphcm-cong-bo-tuyen-sinh-2027-mo-nhieu-nganh-moi-20261231183959213.htm": 1798719362.287044,
+    "https://dantri.com.vn/giao-duc/dai-hoc-kinh-te-quoc-dan-tang-hoc-phi-cao-nhat-75-trieu-dongnam-20261231183915787.htm": 1798719362.287044,
+    "https://dantri.com.vn/giao-duc/bo-gddt-yeu-cau-doi-soat-bhxh-chan-tinh-trang-giang-vien-ao-20261231183740670.htm": 1798719362.287044,
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaRWgtMXY3YU5UeGY4QWQ4UklqZ0FnZ3pXaXlkODVzdFVvWXRLd0k3cjVOYmhwb0k3bC1ROS1lZzlubXBuajBsdHVzaUNPNHFKUk5fNmZvODJ6MlZPNktXbm1zYw": 1798719362.287044,
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yczVxS1NwTmEyLURqLWNJajgyZVBjd3ZuNHhaNldCYl9QZTNSWG96RFJkc2pZdldGYUZnSGNrbmhqbHFJek1BcTZ3ZjNxTkVmeXl6SzkyeUFzOGV6cE1wUzFTaDlSRUF2V1lNZU1GWUE": 1798719362.287044,
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81dElUSUJlTzg2d3c5YlVxbmtISURRZXl6NXZTZHJvZHdUaXFwQW9JZnphM3oyR3JGb3RSbDRuOUE0MnhUZ0FwS3J0OWFIRjUyTGpmM0hPYUdjUjJ5VDBScmItbw": 1798719362.287044,
+    "https://vietnamnet.vn/truong-dh-kinh-te-tai-chinh-tphcm-cong-bo-phuong-an-tuyen-sinh-2590469.html": 1798719391.2464988,
+    "https://vietnamnet.vn/dh-y-duoc-tphcm-cong-bo-phuong-an-tuyen-sinh-2027-2590467.html": 1798719391.2464988
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4055,25 +4064,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431920466283022\"",
+      "etag": "W/\"134431929126758087\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1e89e7d31a99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 11:33:59 GMT",
+      "etag": "\"69c9296b1e99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 11:59:41 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "c91a09d7d00f1680999e0a755b115074",
+      "etag": "417b81afad988a447c180ffa59209aac",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fecf7881d4323828cfaec0538d1011e0",
+      "etag": "5e46b2b54e0b5aa10c8dc3fb6b2f8b75",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4111,13 +4120,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4702,6 +4711,25 @@
         "xet"
       ],
       "ts": 1798718533.9132762
+    },
+    {
+      "title": "Trường ĐH Kinh tế - Tài chính TPHCM công bố phương án tuyển sinh, mở 9 ngành mới",
+      "tokens": [
+        "an",
+        "bo",
+        "cong",
+        "dh",
+        "kinh",
+        "mo",
+        "nganh",
+        "phuong",
+        "sinh",
+        "te",
+        "tphcm",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798719391.2464988
     }
   ]
 }
