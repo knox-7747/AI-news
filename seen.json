@@ -4042,7 +4042,14 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yczVxS1NwTmEyLURqLWNJajgyZVBjd3ZuNHhaNldCYl9QZTNSWG96RFJkc2pZdldGYUZnSGNrbmhqbHFJek1BcTZ3ZjNxTkVmeXl6SzkyeUFzOGV6cE1wUzFTaDlSRUF2V1lNZU1GWUE": 1798719362.287044,
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81dElUSUJlTzg2d3c5YlVxbmtISURRZXl6NXZTZHJvZHdUaXFwQW9JZnphM3oyR3JGb3RSbDRuOUE0MnhUZ0FwS3J0OWFIRjUyTGpmM0hPYUdjUjJ5VDBScmItbw": 1798719362.287044,
     "https://vietnamnet.vn/truong-dh-kinh-te-tai-chinh-tphcm-cong-bo-phuong-an-tuyen-sinh-2590469.html": 1798719391.2464988,
-    "https://vietnamnet.vn/dh-y-duoc-tphcm-cong-bo-phuong-an-tuyen-sinh-2027-2590467.html": 1798719391.2464988
+    "https://vietnamnet.vn/dh-y-duoc-tphcm-cong-bo-phuong-an-tuyen-sinh-2027-2590467.html": 1798719391.2464988,
+    "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-kinh-te-quoc-dan-2027-chi-tiet-nhat-5162434.html": 1798720280.8348813,
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tX1hHeE5MZDI2c2tOdjlrZFNzT1JUSmFXWEZJVU5nX1RNSi1zX1BYNkNzYUZlQVN6cF80anFFbk1WOTRj": 1798720280.8348813,
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOC1oSm1KN2h2TjVjYXkyVFZuVEVqS3NyZzdkU21fdW45UllEcXpfYVZUZEFfZkl6U0ZkN0N1V0wyZk0waHhZMHJBWEVxSGJxd056WGx5LUctQmMwT2lYTHQ0R0sxNGowdFc0d3dFS19ybGgzSkRjTnBvcUNQMDNMQi1tOHhFMV9OSWpaak9pcnltMUNYcU5FVEpydWRBaUJpQnkwRFNzc2VodExHYXBLUk4tMA": 1798720280.8348813,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OQ3p4YWVyN19yN2JZQlk1d1Jua3gtN2g1U21ndWF3SjBzdFo2cjNrZzNCaDFBUXJ3X0VwYlNtRlFPQTBPVlV6bG56SURNS0V2UkN2TmxSWVp1bU44WFAtZk94SDRuZ2dudUFKcFJxTGVHZzFFVXc": 1798720280.8348813,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5bnF4NFd5Nkw4X2ZBdER1bXh1Wm5CUl84U2h4WGdxMGRNTUstS25aNWM5QTRDLUp3T2MwdnJSaGxVekZ5S1lBRWFwRjRqRVZPeTJaalhCSkdaUzNWRTlCeVd3RGZ4cDIwcm1FYzQtMUZRQk9hQUE": 1798720280.8348813,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ienY4OUQ5bTF3Z1REREJ1c3RpVlp6S0dnNW5PZ2x2aEc1T2ZweG1fd3lvbkNycXh5TEhBblZBT0RhcVJhMmtSYUlsX3l5eF81aEgyUkJnVnFQcjVJNDgtYmFOMjV2VkdjSTdJQzdGYU9PZw": 1798720280.8348813,
+    "https://vnexpress.net/dai-hoc-khoa-hoc-tu-nhien-ha-noi-bo-8-to-hop-xet-tuyen-5162440.html": 1798720307.2384932
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4064,7 +4071,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134431929126758087\"",
+      "etag": "W/\"134431938779540461\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4076,13 +4083,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "417b81afad988a447c180ffa59209aac",
+      "etag": "6ed47d15694ca26a360b2f86f88c243a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5e46b2b54e0b5aa10c8dc3fb6b2f8b75",
+      "etag": "d5ccba61de9dbc33c3b9f9fa663dedc9",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4150,7 +4157,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
@@ -4730,6 +4737,22 @@
         "tuyen"
       ],
       "ts": 1798719391.2464988
+    },
+    {
+      "title": "Đại học Khoa học Tự nhiên Hà Nội bỏ 8 tổ hợp xét tuyển",
+      "tokens": [
+        "bo",
+        "dai",
+        "hanoi",
+        "hoc",
+        "hop",
+        "khoa",
+        "nhien",
+        "to",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798720307.2384932
     }
   ]
 }
