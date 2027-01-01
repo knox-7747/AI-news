@@ -4234,7 +4234,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5zdjR6V1phVVFGd1NtWks1SkFCSXN1cmhESWwybVhSMVZkUzd3OVlJN0lmY2cxS2tVZHRwNXlEU0cxOS1kYzRFMzUxajdhQ1Y1NW50aktkbmNtcDR6bjBQMTEzenVoMDd5SGliU1JzSkJ5QQ": 1798779697.3829362,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1hT3NFNWRaNzlUMlF0NHNlaWxsWl9WYmRkd1JVOVREeXlLajJaelJHYmo2Q05qTlBMb2FRZUJhblc2VFZBY1Z3S2NkbThOMVRWNWJucUw4R0dRX1A3Vl9RR245NnFtX2NlQUNSajdzQTZ2QQ": 1798779697.3829362,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5vUDllSHJyZUNQLUZBVDRiTm1tRFpXV0pVLXlxV01ZcDBRckd3aHpCc0dXaUgxZE8zRTFkcFo1OXBRRnV3ci1Vb2d5em1tT0VVLTBBWDVYdlQ3RzZySXhCYloyYVc5dnpHUGliblhSWlYtdw": 1798779697.3829362,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9BbXdoT1pzMmZsN2xzNFZKamJWVTJPZENUWHFaSElvQndJRWZnYjJUUU11MkZIM0hDUGtqTVpnalFaVktSNkZveFd2dmJ3aVdFQk5kSkVSTjhVNTZYNUkwelU4aW91OC1XSXYtc0xzc0ZWUQ": 1798779697.3829362
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9BbXdoT1pzMmZsN2xzNFZKamJWVTJPZENUWHFaSElvQndJRWZnYjJUUU11MkZIM0hDUGtqTVpnalFaVktSNkZveFd2dmJ3aVdFQk5kSkVSTjhVNTZYNUkwelU4aW91OC1XSXYtc0xzc0ZWUQ": 1798779697.3829362,
+    "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html": 1798780556.591352,
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXYwbldjRGYtc0FVSnFzeUFjUHlGSldMX3ZXSnV5VEtMNnBlYzFOSTVORDNaU2FMMk13REsyNkVCeDRnOU9aNkkwSkFiWmpmZ3pUeVgyX2FSc0tmdFc1cFZDZUlYMXJrUENoeFdZMTltWmhoU0dxa3A1NV9IUWJrSWZfQU52RmRROFhMOFlkdFNXSmhZcXNfYXVjZzEwRUNO": 1798780556.591352
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4256,25 +4258,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432532589903021\"",
+      "etag": "W/\"134432541153168128\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1e228ebfa899dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 04:29:53 GMT",
+      "etag": "\"27bfd785ab99dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 04:49:45 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "cc1f03dea1cb0e2123c70b0e125f7f70",
+      "etag": "038ef940b6bf02fb15793e7d83f76f5f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "b0096a840309a0a4fc928650a27fb56d",
+      "etag": "1af93879cb07a89e5361582974869f16",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4349,25 +4351,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798777923.3938138,
   "recent_titles": [
-    {
-      "title": "Triển khai đợt cao điểm về xác thực văn bằng, chứng chỉ trên ứng dụng VNeID",
-      "tokens": [
-        "bang",
-        "cao",
-        "chi",
-        "chung",
-        "diem",
-        "dot",
-        "dung",
-        "khai",
-        "trien",
-        "ung",
-        "van",
-        "vneid",
-        "xac"
-      ],
-      "ts": 1798606928.630831
-    },
     {
       "title": "6 bước xây dựng và chuẩn hóa ngân hàng câu hỏi thi V-SAT",
       "tokens": [
