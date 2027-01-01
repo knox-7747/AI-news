@@ -4274,7 +4274,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9UeF9aNE5rNWhUQ3Z5MDNZd3VNQmxudDVlTXk5ZXU0Y0ttcjlkTEd6b253N1JYa2VjWF9tX2RTemtKY19BRXFTZUZBN0hRUmFpNG1oS0ZfLVRzZlJuWW9PeDg2YU1yeUdzaE5qY1VTdE1Sdw": 1798786892.5493906,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE01Z2dBbm8yeldvSWdGVlBSNk5BM3MzRWRac052VkttczlzSGJ0RnRtMU1ucXh0WkNGWkN5bVpCTEdaUkhzenFQSEtQZVFwMWhYNmdlX25Lbmk3UHVSRG5nbjFOZG9ocVJudGl1Nm1TZUNYQQ": 1798786892.5493906,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9nS19weWF1OVBSQ2Etd1J1YnlTYmcxenFjU3hyWUdnQUpvWTJUcVNJT0lwUF83bXFtcVZHeENaOTFkZV9qWEVSQ3NaaGxuUVFpMDg3bmo2a1l3N1p3cFRFaThUbktjY3RFODFYZTlVcmFidw": 1798787758.0250242,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE00QkFXWUlfQnNBUlhXZWZ2RVBRUzZrWkVmMUlwYmpWMENxMktNc3pEeXpub0FXWXdUX1lNTUV4bnVxZ09iaG9FY1p6M3dhQ2NWeDZoLVBpaVpycHgzWG8xN2diUjhmUHNfa21fdTZOTHRDZw": 1798787758.0250242
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE00QkFXWUlfQnNBUlhXZWZ2RVBRUzZrWkVmMUlwYmpWMENxMktNc3pEeXpub0FXWXdUX1lNTUV4bnVxZ09iaG9FY1p6M3dhQ2NWeDZoLVBpaVpycHgzWG8xN2diUjhmUHNfa21fdTZOTHRDZw": 1798787758.0250242,
+    "https://vnexpress.net/to-hop-phuong-thuc-xet-tuyen-va-bang-quy-doi-ielts-cua-hoc-vien-ngoai-giao-2027-chi-tiet-5162602.html": 1798788678.354866,
+    "https://dantri.com.vn/giao-duc/nhieu-tinh-thanh-chon-mon-thi-thu-3-vao-lop-10-la-ngoai-ngu-20261231104157146.htm": 1798788709.167337
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4296,25 +4298,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432612444203325\"",
+      "etag": "W/\"134432622635922436\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"a1716233ba99dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 06:34:49 GMT",
+      "etag": "\"3f70fd64be99dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 07:04:50 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "66f60c269e47a508e482ba50b92042ad",
+      "etag": "bca31a71f8375ad784c41d9bd2003e4c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "8feea96ff0f994a4b2f2e9471e360c3b",
+      "etag": "9b074030d17dd177a413c6c87a6fc20d",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4352,7 +4354,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -5166,6 +5168,22 @@
         "xet"
       ],
       "ts": 1798785117.9908633
+    },
+    {
+      "title": "Nhiều tỉnh, thành chọn môn thi thứ 3 vào lớp 10 là ngoại ngữ",
+      "tokens": [
+        "10",
+        "chon",
+        "lop",
+        "mon",
+        "ngoai",
+        "ngu",
+        "thanh",
+        "thi",
+        "thu",
+        "tinh"
+      ],
+      "ts": 1798788709.167337
     }
   ]
 }
