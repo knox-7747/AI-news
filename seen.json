@@ -4168,7 +4168,15 @@
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJSTJCQ1lzWnMyaHRCRVVwY3h4RFNoLWNIMkFSWlp0ck9sQjZhNnpmTG9aOWtka2xqd3YxM1NUWjB2dFVGVDhlRF8zNFQ4N0pZR21ndTkwRWdmdlJ0ckVja2NDRDdYcHplNTdxU2dR": 1798759875.887943,
     "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html": 1798760757.5456533,
     "https://vietnamnet.vn/quoc-gia-co-hon-18-7-trieu-giao-vien-de-xuat-tang-che-tai-bao-ve-nha-giao-2590111.html": 1798760757.5456533,
-    "https://thanhnien.vn/phuong-thuc-tuyen-sinh-dh-2027-nhung-xu-huong-dang-chu-y-185261231225813974.htm": 1798760789.2819643
+    "https://thanhnien.vn/phuong-thuc-tuyen-sinh-dh-2027-nhung-xu-huong-dang-chu-y-185261231225813974.htm": 1798760789.2819643,
+    "https://giaoducthoidai.vn/huong-toi-ky-thi-ky-nang-nghe-asean-2027-chia-khoa-but-pha-tai-dau-truong-quoc-te-post804364.html": 1798761691.054544,
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rWV9ERG5PUVkxZWZBajBUX3pqNElsUVp1ZkVvV2lVeXFzZmliZ0diWTBYc254b3VISkVJMXZDRXhIWVBUWVdkRUw4czdhY2F4T2FqTEtnZG1MLTZkZTlVZzQwVmY0VFdCNzBHUEZCOA": 1798761691.054544,
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FX0JSRGdpSVRSencwU25rdFlfZ1lBOTZZTTdaVVluRkZac0dtdWJkMzVBTzNfRjNJR2VMVjFkYnpaQUJQTUFJMXVfT3FGdi05U0E1U0k5LWZkOUlSZnlIN0dkVkU": 1798761691.054544,
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44a1p3aXRIYm1HWkpHaFFqaFhfUWt2TWNtOV9TdFhaQXlVamNaMWU4UFBoT3M0RFAyNDZXNWJlZ1hlanI4YmE5Q1U5NWJxMEtWWkpZdmVwZ2liVjMwTmFnNGJ4NlY": 1798761691.054544,
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YNnZwLTVRUkdDQW5XUTJQRWdFeEVsNHBRV2JtUENZeXRmRXNEdmJjcTZqRGFnV2pxTW5ZdFFOYWw0QXJseGZUNloxMmE5QnZTdTFPTlRqRmNMZkktTW9XVnp1S0E": 1798761691.054544,
+    "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcWhYR19GSzBHZkJ1YmFzajBXZkZWMUhnWmtBb3JVSVJUZVlGeXJkc3FKMElkYmdrOUQ4VWxTX2x5SkNGSWpqekVuZUdWZG9DbHVVQk1WQ2RZMTV0Wmg1VW16NzFwVGZOWGlFaFZpOUl6d0daWTBjZ2VLWElDLU1pcVliWk45cW84T3hDQ3pUTkkyQktsNVo2eW80YnF5c3UyQ3BRb2N0c1hZLWFhYjRwak1VZ184Qm9rNXdFc29vRjBTTl8tUUd1NVFIeHBwVHZjVFFKZUlTdnh5bXlwcnhUTUc4eVFlTlRvaFJuTzMtMWo0U3JJQTFpbFFoVF9MNk5iOGJ2QmYtcU43azdGWHRfQmNEWQ": 1798761691.054544,
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zXzdBMGs1aXN1ZHBDNWVMZkpJa2lwRzN5XzRBR3NpRVZVMUtkRk54TXpWS1JESDd4c21zUnNNc1hwbzdoTlFXLWhGWElrRnhRTzRYS202a3pKOEpWVy1meW0zVE80UQ": 1798761691.054544,
+    "https://hcmus.edu.vn/truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-vinh-du-co-ba-ca-nhan-duoc-tuyen-duong-cong-dan-tre-tieu-bieu-tp-hcm-nam-2026": 1798761691.054544
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4190,25 +4198,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432343032316398\"",
+      "etag": "W/\"134432352567438989\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"44368c637d99dd1:0\"",
-      "modified": "Thu, 31 Dec 2026 23:19:31 GMT",
+      "etag": "\"552dec687d99dd1:0\"",
+      "modified": "Thu, 31 Dec 2026 23:19:40 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ffab824c6a26f6c4938728b2a7ca0a8f",
+      "etag": "ef3335a96da15bc0b330d4bea90927fe",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "2467b908d655dc369cdc4b0f5f77a8c4",
+      "etag": "8ab0657955df968cb634dc58f5301d9a",
       "modified": "",
       "errors": 0,
       "alerted": false
