@@ -4440,13 +4440,15 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE43OXFaZ3pPMDcyVFZzTUxVUmdSdDE4b0ZXcjhkRlVjeDJSMmwtSFczSVZGYUhzYnVyNHM2OXYweHhURFk3RkJUOGNxZ3lpVTR6V05qMTJxUkp1V05FUjFVZm9HSDM5b1NXODBHRDRhTldwdE10Unc": 1798833688.000468,
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRUR4eC1UN0VxSFg1LVphQlNPdG1VQnBBMWU2c1dmbThnNmRXUEFsUjlnd0MzMUN6MUtiV3AwTTdKcUlRejZ4T054R0FtcGdYRm4wekVENXFrUTYxQTR4a01jWmVQMGVOQS1CSnNVRzg4MzhiTGd3RWRxdkx2by1nb255a2ZJUW91SWwyMXNJOHFud0JFcTZldHRVSzA2eVJzUllwZUI3OWFQNjd4Z1puWnBtdVBlVHppM2ZHNER6bVFjUF9OZTd4aEx1Zzc1UQ": 1798835475.9620984,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBScC1RWHU2OXpPRWk0dzdEWmFISDFOUV9YbXBzTV9wUTdOQjlDTHpzLWNxemhEVXdnTEF6VjlPVTVoVnd6WVB0NENtUGRCcmlxTk4xLW9qSG9Ia29zZ2RsNU1TOUdIZzNGREgzZTBEZDUyWklnSVE": 1798835475.9620984,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaTcyS3BzQ29fUHFaZVRXYS1YekQ5eVFURWNMZ3F4YktPbmJETnM2RWpBNkZyRlBZenRYSnppeFBLRGdTOVhCbU9YRFFCZFhCSWFiaUQtX01ZdGZMOWxsMDhzblRXWU8tX2dfTlV6eG9KYnFOSVE": 1798835475.9620984
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaTcyS3BzQ29fUHFaZVRXYS1YekQ5eVFURWNMZ3F4YktPbmJETnM2RWpBNkZyRlBZenRYSnppeFBLRGdTOVhCbU9YRFFCZFhCSWFiaUQtX01ZdGZMOWxsMDhzblRXWU8tX2dfTlV6eG9KYnFOSVE": 1798835475.9620984,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YQTZLejJEdy1FNmVzSHhYalV4Q2pkYkJINzlJUV83dlRyMko5Y19fcnZaemVDRlVHTlVpSUJxbjBYRFQxbjc4NmxKeUt4dG51cV94UWs5bE5aUWV6ejRIdnhRbFRHX1U4MnZDX19Ya1NlQ0JNWGc": 1798836355.1171849,
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEw5RHA1OE1TRWw2VlZLZkxIWW5GUzdYN0dqUEVudDlSMVJTN094ZjBOX3hDcnhNenBVRVVQMXVLdFhobTVfTGZTX19USWE3cktfWGVlMUotSVpOQlIwMjRGLVZKaldoY1BUMFBZSmhBclY1eG55eWlySTVwbnR5SFRMb0RRTjYyMGhrdU54QVZvUEVxc29RcHdjZHllQlc2eU9BbU5sMldnczVm": 1798836355.1171849
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4462,7 +4464,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433089977224083\"",
+      "etag": "W/\"134433099016694520\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4474,13 +4476,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "fdf94139e91bb5ed7af2b12158c24a1a",
+      "etag": "d3866c2ceedbc994e57a453f1b15f1ed",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "954b104a50cd322547962718756c8fa5",
+      "etag": "7dee7c58112c503e0549c6978580e8da",
       "modified": "",
       "errors": 0,
       "alerted": false
