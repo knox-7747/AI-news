@@ -4394,7 +4394,10 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DQm1XVEdqdl90eFVPbVFYLVJrTDBCWUp4TWxwRzlvTVBtV0dsTDZKNFBVUzJXY0JfQUYtRUY5VXREc2w4eF9FWEFDME1WMFJucXlTUktSRzFjcHJEU0hLbTJvaDRxTV9TUU45alQ3b3RTVW0wYlE": 1798812952.9366062,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Wlc3RUQyV04tZ25QSTdsRERRNndaMklvazhNV3JGV0UwZDhqcktMMUFXUmxRNldrVW1uTDd3YVdKTUl6bHlqRVIzdWxGZ0U0QjdDOFRURE1pS0c1VEtzcC1BWW9rcVRLaV9TWHpjRjFfY0YwU0E": 1798812952.9366062,
     "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNRHp5cTJjY01zaU11c2RYNUxzX0gtNGs3TXdQRmNOMFVLemxQdFprcUdHTFRWM3NEZzgzZEpWLUV1ejRDclZabkRHN1oxZ3JocnBQZWN3Y2llU3puX3NPR2ZqNW9iM3lHZzd5NWIwSlBjSU8tUF8tcGVfYVJqV2lrSHRyc2dmYVVYYkdhRVI2RmI1QlBzY3lQWExnRGl3UzFGVmN2dzFTLWdCUkNhZ1ZSeTZtdXVfQVNLckZCbXRVTTZMNWRNaVBMU1hHVGhGbFk2RkpmYVVEZzN4TElGWl8tbkFhaFFMUVAzb1VjeEEydXh5bVV0c3hDX0g0STJKUXFVNFU3NEQzOEtoVUgzazRxUnVJREtHcEhPcWJnWTN2OWtEckNZdjlhQld4eEtLekllZGRwVEVYWVQzTjRBcE56b0lLUHZLeFZBLWVrdlRTa3dObnFpSGZkQTJidVpYemtUS1JPdlp4UjVjQ0FDX0pPUGlxc1o": 1798812952.9366062,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pUUx3Rjd6X05LZmdUeXVncEUtZXVZOHNGUkVJUzVYNVY0OEZxdlhRY0lyck5MeUp6REZ1VVlmNWdtNl9wb1YxdzA2b0J1UW51clhWdmdEMHVqNHpCTldoMVdWcFN5dnpXaHNnLWM5RzVwMDZoV1E": 1798812952.9366062
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pUUx3Rjd6X05LZmdUeXVncEUtZXVZOHNGUkVJUzVYNVY0OEZxdlhRY0lyck5MeUp6REZ1VVlmNWdtNl9wb1YxdzA2b0J1UW51clhWdmdEMHVqNHpCTldoMVdWcFN5dnpXaHNnLWM5RzVwMDZoV1E": 1798812952.9366062,
+    "https://tuoitre.vn/tu-15-2-day-them-sai-quy-dinh-bi-phat-den-10-trieu-dong-xuc-pham-nha-giao-phat-den-20-trieu-dong-100270101183559387.htm": 1798813881.211179,
+    "https://vietnamnet.vn/truong-dh-khoa-hoc-va-cong-nghe-ha-noi-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-2590690.html": 1798813881.211179,
+    "https://dantri.com.vn/giao-duc/truong-dai-hoc-co-3-guong-mat-dac-biet-duoc-vinh-danh-ngay-dau-nam-20261231230558818.htm": 1798813881.211179
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4416,25 +4419,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432864776071859\"",
+      "etag": "W/\"134432874020181725\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"87ba3b3f799dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 13:50:08 GMT",
+      "etag": "\"ff4a352cfb99dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 14:19:54 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "669b6ab06512955e8df5199e87a628d2",
+      "etag": "6a52214ddfb15a4e2c4d70c9842e5c1a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "5ccb08d18124a2aac9f74dba9bf48e88",
+      "etag": "ffd9e38e1db9c3dcead4328c04f30437",
       "modified": "",
       "errors": 0,
       "alerted": false
