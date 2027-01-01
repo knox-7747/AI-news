@@ -4184,13 +4184,14 @@
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazhJQ01vSWhMZ19kQnd3S3F4TVdBWWp6RTZ5dnhaYWgxT3ZKWkZkdFFDdGFvM2ZreGQ3YmRWd1hQUUFnZjV6MlE2SWJsaDJlREF4YV9rMG5RdWVMSWtBMVBaTmZsM1JrOTRUa1lwVGVjMUZDZ2ZjNDdzV0ViUkxLSk41dWplbHdNYU9BX1V3": 1798763474.9011197,
     "https://thanhnien.vn/khi-ai-thong-minh-hon-con-nguoi-hoc-gi-hoc-the-nao-tu-nam-2027-185261225114514365.htm": 1798765292.6822898,
     "https://tienphong.vn/nhung-chinh-sach-giao-duc-co-hieu-luc-tu-thang-12027-post1907992.tpo": 1798766157.0563152,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBwYmg4WjU4NjRSNHc2amE1MldpazVhWmRJXzVXeUtIRGYyOFNTVWFDb0ZfTU5Obk1uZkJQcHBnY2VzSU5EQVJiQTJjb3doZFhqYmliWlZGUmcwaDlQcFhZUVRLdmR5QlhfXzc1MDdYY1N4UQ": 1798766157.0563152
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBwYmg4WjU4NjRSNHc2amE1MldpazVhWmRJXzVXeUtIRGYyOFNTVWFDb0ZfTU5Obk1uZkJQcHBnY2VzSU5EQVJiQTJjb3doZFhqYmliWlZGUmcwaDlQcFhZUVRLdmR5QlhfXzc1MDdYY1N4UQ": 1798766157.0563152,
+    "https://ptit.edu.vn/dang-bo-hoc-vien-cong-nghe-buu-chinh-vien-thong-tong-ket-cong-tac-dang-nam-2026-khen-thuong-5-chi-bo-tieu-bieu": 1798767973.0392725
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4206,25 +4207,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432405699825849\"",
+      "etag": "W/\"134432415371254399\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"64a442678b99dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 00:59:50 GMT",
+      "etag": "\"392cd97f8d99dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 01:14:50 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2f8c44a3c1922d9e5183cfbf5aafd3ff",
+      "etag": "af462c23e111c170e0b2d9fd309386e6",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0abd62c9bb13f17f54e603d28308f0c1",
+      "etag": "5f47997ef3804016c77a8d67eeda16af",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4248,8 +4249,8 @@
       "alerted": false
     },
     "https://ptit.edu.vn/feed/": {
-      "etag": "\"f405edfe180b50136206c5de94af3e13\"",
-      "modified": "Thu, 31 Dec 2026 10:47:33 GMT",
+      "etag": "\"96da09b3c56aa071c265f362ef01a598\"",
+      "modified": "Fri, 01 Jan 2027 01:46:14 GMT",
       "errors": 0,
       "alerted": false
     },
