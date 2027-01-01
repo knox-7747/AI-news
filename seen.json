@@ -4208,7 +4208,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE14ZkhQNHFyY19uZWl2b1gxMURFU1psZXF1TC1LV3MxYXhqRDBlUFBIRHNrYkU5QXg2V05oLWJZYmh5aEJvQmZlcWRSZ20waFpiN0VGaWhlaURPWDBOSUpzU3JaV1Y1LUJJOTllaEp4aTJzdw": 1798772499.768215,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9IT3NoWml2SzVvYTV3WDZVZ0RZczI2UVZBZUtBdTJLVjRScE1Cbjl0MHU5cjdpbENMMTdyZll0Q0U5S1FkNVk4SGRGbmV4cTZIWWNuVzRvUVp0SWo3QmhoeE00ZDhVTnZZRkVNc0ctdGZ2UQ": 1798772499.768215,
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11cTY3ckMycDlpVU1GcnJrS1R1U0xyLUdSQ2lXb3k5WnkwSXNyZ3dlZGZZeDJSTm5LTzEzYkk0NVd6SHJ0WlVRd1NYTkgxTUJfQkJWaVhfc3AweVlSMVJZalJLVzI": 1798772499.768215,
-    "https://vnexpress.net/hoc-phi-dai-hoc-kinh-te-quoc-dan-cao-nhat-75-trieu-dong-5162467.html": 1798772530.2022858
+    "https://vnexpress.net/hoc-phi-dai-hoc-kinh-te-quoc-dan-cao-nhat-75-trieu-dong-5162467.html": 1798772530.2022858,
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzlKaHpCbXVNaG1qRnJOUXF0bHhuNlRXUV9CbjFCY0JnRHNGMjRyUDh0cUdQSVVhblF5VUZQdkk5OHotam9raDdxMEZYdU9wVlpVWXlKV0JzM0R4V0FTSmVJeFlfXzA3X3VmcVYwTkRkQ3A4VGxDOVI4MmEzS3dvSE9HN3FNaWFTZ3NtRHlR": 1798773353.6147003,
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WYm8tbDBoYkFSWDRMRHJTVEo4dzFpYk44SXYzYVRSRTg2ZFNhaC1mT0ZZcE9xd2JFUjZ5TXkxVnUxaFd1S0t6OWpzYlh1Q0thYnJn": 1798773353.6147003,
+    "https://thanhnien.vn/bang-quy-doi-ielts-cua-30-truong-dh-cac-truong-chenh-lech-ra-sao-18526123123035805.htm": 1798773380.4252453
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4230,25 +4233,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432460733309556\"",
+      "etag": "W/\"134432468936466039\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"9aa149469099dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 01:34:42 GMT",
+      "etag": "\"cb51fd2b9c99dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 02:59:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1317095cf030abcd939c17ef708d19da",
+      "etag": "fd9cd3543debbdb12fe5ad6b327cbc29",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a87fcdfb1dcee394ea2f9bb369be412f",
+      "etag": "388f298e6449e272e5632384fcf4843e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4292,7 +4295,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -5077,6 +5080,22 @@
         "trieu"
       ],
       "ts": 1798772530.2022858
+    },
+    {
+      "title": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
+      "tokens": [
+        "30",
+        "bang",
+        "chenh",
+        "dh",
+        "doi",
+        "ielts",
+        "lech",
+        "quy",
+        "sao",
+        "truong"
+      ],
+      "ts": 1798773380.4252453
     }
   ]
 }
