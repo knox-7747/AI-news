@@ -4253,7 +4253,13 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE54MXFTcnhxN2N6em04RWZmY2x6YURheW1iczNfa1E5SGNhV0hJU01MbzlMbWtrMl8yTjU4M0ZkX1VoNmZYUVF0bkxlaEJJXy1ZTjBhUXk3T0YzdnpBMkFLVl9ZX21pNTVJUVhwemFWZ0hQUQ": 1798783293.868124,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5aLWxPekpMaWVFbC1xakdsVklyTE5idDh0WmlFWWVXQ25TbXgza1JMYXZnMUFCRV9kVVJVblgyUm1HZUM4RVR5S1k3SUlrQkFPLTlma19XTDZFN1NsYXZoR3ZPd2FEVlZHRWs2aVpIUHlFUQ": 1798783293.868124,
     "https://giaoducthoidai.vn/mo-rong-co-hoi-hoc-tap-cho-nguoi-hoc-dap-ung-xu-the-moi-post804833.html": 1798783322.2348664,
-    "https://thanhnien.vn/hoc-vien-hang-khong-viet-nam-tu-70-ielts-duoc-quy-doi-10-diem-tieng-anh-185270101115924957.htm": 1798783322.2348664
+    "https://thanhnien.vn/hoc-vien-hang-khong-viet-nam-tu-70-ielts-duoc-quy-doi-10-diem-tieng-anh-185270101115924957.htm": 1798783322.2348664,
+    "https://dantri.com.vn/giao-duc/chan-dung-cac-thay-co-bac-dai-hoc-duoc-phong-danh-hieu-nha-giao-nhan-dan-20261231091006229.htm": 1798784175.3255162,
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNTlkTWN0eTR4cF9BZmxiNDd5MXN4bHJydGpjeVFFbGx6Wmc1TWlPQldsMWFBbWI1LWhlTXZoWUFSZE5zZE9CeWhzaXZ4eHhpMUtTX05pSnhHamplVlNRMUNZMm0": 1798784175.3255162,
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CYV9xUktYZExfNWc4RXg5Y0RUMEVfVmFkMkRqZGctQ2V1cWxZbEh2RUZKaXZac2lXNW9BYllVZWNRYVhRNUlFbjA5RzNLTkJHUEszNjV3cVZ6WE43UnUydTBidmo": 1798784175.3255162,
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Udk5zdVFmZGlfNGJRMzZrTzNkOUxSWmVRX1FTV2ZGN19WclFhVk9xTzRiN1JidXU0NVJkQUJVekJHWlA4a2FxbmNLVEN6RHQzendTOVJHVDlsd1RHS2pVOFBtOA": 1798784175.3255162,
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCOHQ5bGo4U0JtVVFqcWFhOHBvRnJUZkhraF9VVDFuVDNQZVJlUElqSmlqZDdnZ0RQbEpmQ0RPSmkxMlRRbDBhTVRWQzNxcWNJVzliZzBRMzBzUHY3QlM2WW5Rcnl5MDZfcFI4OC1NOUZ1czhJNl9ib0NB": 1798784175.3255162,
+    "https://tuoitre.vn/10-dau-an-noi-bat-cua-nganh-giao-duc-va-dao-tao-tphcm-nam-2026-100270101111239102.htm": 1798784196.8642228
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4275,25 +4281,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432568628787854\"",
+      "etag": "W/\"134432577016635159\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"bc1413d0b199dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 05:34:47 GMT",
+      "etag": "\"ae8cb61b699dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 06:04:48 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a4d356d97209c8cd719b31e059ed5789",
+      "etag": "ee40ae0fdce4ac35f23a70df8ff30c59",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "f0f59a25ff7de01efa7a344e0bc3389c",
+      "etag": "403116f39e14c198bf296ff2041e0804",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4368,79 +4374,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798777923.3938138,
   "recent_titles": [
-    {
-      "title": "6 bước xây dựng và chuẩn hóa ngân hàng câu hỏi thi V-SAT",
-      "tokens": [
-        "buoc",
-        "cau",
-        "chuan",
-        "dung",
-        "hang",
-        "hoa",
-        "hoi",
-        "ngan",
-        "sat",
-        "thi",
-        "xay"
-      ],
-      "ts": 1798610527.4373403
-    },
-    {
-      "title": "V-SAT – Kỳ thi đánh giá đầu vào đại học trên máy tính",
-      "tokens": [
-        "dai",
-        "danh",
-        "dau",
-        "gia",
-        "hoc",
-        "ky",
-        "may",
-        "sat",
-        "thi",
-        "tinh"
-      ],
-      "ts": 1798610527.4373403
-    },
-    {
-      "title": "Đề thi và lời giải môn Toán học sinh giỏi quốc gia năm 2026-2027",
-      "tokens": [
-        "2026",
-        "2027",
-        "gia",
-        "giai",
-        "gioi",
-        "hoc",
-        "loi",
-        "mon",
-        "quoc",
-        "sinh",
-        "thi",
-        "toan"
-      ],
-      "ts": 1798610527.4373403
-    },
-    {
-      "title": "TP.HCM: Để học sinh vi phạm giao thông gia tăng, kéo dài, hiệu trưởng phải chịu trách nhiệm",
-      "tokens": [
-        "chiu",
-        "dai",
-        "gia",
-        "giao",
-        "hieu",
-        "hoc",
-        "keo",
-        "nhiem",
-        "phai",
-        "pham",
-        "sinh",
-        "tang",
-        "tphcm",
-        "trach",
-        "truong",
-        "vi"
-      ],
-      "ts": 1798610854.563884
-    },
     {
       "title": "Chuẩn bị nguồn lực đáp ứng yêu cầu đổi mới môn Tin học",
       "tokens": [
@@ -5196,6 +5129,24 @@
         "viet"
       ],
       "ts": 1798783322.2348664
+    },
+    {
+      "title": "10 dấu ấn nổi bật của ngành giáo dục và đào tạo TP.HCM năm 2026",
+      "tokens": [
+        "10",
+        "2026",
+        "an",
+        "bat",
+        "dao",
+        "dau",
+        "duc",
+        "giao",
+        "nganh",
+        "noi",
+        "tao",
+        "tphcm"
+      ],
+      "ts": 1798784196.8642228
     }
   ]
 }
