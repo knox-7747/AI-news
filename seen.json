@@ -4233,7 +4233,7 @@
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4249,25 +4249,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432505008113394\"",
+      "etag": "W/\"134432514163757644\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7de82322a399dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 03:49:42 GMT",
+      "etag": "\"6826ab54a799dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 04:19:45 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7f5d18c94986364eb80d1d95bd16d3db",
+      "etag": "dd7ce0d98a9751db53b08739fbd45319",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "cd4b6f18787a8fa31088c15b0dcc2df3",
+      "etag": "05e10c75b4c58e2ccc61c3d09bf676d4",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4340,7 +4340,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798753599.7138066,
+  "last_idle_notify": 1798777923.3938138,
   "recent_titles": [
     {
       "title": "Triển khai đợt cao điểm về xác thực văn bằng, chứng chỉ trên ứng dụng VNeID",
