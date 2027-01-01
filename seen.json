@@ -4389,7 +4389,12 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BU0lyek5za3p0MS14bXZ0c2ZZN2czcGk2Nk93WXZGek9yNXAwMmZ2VFZsY1Q0YUJEbXp2SmM3Zy1FS2h0dmRMNmNEaThZNHVIOTI5Zm4xZDljeXg4N05SakdHSHg": 1798809357.40874,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yRlNmTFdjd2xxeE50QzJNdGNLYkNxNUdsZ1l2UDRxYjY1UWxFbzZkcmNGTHpHN2FWMWFtX2dSRkhPUE9IbFpMZ0JFTU54Zy1mdGNvVHJmbTI3aVdzdG50a3NtQjM2eEt4WWxwd0o2NWZleG94Snc": 1798809357.40874,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JejdjeDFmVzVLeFozeFhaTGFRc2ZOTEFZRXQ1X1Z5cHE2ZmE1ejhlM01QY0RHdjQzMW9WT0lzSERweTlYcXVlWVlHeVV3dHVzSTJNN1dNU2s3eWxzS2cyanY0WlhhaFZRdmRGNXVqclFwbUhqZlE": 1798809380.6402225,
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaVlQQVhSYlp6VXhnOWFnOGRKb21zVTFQMDNIcDdXSVI1QmpNUkpncWIyVmJXUG1BMWRMdzZZSkFSQXlZdjlDLWotT29jWEdjVFpVMWk2U3lwOEZy": 1798811153.5658333
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaVlQQVhSYlp6VXhnOWFnOGRKb21zVTFQMDNIcDdXSVI1QmpNUkpncWIyVmJXUG1BMWRMdzZZSkFSQXlZdjlDLWotT29jWEdjVFpVMWk2U3lwOEZy": 1798811153.5658333,
+    "https://vnexpress.net/tau-vu-tru-nao-mang-loi-chao-tieng-viet-ra-ngoai-he-mat-troi-5162670.html": 1798812952.9366062,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DQm1XVEdqdl90eFVPbVFYLVJrTDBCWUp4TWxwRzlvTVBtV0dsTDZKNFBVUzJXY0JfQUYtRUY5VXREc2w4eF9FWEFDME1WMFJucXlTUktSRzFjcHJEU0hLbTJvaDRxTV9TUU45alQ3b3RTVW0wYlE": 1798812952.9366062,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Wlc3RUQyV04tZ25QSTdsRERRNndaMklvazhNV3JGV0UwZDhqcktMMUFXUmxRNldrVW1uTDd3YVdKTUl6bHlqRVIzdWxGZ0U0QjdDOFRURE1pS0c1VEtzcC1BWW9rcVRLaV9TWHpjRjFfY0YwU0E": 1798812952.9366062,
+    "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNRHp5cTJjY01zaU11c2RYNUxzX0gtNGs3TXdQRmNOMFVLemxQdFprcUdHTFRWM3NEZzgzZEpWLUV1ejRDclZabkRHN1oxZ3JocnBQZWN3Y2llU3puX3NPR2ZqNW9iM3lHZzd5NWIwSlBjSU8tUF8tcGVfYVJqV2lrSHRyc2dmYVVYYkdhRVI2RmI1QlBzY3lQWExnRGl3UzFGVmN2dzFTLWdCUkNhZ1ZSeTZtdXVfQVNLckZCbXRVTTZMNWRNaVBMU1hHVGhGbFk2RkpmYVVEZzN4TElGWl8tbkFhaFFMUVAzb1VjeEEydXh5bVV0c3hDX0g0STJKUXFVNFU3NEQzOEtoVUgzazRxUnVJREtHcEhPcWJnWTN2OWtEckNZdjlhQld4eEtLekllZGRwVEVYWVQzTjRBcE56b0lLUHZLeFZBLWVrdlRTa3dObnFpSGZkQTJidVpYemtUS1JPdlp4UjVjQ0FDX0pPUGlxc1o": 1798812952.9366062,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pUUx3Rjd6X05LZmdUeXVncEUtZXVZOHNGUkVJUzVYNVY0OEZxdlhRY0lyck5MeUp6REZ1VVlmNWdtNl9wb1YxdzA2b0J1UW51clhWdmdEMHVqNHpCTldoMVdWcFN5dnpXaHNnLWM5RzVwMDZoV1E": 1798812952.9366062
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4411,25 +4416,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432856449273239\"",
+      "etag": "W/\"134432864776071859\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e52a6deaf499dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 13:35:07 GMT",
+      "etag": "\"87ba3b3f799dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 13:50:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "aa07991612292fcceccf1c0addecd57c",
+      "etag": "669b6ab06512955e8df5199e87a628d2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c2b6215ed20826cc0176d211b2c93001",
+      "etag": "5ccb08d18124a2aac9f74dba9bf48e88",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4473,7 +4478,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4504,25 +4509,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798799503.5281987,
   "recent_titles": [
-    {
-      "title": "Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu tuyển sinh năm 2027",
-      "tokens": [
-        "2027",
-        "chi",
-        "dai",
-        "giam",
-        "hoc",
-        "hoi",
-        "khoa",
-        "nhan",
-        "sinh",
-        "tieu",
-        "tuyen",
-        "van",
-        "xa"
-      ],
-      "ts": 1798639330.5313034
-    },
     {
       "title": "Đại học Ngoại thương nâng điểm sàn SAT, không cộng điểm IELTS",
       "tokens": [
