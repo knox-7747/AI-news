@@ -4283,7 +4283,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5tR0M2RlFfMHp4Q2RkTjJGRk9wbGNIMDlIak1QYTJfdUtQRVBHWlc3U01yZ1ZPeWZ0S1ZqUGNOMkhjRGo2SWZKbl9Ob1J0REJEUzB0VWZIczdzNnVxZ3VsWE1iN1JmZWhwRld0OXdJdXItZw": 1798789557.634828,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wZkVEMzlEMnBWR0RNSHd2Xy00ektLNnNYbEJPeklkOVMzNHMxd1NLSndJaTlFYm9JamVtZnVyOUNObWYxNU9tV09EOHFaWE5VTXZ6QTJQbjVrVDhqOXIwZWJuMjlGb1BUY0N4NEVaZ3RDVWpGQ1E": 1798789557.634828,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5SjVkcUEtYUgwRGVkWWlwb3FBUEJzSUI1NEVMTzVlOUZEWVFZTUNQcGk4anJVN1lHY2pQSmJZWTYyZzd0amhMU1dxaDVua1AxbnVHWEU4RUdvd0MwUmhpZE1ieDJrSnI0aTdGaE9SeUhGZVZLcEE": 1798789557.634828,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE8tM0xCa0RCLVFmQWxwNERMc3FEWi1MbmJzS0VST3NLWDBPZWRuckgxOXg1SkdnOXg4ck9vaF8zVE5rak5pMWZOMmpQdC11NDREX2VidmdIUl9UUlB2cUI2MUlidGhYcFZvdFhXNTNxZzJWZw": 1798789557.634828
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE8tM0xCa0RCLVFmQWxwNERMc3FEWi1MbmJzS0VST3NLWDBPZWRuckgxOXg1SkdnOXg4ck9vaF8zVE5rak5pMWZOMmpQdC11NDREX2VidmdIUl9UUlB2cUI2MUlidGhYcFZvdFhXNTNxZzJWZw": 1798789557.634828,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBVaGxUMXZPUUk3TjJmMWotZTh2aUxDcGZpQ190VlF1eFJmRkhQTzN5MlFpTUxteUdkdl83UmQ1ZHdlaWVKSVRUMS15cGFndXZveFlWRHZEcEs2dnNVZ0FYSXpjWk81aGVGMmtIWGk3SkNrdw": 1798790496.7416046,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBpRFBQTzctRUdMenA1ZThEZU1KUDgyZm11cWRFWnpyVXBpREctYW9zUHZYbnhvVjNMUHJJaGlfNGVZTjJqYTVxbHhKaGk3SEV5WFgtYU5RakJkMDVVeElFYVhlOXdXRmg4UWtubURMb1ZnUQ": 1798790496.7416046,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSMXRQUi1BMkV4bk45YkpNZG1zS25ka1J5SkpsNEpVa0xBcE93c2dXSC05ZmIzZXFlbEZmVFhNb3hoMVBCbkM5TzNpb1hfbnN1STVZUjFZNlVvdlBKaTJMZnNaaTJrak8ydFp0R29QTVpuVFZva2c": 1798790496.7416046,
+    "https://vnexpress.net/doi-soat-bao-hiem-xa-hoi-chan-giang-vien-ao-o-dai-hoc-5162595.html": 1798790521.8336112
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4305,25 +4309,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432630775332326\"",
+      "etag": "W/\"134432640455169093\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"597b9cebf99dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 07:14:56 GMT",
+      "etag": "\"468b80afc499dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 07:49:52 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1e5c280056994d0e4d0f67eb62279595",
+      "etag": "00262d7ff70db2a5a63f2a63492c9711",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a6a147ec1bc5bc99d0d6b44e2a9e2aca",
+      "etag": "6a7d21e24663833d41db1078da9eb8a2",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4398,27 +4402,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798777923.3938138,
   "recent_titles": [
-    {
-      "title": "Xây dựng trường học xã hội chủ nghĩa, hướng tới đổi mới giáo dục toàn diện",
-      "tokens": [
-        "chu",
-        "dien",
-        "doi",
-        "duc",
-        "dung",
-        "giao",
-        "hoc",
-        "hoi",
-        "huong",
-        "nghia",
-        "toan",
-        "toi",
-        "truong",
-        "xa",
-        "xay"
-      ],
-      "ts": 1798616790.909388
-    },
     {
       "title": "Một trường ĐH lớn ở TPHCM không xét tuyển riêng điểm thi tốt nghiệp THPT",
       "tokens": [
@@ -5191,6 +5174,23 @@
         "tinh"
       ],
       "ts": 1798788709.167337
+    },
+    {
+      "title": "Đối soát bảo hiểm xã hội, chặn 'giảng viên ảo' ở đại học",
+      "tokens": [
+        "ao",
+        "chan",
+        "dai",
+        "doi",
+        "giang",
+        "hiem",
+        "hoc",
+        "hoi",
+        "soat",
+        "vien",
+        "xa"
+      ],
+      "ts": 1798790521.8336112
     }
   ]
 }
