@@ -4317,7 +4317,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTFlUzlJR1BsOHZDakFpaXBWMHExbE14d3llT29sN3VIVEZLSEVqTDZScVRVcnJoTFNtX0IzQXAwOGJ0MlhmeTIzTkFTZzJWQkd2ek52LXpzZjhURk5TTXV3RkozUXBhSUI3N3R6bEtiUQ": 1798794957.4245527,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBCWVRwT0o5Q2pkY3dYSlR0eVkxQ3RMcHh4Q1l1YzVlUHloYTA0UU1QWVdwMUh0UFp1T1RMUXN6V1lha2xpcVFhLWg5LW96d0FfVTFFb3JpTXBJZkhuZlpCWXFwTnpvU2ljSGtrXzhyc0NCQQ": 1798794957.4245527,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5vWjJQTk83RTZKT3JzemEyWGh3dE1SdUxZcXpiWkhERC1fZVpKTWtOdGdYR1lzRDY5eGhSS2JFMllLcEVwWnVmY2lnQjJ4V0VWRExMTUlFYjJmTnU1YzJTdkQtUldCLWpWWVN5MDV1ZmVWQQ": 1798795879.7563086,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE82dEJERy1YVGFXY0ItUXZEQWRjLWVUckh6TU1rTnRlVHdsdTBOTUJ3MUk4bERnSTFRRU55dUdaRVZ4b1JvZDNXXzQ0c0I2aVlqdFMzRE41WTF1azBwNFE1c1NycWJTTFVDa2hfMjdLbExydw": 1798795879.7563086
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE82dEJERy1YVGFXY0ItUXZEQWRjLWVUckh6TU1rTnRlVHdsdTBOTUJ3MUk4bERnSTFRRU55dUdaRVZ4b1JvZDNXXzQ0c0I2aVlqdFMzRE41WTF1azBwNFE1c1NycWJTTFVDa2hfMjdLbExydw": 1798795879.7563086,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmdyNE4wTXRzX0hkZTRjTnJVTU5tLWl6WldSWWE2R1BlNjl5aDZqQmNUa0l0OXdPSWFkWXdjS3R5Vjc5WXJzLTFWdFZKcUZCa2NuOGpXOWxfYW1LWG90MjR5N2dkZElGbnJqNDNlUWdVUQ": 1798796756.7952223,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE12NzRFV3hTa1N1bmc2cW11T3pKS2llM2thc1ZSbzMxdWxzdVk1bTBkNEFDN1BzUTE1UlJFRDBacElFZHdCLXZ3STE1SmxneW5pZDRPSDdqVllaTVNFeEotRjJrcjJ5U2VGVVhsZk9qd2IzZw": 1798796756.7952223,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibWVrcFVLMjdxT0dlOFd0cE03VjZ1bC1HQTBhazAtREN0LWhpQU9pbnVrazhKS29DbXhqTXVTd0RNWVl1eEhXUndUa1RyYXBrT05ZTXAyS2ZLSlNWc0RfbFhtYkRhWGNQM2VhUTRqZTFZUQ": 1798796756.7952223
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4339,25 +4342,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432694527683107\"",
+      "etag": "W/\"134432703049205803\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"e16f1e7ace99dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 08:59:58 GMT",
+      "etag": "\"d530b392d099dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 09:14:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "70b03146fe83bf4cb63be622d283281c",
+      "etag": "d777534a3dccf930ddf1b6f9ea0fd870",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "86bf3f80e150da5137dac0737ff130e6",
+      "etag": "3b6e6528897c30ea10119746d01bd10f",
       "modified": "",
       "errors": 0,
       "alerted": false
