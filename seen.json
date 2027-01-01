@@ -4451,7 +4451,10 @@
     "https://tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm": 1798841770.4935966,
     "https://vietnamnet.vn/y-dai-loi-la-ten-goi-cua-quoc-gia-nao-2590354.html": 1798841770.4935966,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBReWxxWFZGazI0MW1XMGpYMlhJOVlWX1NIVWttMWdaSlV1SmRuRHRhOHZOV0toN2ItTWNiaVpNZkRzME9uTnF6Y09nMmVnUkRJejRIcXVqWkVVVnk0RHhzZTZIekU3TkMyOVZYLW5rT0NMOE5CSFE": 1798841770.4935966,
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0JPazk1alJOTXBLbUlPRllOMVJZOG5DRjMxVEJqcjJiTmVLN0psVU0tOXJWWlNJc3IxWDAyZ214MkR5bDhGTFYxUzVtNmpUREE3T3h1TkN2M1dHSUpjdE1oUWJTWW1mbDJUVXFfX0M5bEZUeWxENjY0b1RLRFc0VnhxdTBmRGg1Ui1aLXRtYjFMM1dZMEt6TE9COFFkemJiMUdkcUlvQW1wUFU": 1798841770.4935966
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0JPazk1alJOTXBLbUlPRllOMVJZOG5DRjMxVEJqcjJiTmVLN0psVU0tOXJWWlNJc3IxWDAyZ214MkR5bDhGTFYxUzVtNmpUREE3T3h1TkN2M1dHSUpjdE1oUWJTWW1mbDJUVXFfX0M5bEZUeWxENjY0b1RLRFc0VnhxdTBmRGg1Ui1aLXRtYjFMM1dZMEt6TE9COFFkemJiMUdkcUlvQW1wUFU": 1798841770.4935966,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUzlSZGEya2FjRmxPbVNPUElYbkNsUkYxMFdMMGRsa2VJbXEtMnl3T2xybUh6Yk9wLURzaXluRWx6MHJCWTl1cEdmdXpSRXllMlNhMFEtbUFMLWZXcUxxdnpidHZNekt5MDMtOXdFWDJhS0VZX1E": 1798842676.2882018,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxaGFVSk1VYldrT1RJUTZ1VVBvRVQ4eFliV2Z2NVBNeWtwN0MzUGctQW5uclJKTlppQVFsMzBnZ2txb3BCQWpZblh4N3pTeEpuZk00RENfOW5oZkk2amRnNnBja2diUE1sX3lTU182M3NQS3pULVE": 1798842676.2882018,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE82b0VyMkpaUXh0YU1IOVNIb2FkeldfM1JsaGZXNUhXaktiUTE2T0VCOXdnaGJKblplME14M3k1aXdkRVNfY1N3V0VxQ1I1NE9XcEtkaWJ4Rk9YMm00NmQ3bEZwZDdveXVxTFJJbzFKZXlKalZjb1E": 1798842676.2882018
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4473,25 +4476,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433153478287865\"",
+      "etag": "W/\"134433161917871056\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "W/\"966b43389add1:0\"",
-      "modified": "Fri, 01 Jan 2027 21:35:26 GMT",
+      "etag": "\"158d97963d9add1:0\"",
+      "modified": "Fri, 01 Jan 2027 22:15:20 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "cd399e6cce864989297d0f0e5ab47e61",
+      "etag": "5bede368f6b737ba88fdd06635ea72a2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "a29cd517e2cba86a780e3909981da602",
+      "etag": "621fc938249e4e252ba82027c77e7098",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4559,12 +4562,12 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798821103.3313065,
+  "last_idle_notify": 1798842703.021096,
   "recent_titles": [
     {
       "title": "Hơn 40 trường đại học trên cả nước công bố phương án tuyển sinh năm 2027",
