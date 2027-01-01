@@ -4223,7 +4223,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1kV21BUE1VOERmcFFCNE4xU3V6RHM0TUhpTkhEUlpRNHFfT0VNenltSnhzajRXdXJGUzZhcEs0R1ZlcjUxS0RtQ243Y3Z1SnNEU2p1NjNzU2VaOXdXU3hqYWJlZWs2SEpJSDRRYUo1bTlSZw": 1798776099.4037402,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9uUmtqeUVBdHBhVkhNNXZ5YTJlNzBLendYTkZQQ295YXhTZVU3M3Ztci1yX2pRNFJ3YmhqeGp5RVJvRUUtdmlhRVloSC1CejJkejJpdi1XTi1qU2hLX1V2cUU0UzVNenliem1SSzJyRzJUUQ": 1798776099.4037402,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9OY21MV1VKc3RVdEFGaUU2bnVCU2l6bnVzYUJyZ085MG95SXU4NG9NSE91U1l1VVN4STRSN19KRTNWNVRqZ1duMXA0cWFIZENGemU1WjRPWmxxZUI4MHIzckZXbUVqSXhHVXlCajRrMnZGUQ": 1798776099.4037402,
-    "https://tuoitre.vn/hang-loat-truong-dai-hoc-thay-doi-phuong-thuc-tuyen-sinh-2027-va-nganh-hoc-100270101100306222.htm": 1798776123.4991074
+    "https://tuoitre.vn/hang-loat-truong-dai-hoc-thay-doi-phuong-thuc-tuyen-sinh-2027-va-nganh-hoc-100270101100306222.htm": 1798776123.4991074,
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHBWS2ZHb2lDbnZyRm1CcVU4bDZaVjhZZC1odlFjVW5SRGw2MnVmcG9RN1dqbFFXZi1JbVB5M3FsaDNYUW9ZNHA0SmoyQkltWXIwTWRDMksyWjdmRVB0XzI5bEtyTXFLTUNqRUJ4c3kzZXNjdGE5STdreWRJVTNtVnZsb0l3RUdqUF9Oa0VFbEprUzBicnFYbU1OZ25TUWExN1ZyVVNCanUtMFEtY202YjAwNA": 1798776960.2743711,
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TdlJ6RWs5THMtTmo5SS1IeWFNU25COTh0WVd2LV9NM3MydHc1WWRLM0tldHp3MkxVZDBRRXhtbDVmeW50cFZPSFhlTGlyUU10TU1JYXpuYndTTTVpd05tNl9iaw": 1798776960.2743711,
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OUDloYm8xcmVuRE1TNGROcXNUUnR3VUZ5dzJ0YjluQjZIZDJFYjNybDlQZVNDMWRMdTRLcWJHcW1HRTR6VV9KQ2EyS2FSY1dvRGc5MDlDbVFWSEdEc1Z1ZlFGNEM": 1798776960.2743711,
+    "https://tuoitre.vn/truong-dai-hoc-ngan-hang-tphcm-giam-con-4-phuong-thuc-tuyen-sinh-tro-lai-xet-hoc-ba-100270101110054104.htm": 1798776990.4692354
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4245,25 +4249,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432496420852944\"",
+      "etag": "W/\"134432505008113394\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"479cecaa199dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 03:34:44 GMT",
+      "etag": "\"7de82322a399dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 03:49:42 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "959605da81e324c4a4a02066388cd484",
+      "etag": "7f5d18c94986364eb80d1d95bd16d3db",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3f0fb7e1d2f463da09bcc08957909c9a",
+      "etag": "cd4b6f18787a8fa31088c15b0dcc2df3",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4307,7 +4311,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4331,7 +4335,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
@@ -5146,6 +5150,27 @@
         "tuyen"
       ],
       "ts": 1798776123.4991074
+    },
+    {
+      "title": "Trường đại học Ngân hàng TP.HCM giảm còn 4 phương thức tuyển sinh, trở lại xét học bạ",
+      "tokens": [
+        "ba",
+        "con",
+        "dai",
+        "giam",
+        "hang",
+        "hoc",
+        "lai",
+        "ngan",
+        "phuong",
+        "sinh",
+        "tphcm",
+        "tro",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798776990.4692354
     }
   ]
 }
