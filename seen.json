@@ -4424,7 +4424,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUGNhQTVjeVFKcl96bnFlTWszazZmV1RhbFlWa3BPa2dXM01IX25kSzZ6azFBbWxET3BuOWR6bjltM21jYkI1endGRks3RlhTd1JIeENVcGxRb3NYNkFld1YwemVRTmVxdzczNWtMN0dxUQ": 1798824680.8418121,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWGQtXzI5dnZaUVNuMzFJcVpwLS1MZzF5dW5KcDRpMVJJWE12WEdMMVpENDhOTXpmaGlycmM0SDNNQVB3UEhqbmtxN090UzV2Z0tKc2FZX1Y3elZzTjNnWFdhSUxwTE14ZWpCdVY0Y2hvTzhtY2c": 1798824680.8418121,
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55QjBwU0ZJejFyemdqSHAySUFHeHB4MVl0WV9HQmdkd2hxTXpoZlRCQjUwbEd2RDJpc1Rnd3J6WTVQLW1ocW9iVEtWTW5sQmh6MWc": 1798824680.8418121,
-    "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html": 1798825572.1298182
+    "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html": 1798825572.1298182,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lWHZwR0ZxeVp1TGtxaUhNNjNYWnBtb181NC1xWHl5UmpaX3pxMFI1UXhJVWNjLXVBWWpobzRsLUdzald1MG11cFFLY04tZklWb1NxdWVPYUJPaVdYMnhiNUZDbFBYOHR6bTZJa19yWUFoQ2NRanc": 1798826490.9691796,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jYUVrZkYybHJrY0VLbVNjbGhEMklZS2ZKZ3J6WFllTlVjb09kODJGVmlma25TOTZFd1RGd0xnenhRazJIc001NjROak5lQUMzQ2JYOXFzZzJNS0tHUnB6RlFVNDE4VWRhdW1GeVJiWFE4aTFkVGc": 1798826490.9691796,
+    "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUHhVN3BGelZLR3Z3d1U3aE5lWFhoLXZSRk5MbkdJZ20xMXhQVmsyc09hWHNDTDdoaEZGQWNCSzRCcVprVTFoSGUzN3VPVUF6eFhUeHFJOVdlYVZyQmtia1h3V29aTEt3NHBqbG1mM29hUW9Sa2dZYnJlZGxMTGU2b3Nwakp2ZC1YeE5iczh6ZDlWcWJuMW9XY2JkaTYxNFhJbGlUTkE1VllDTTY5Rm1zaXN2ZUtCSGFPS1pfbUpiWm04eFc1VkE1SU5JdG1PSHVTQ3V4UVpiZXF0dnNQblRyTmM5RGtSVzV3NGRjUG94X1I2S0lmcEwzOWk5VGJoSXdtRGlaTFVNdjdwM0xJbmlUOEQ0WQ": 1798826490.9691796
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4446,25 +4449,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432990529278413\"",
+      "etag": "W/\"134433000716034003\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"d6fcf2a7139add1:0\"",
-      "modified": "Fri, 01 Jan 2027 17:15:10 GMT",
+      "etag": "\"ca495a84189add1:0\"",
+      "modified": "Fri, 01 Jan 2027 17:49:58 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a847e3803c45ea1745bb68e8a05c5b98",
+      "etag": "5ae877c1597cbdec89dfe92dfb69c597",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "3b475b0f1b4d57c68e3158fa3880048d",
+      "etag": "19827b422874af3fbae0b18e250b3ede",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4502,13 +4505,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4532,7 +4535,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
