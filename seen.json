@@ -4259,7 +4259,11 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CYV9xUktYZExfNWc4RXg5Y0RUMEVfVmFkMkRqZGctQ2V1cWxZbEh2RUZKaXZac2lXNW9BYllVZWNRYVhRNUlFbjA5RzNLTkJHUEszNjV3cVZ6WE43UnUydTBidmo": 1798784175.3255162,
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Udk5zdVFmZGlfNGJRMzZrTzNkOUxSWmVRX1FTV2ZGN19WclFhVk9xTzRiN1JidXU0NVJkQUJVekJHWlA4a2FxbmNLVEN6RHQzendTOVJHVDlsd1RHS2pVOFBtOA": 1798784175.3255162,
     "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCOHQ5bGo4U0JtVVFqcWFhOHBvRnJUZkhraF9VVDFuVDNQZVJlUElqSmlqZDdnZ0RQbEpmQ0RPSmkxMlRRbDBhTVRWQzNxcWNJVzliZzBRMzBzUHY3QlM2WW5Rcnl5MDZfcFI4OC1NOUZ1czhJNl9ib0NB": 1798784175.3255162,
-    "https://tuoitre.vn/10-dau-an-noi-bat-cua-nganh-giao-duc-va-dao-tao-tphcm-nam-2026-100270101111239102.htm": 1798784196.8642228
+    "https://tuoitre.vn/10-dau-an-noi-bat-cua-nganh-giao-duc-va-dao-tao-tphcm-nam-2026-100270101111239102.htm": 1798784196.8642228,
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc05EU0xVMV9wUExEOVZHZzhpTnFYSTRVNWhLTVhxQlVNS3JMVjNWdTlNZ20yTXAwZXVqT1hKRWFlbFF4LWpaV20zVmJXVlZ6MXpkY2t3MHd1TEZzTGRIR1RPVWxkblk5bldwNjBfZWdOS2pPa2t4VXdCbFhJRy1TRjByenVDaE9YMmgtNGJNOC1MZw": 1798785096.8101878,
+    "https://news.google.com/rss/articles/CBMimwNBVV95cUxNWHlrWDJiVXpTTG9kclBXSnMwSW43cWJrRGl0aGFPcS0tWDU2d2JWT3gzYlRQUmY3TURudnUtcjJCZWRZQ0N5RTAyanJSSWpPdXhzaHpwSEt3M0FPZ3UzbEE5Rjk2d1N6aWR3dUxhdWZkbmtEeXE5YzE2YTBNbExuT0VnakM0WnVjNG5DcmZ5dWp3YzRnUnN1UmdHdTFwdmRLVmtUOWZWY1QzYkFGcnFfMzlNbzY3UTctYWxXNHl1YXY2cGVyeWJFTzFNTnN1UHRFNkhEZW1aQmxHYzZRTFpnYmR3YThxRWZBa1BoMm5VOERaZmxmTzgycTk3RlM2LU92d0ZYTFc5SmZwWUdWSUV0RGZ0S1FQREMzRHFPQl85RTZBcWdPRGJWUzFDWHJaTG0tV1g3MVlmak1YNHVURkt5Z1NVT01XMWVvNG9NMnBjck1YZ2lxS0ozRVRTTnhCQ1hWVG11UExrZ01kaWJ6Y0FLUFM3SWljNkhSeElDMXNYX0R5NGpnN01KOEhJTXgtWnZDZ1p3QVVmLWZwdHc": 1798785096.8101878,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFB3dlhrT19kQ1NLLWR1cW16TUotVG1IVEVhcFM0N05pa0U3WS13QkRJc21ld2NkU0FMdTg0Z2xYOXlhMUVGRG5MU1pYdmI0VXBPOThmTmp2UzNuXzVHMnBiM2xmMkFrQ0F2c2dVUmVfZ1l5dw": 1798785096.8101878,
+    "https://thanhnien.vn/truong-dh-ngan-hang-tphcm-cong-bo-dieu-kien-xet-tuyen-hoc-ba-nam-2027-185270101125641943.htm": 1798785117.9908633
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4281,7 +4285,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432577016635159\"",
+      "etag": "W/\"134432586457109773\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4293,13 +4297,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ee40ae0fdce4ac35f23a70df8ff30c59",
+      "etag": "36b882b19a79ca618833b41f7c95d025",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "403116f39e14c198bf296ff2041e0804",
+      "etag": "3fd47bc0cf59d1ca9b5c4d0fd4dc74b6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -5147,6 +5151,26 @@
         "tphcm"
       ],
       "ts": 1798784196.8642228
+    },
+    {
+      "title": "Trường ĐH Ngân hàng TP.HCM công bố điều kiện xét tuyển học bạ năm 2027",
+      "tokens": [
+        "2027",
+        "ba",
+        "bo",
+        "cong",
+        "dh",
+        "dieu",
+        "hang",
+        "hoc",
+        "kien",
+        "ngan",
+        "tphcm",
+        "truong",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798785117.9908633
     }
   ]
 }
