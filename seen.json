@@ -4287,7 +4287,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBVaGxUMXZPUUk3TjJmMWotZTh2aUxDcGZpQ190VlF1eFJmRkhQTzN5MlFpTUxteUdkdl83UmQ1ZHdlaWVKSVRUMS15cGFndXZveFlWRHZEcEs2dnNVZ0FYSXpjWk81aGVGMmtIWGk3SkNrdw": 1798790496.7416046,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBpRFBQTzctRUdMenA1ZThEZU1KUDgyZm11cWRFWnpyVXBpREctYW9zUHZYbnhvVjNMUHJJaGlfNGVZTjJqYTVxbHhKaGk3SEV5WFgtYU5RakJkMDVVeElFYVhlOXdXRmg4UWtubURMb1ZnUQ": 1798790496.7416046,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSMXRQUi1BMkV4bk45YkpNZG1zS25ka1J5SkpsNEpVa0xBcE93c2dXSC05ZmIzZXFlbEZmVFhNb3hoMVBCbkM5TzNpb1hfbnN1STVZUjFZNlVvdlBKaTJMZnNaaTJrak8ydFp0R29QTVpuVFZva2c": 1798790496.7416046,
-    "https://vnexpress.net/doi-soat-bao-hiem-xa-hoi-chan-giang-vien-ao-o-dai-hoc-5162595.html": 1798790521.8336112
+    "https://vnexpress.net/doi-soat-bao-hiem-xa-hoi-chan-giang-vien-ao-o-dai-hoc-5162595.html": 1798790521.8336112,
+    "https://tuoitre.vn/hoc-sinh-truong-vung-ven-tphcm-lan-dau-co-du-an-thi-khoa-hoc-ky-thuat-cap-quoc-gia-100270101085357443.htm": 1798791361.2437294,
+    "https://tuoitre.vn/nha-giao-nhan-dan-chau-van-tao-42-nam-vun-dap-tinh-yeu-khoa-hoc-100270101121246454.htm": 1798791361.2437294,
+    "https://tuoitre.vn/tphcm-767-giao-vien-rot-oan-vi-loi-cua-don-vi-so-giao-duc-xin-bo-sung-chi-tieu-100270101130818749.htm": 1798791361.2437294,
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sXzV4TlpZN3RKTzZOUWVEdjNFUFRkdHJmekx5SENHSVFSZmZIQ2NOeEN1T25JNXZoTFpURlEtSFo2c1hLLVZ1NExIODVuSGVqTzEzX1BacGNOTG9rQ2t1SURZS1RQUnduNHpmc3FHMW0": 1798791361.2437294
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4309,25 +4313,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432640455169093\"",
+      "etag": "W/\"134432648513323921\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"468b80afc499dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 07:49:52 GMT",
+      "etag": "\"7aa777c5c699dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 08:04:48 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "00262d7ff70db2a5a63f2a63492c9711",
+      "etag": "5d29cb51fc8caa14204a4b1c4ca3c40e",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6a7d21e24663833d41db1078da9eb8a2",
+      "etag": "52b8482847df5b6e63f25576da0df851",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4365,7 +4369,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
