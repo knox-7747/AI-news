@@ -4212,7 +4212,8 @@
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzlKaHpCbXVNaG1qRnJOUXF0bHhuNlRXUV9CbjFCY0JnRHNGMjRyUDh0cUdQSVVhblF5VUZQdkk5OHotam9raDdxMEZYdU9wVlpVWXlKV0JzM0R4V0FTSmVJeFlfXzA3X3VmcVYwTkRkQ3A4VGxDOVI4MmEzS3dvSE9HN3FNaWFTZ3NtRHlR": 1798773353.6147003,
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WYm8tbDBoYkFSWDRMRHJTVEo4dzFpYk44SXYzYVRSRTg2ZFNhaC1mT0ZZcE9xd2JFUjZ5TXkxVnUxaFd1S0t6OWpzYlh1Q0thYnJn": 1798773353.6147003,
     "https://thanhnien.vn/bang-quy-doi-ielts-cua-30-truong-dh-cac-truong-chenh-lech-ra-sao-18526123123035805.htm": 1798773380.4252453,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5qdGY2VzNEV2Z1SDlUR3NaYllzYmRQOHZ6QnlDQnFqNDFNZENtUlg0RXhiZ3RtelphRWZDYWtraFJ6ME5yMmtQZGlmcEg3LWhjYWZFRmlFU0hjWjZWcThJNXA1M3JERHJLeEI3Uk5TZGpBdw": 1798774277.527966
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5qdGY2VzNEV2Z1SDlUR3NaYllzYmRQOHZ6QnlDQnFqNDFNZENtUlg0RXhiZ3RtelphRWZDYWtraFJ6ME5yMmtQZGlmcEg3LWhjYWZFRmlFU0hjWjZWcThJNXA1M3JERHJLeEI3Uk5TZGpBdw": 1798774277.527966,
+    "https://tienphong.vn/tuyen-sinh-nam-2027-dai-hoc-phia-nam-doi-cach-tinh-diem-them-dieu-kien-xet-tuyen-post1908218.tpo": 1798775188.9788606
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4234,25 +4235,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432478710921874\"",
+      "etag": "W/\"134432486489506881\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f8a458f29e99dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 03:19:44 GMT",
+      "etag": "\"479cecaa199dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 03:34:44 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "05e1b7466019bad7b1cb84ae1c0d30c7",
+      "etag": "78599e77359ff38de89a76850c6a29dc",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6eb6ba3e790bbafce936b6a5b548dbe4",
+      "etag": "1bfdd55d7c6fefe7e5bc2e0aa6931c0e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -5097,6 +5098,26 @@
         "truong"
       ],
       "ts": 1798773380.4252453
+    },
+    {
+      "title": "Tuyển sinh năm 2027: Đại học phía Nam đổi cách tính điểm, thêm điều kiện xét tuyển",
+      "tokens": [
+        "2027",
+        "cach",
+        "dai",
+        "diem",
+        "dieu",
+        "doi",
+        "hoc",
+        "kien",
+        "phia",
+        "sinh",
+        "them",
+        "tinh",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798775188.9788606
     }
   ]
 }
