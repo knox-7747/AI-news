@@ -4411,25 +4411,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134432846554325155\"",
+      "etag": "W/\"134432856449273239\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"58d99dd1f299dd1:0\"",
-      "modified": "Fri, 01 Jan 2027 13:20:06 GMT",
+      "etag": "\"e52a6deaf499dd1:0\"",
+      "modified": "Fri, 01 Jan 2027 13:35:07 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "ef7e29e271a2055f567742cb29fd3d1b",
+      "etag": "aa07991612292fcceccf1c0addecd57c",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4e1e136d344b3a5c5933fde49a70e3c0",
+      "etag": "c2b6215ed20826cc0176d211b2c93001",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4473,7 +4473,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4504,22 +4504,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798799503.5281987,
   "recent_titles": [
-    {
-      "title": "ĐH Khoa học Xã hội và Nhân văn Hà Nội tăng học phí",
-      "tokens": [
-        "dh",
-        "hanoi",
-        "hoc",
-        "hoi",
-        "khoa",
-        "nhan",
-        "phi",
-        "tang",
-        "van",
-        "xa"
-      ],
-      "ts": 1798638396.373573
-    },
     {
       "title": "Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu tuyển sinh năm 2027",
       "tokens": [
