@@ -4577,13 +4577,15 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YNVRVaVdzSDFVMkg5eVN5R0hGQVVqMy1va3lLRWJhUnhpeERLaGZSZE5EZkk3STFaQnhSeTZVbTN4N205Nlc4bXlmNTQzQVJjSjRCMk1hOTRsX240cWl1VmhhQU0tWHN6SG1Bb3pNbTdLQ3ZES3c": 1798875077.6517057,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IWXlVQmJwWUx2ZHFwQXRpWDNqaFBuM2hjUzBZbkRPRWM3YUlkb29OMUNfMFZDdGFIUXUzcnBIYmwyRUdZUXh5emVjWDA0YnlaYkF4QXF0Z2RHeEZaMEpaS0VELUFuR1pNS1gzUG15M3cyX3REakE": 1798876891.2030134,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qbE9xMWVmWHdTWG1wOEhYWE1UWUxIc1I0YldfWEdwbEU3NXg0YlJUU1hHQ0pWQnYwUktabF93U2RUMjF5bmFZVDdnZnh4cC1wZW5wZFdPR2QzM1pvSDA3eUtVODdBYW5VSVpod25uY1V4TTZiZ0E": 1798876891.2030134,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qMEtyUUtDcFo5WFd6NnhJWjVjYkxVSG5CU2RHZjdZRERYTlZHeWFELVJuZW9mc2F4SmpzbU1vVkNJR014UEhOMkFZUHlTcG9SSV9TTFpOYWk2VnFsNkwtSGdqX0cwTVBDRExCZzVicmxocXBRaEE": 1798876891.2030134
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qMEtyUUtDcFo5WFd6NnhJWjVjYkxVSG5CU2RHZjdZRERYTlZHeWFELVJuZW9mc2F4SmpzbU1vVkNJR014UEhOMkFZUHlTcG9SSV9TTFpOYWk2VnFsNkwtSGdqX0cwTVBDRExCZzVicmxocXBRaEE": 1798876891.2030134,
+    "https://vnexpress.net/84-giao-vien-ha-noi-tu-do-thanh-truot-thang-hang-5162822.html": 1798877758.0155675,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE52a3Jqa2dWY2wxRnpITlA2X0JucGVaZHN6Wm9nRjJ5aVI2bWNlT2hLSDJLYmU3SEtSSFI1Q01NRUxMOVJzRGxGdzVsRXZwZkNVWW1PbTFfTUZETGptUjU1ZnRaMHZwYmdncGp2WGdhNkJuQQ": 1798877758.0155675
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4599,25 +4601,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433505064833177\"",
+      "etag": "W/\"134433513072163444\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"30835b3d8d9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 07:45:30 GMT",
+      "etag": "\"815d70e909add1:0\"",
+      "modified": "Sat, 02 Jan 2027 08:05:39 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8092053ffe016537432297a899683d53",
+      "etag": "dc7fb49598375f004db2c92c6f4465d3",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "0dc03bd13e2dc6636dbce4f256ff1b92",
+      "etag": "fabc6e68cdd3ef83a6c304417a172ecc",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4692,24 +4694,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798865181.796522,
   "recent_titles": [
-    {
-      "title": "Học viện Cảnh sát nhân dân công bố phương thức tuyển sinh năm 2027",
-      "tokens": [
-        "2027",
-        "bo",
-        "canh",
-        "cong",
-        "dan",
-        "hoc",
-        "nhan",
-        "phuong",
-        "sat",
-        "sinh",
-        "tuyen",
-        "vien"
-      ],
-      "ts": 1798704137.4003048
-    },
     {
       "title": "Đại học Công nghệ Kỹ thuật TPHCM đưa ra 3 cách tính điểm xét tuyển năm 2027",
       "tokens": [
