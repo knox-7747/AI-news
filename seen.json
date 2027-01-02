@@ -4631,7 +4631,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFA5RUJrQV9pLTZicWZCTC1XRkZSMURfcUo1b3lVYmh1NDQ0SWwwZVhZRkliQXNiWmZSTDNFS0lMdzJhVHVmR05Wd3FYZndka0pfTUNsR2RXVVJYWmlTZVRjcVNxTlpsMUlhZXJKemRWUW5Kdw": 1798890354.3895519,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9pZ0NwaU42YmhVNjEyTmZ1WEZiYXFMcmFEeFk4M3JWSlJXbmNnc2pXZzFXN2VYSnplWFN4OGY3alJBWjNkekU3b3Zsamt0Y01MdldxN2ZCYnNpU0lHRzQ3V2FrOWRBNm1xODhxNl80NWVIdw": 1798890354.3895519,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5LSElLX3NSRHlCanRsc3E0UXJoZGQ5aUNmbzhqYmkwVEEwOXlHQmF6RDYwclVpUXFHTDJuZ3ZnUTV2YkcyVU5qb2NqX3k5ZEhrR2RXZl9obkQya25nODU3Nk1mOE1kMXdPb2R2YU1Pb3NyQQ": 1798890354.3895519,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE85Q3ZkWmY5QjUteVRQY1pldTNIVHdsWVBRMEh5N2E4TzZXRUprdWtlRi0tSTVpV19PakZVc280VXJIZk5WUzRfUFhFT2wxU1owMlZuMld5Y083VWdIQl96OFBsU1FnTFd4dEI0dnpVR1BiUQ": 1798890354.3895519
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE85Q3ZkWmY5QjUteVRQY1pldTNIVHdsWVBRMEh5N2E4TzZXRUprdWtlRi0tSTVpV19PakZVc280VXJIZk5WUzRfUFhFT2wxU1owMlZuMld5Y083VWdIQl96OFBsU1FnTFd4dEI0dnpVR1BiUQ": 1798890354.3895519,
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE82aUVyNF90U0MtdVF1VEI5dzlJU01WaTA2S0l1QjZDUzdFWDZtNTgtSkNvUnhkMzRfa24yem02S1htekZIWHFZV21Xd0VJUG9zQ3FPSmdjOXBjd1JKVDh2V1BmVkVJVV9YRXFTTHFwZTdRZW8": 1798892157.8813827,
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE81OW5NblFZb0hVMDJtVHpvYXhfZXNZZkhJQjg2b0h5dzdFMzB4UXJyWndzdWo3VlVTOFFJWnlGb0dnY1ZmMTEtM2tkTWlVRjVDWERZcFVXdVoxSHdKWE5qWjhoTHZRLUdlRWhmNkdBQkM0ME0": 1798892157.8813827,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE95eXRDNWpoTlZuTS1tVUh1TVU0cG5Dd0NFRGYwWUdjVldRdnBTSmcwTFp6R1NabUNBdXUzWTRKNUF2Z2FZMGRLbmtNbDdrS1NfVWpVSG54Y1NfTDZ0eU1Qc0hQdW1BYkhhak4zbXJWMkVsUQ": 1798892157.8813827
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4653,25 +4656,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433647531852199\"",
+      "etag": "W/\"134433657315845422\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"856f6969ad9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 11:35:47 GMT",
+      "etag": "\"3f29efc6ae9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 11:45:34 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e50b04beeffdb2f2906e8dcff289999a",
+      "etag": "a843482a32855e21d720c8ee7c9e01e8",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "9c40ef5553ff4f8fbd35058d51c4b9ee",
+      "etag": "437d0f68e8f9f5935e42b56d2f2fb4d2",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4739,56 +4742,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798886780.1343014,
   "recent_titles": [
-    {
-      "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
-      "tokens": [
-        "2027",
-        "ba",
-        "cong",
-        "dai",
-        "dan",
-        "diem",
-        "hoc",
-        "khong",
-        "kinh",
-        "quoc",
-        "sinh",
-        "te",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798718533.9132762
-    },
-    {
-      "title": "Trường đại học Sư phạm Hà Nội bỏ phương thức xét tuyển thí sinh vượt trội, thi SPT trên máy tính",
-      "tokens": [
-        "bo",
-        "dai",
-        "hanoi",
-        "hoc",
-        "may",
-        "pham",
-        "phuong",
-        "sinh",
-        "spt",
-        "su",
-        "thi",
-        "tinh",
-        "troi",
-        "truong",
-        "tuyen",
-        "vuot",
-        "xet"
-      ],
-      "ts": 1798718533.9132762
-    },
     {
       "title": "Trường ĐH Kinh tế - Tài chính TPHCM công bố phương án tuyển sinh, mở 9 ngành mới",
       "tokens": [
