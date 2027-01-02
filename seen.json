@@ -4634,7 +4634,12 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE85Q3ZkWmY5QjUteVRQY1pldTNIVHdsWVBRMEh5N2E4TzZXRUprdWtlRi0tSTVpV19PakZVc280VXJIZk5WUzRfUFhFT2wxU1owMlZuMld5Y083VWdIQl96OFBsU1FnTFd4dEI0dnpVR1BiUQ": 1798890354.3895519,
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE82aUVyNF90U0MtdVF1VEI5dzlJU01WaTA2S0l1QjZDUzdFWDZtNTgtSkNvUnhkMzRfa24yem02S1htekZIWHFZV21Xd0VJUG9zQ3FPSmdjOXBjd1JKVDh2V1BmVkVJVV9YRXFTTHFwZTdRZW8": 1798892157.8813827,
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE81OW5NblFZb0hVMDJtVHpvYXhfZXNZZkhJQjg2b0h5dzdFMzB4UXJyWndzdWo3VlVTOFFJWnlGb0dnY1ZmMTEtM2tkTWlVRjVDWERZcFVXdVoxSHdKWE5qWjhoTHZRLUdlRWhmNkdBQkM0ME0": 1798892157.8813827,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE95eXRDNWpoTlZuTS1tVUh1TVU0cG5Dd0NFRGYwWUdjVldRdnBTSmcwTFp6R1NabUNBdXUzWTRKNUF2Z2FZMGRLbmtNbDdrS1NfVWpVSG54Y1NfTDZ0eU1Qc0hQdW1BYkhhak4zbXJWMkVsUQ": 1798892157.8813827
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE95eXRDNWpoTlZuTS1tVUh1TVU0cG5Dd0NFRGYwWUdjVldRdnBTSmcwTFp6R1NabUNBdXUzWTRKNUF2Z2FZMGRLbmtNbDdrS1NfVWpVSG54Y1NfTDZ0eU1Qc0hQdW1BYkhhak4zbXJWMkVsUQ": 1798892157.8813827,
+    "https://vnexpress.net/dao-chieu-xet-thang-hang-giao-vien-ha-noi-84-nguoi-tu-do-thanh-truot-5162822.html": 1798893958.0050304,
+    "https://tienphong.vn/ganh-nang-muu-sinh-va-giac-mo-doi-doi-cua-hai-nu-sinh-dan-toc-nung-mnong-post1908536.tpo": 1798893958.0050304,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE81Uy0wbXZXTWVFS3Z2V0hkUE9sMDdVQkJFeFJCMGFhdnhkdTI3QmhIZFZPUjJQN05teC12dHhGc0VCZmtOdFlnVzNjLUMzSlVvQ0RNSWYyVXZReFd6enVjbWRDbXBxaE4wZl9uYUtmdEdNUQ": 1798893958.0050304,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1YdVExTzN1bmplemdIT0lHSF9Kc3ZqSTZVd3c1cnFiZXVSMzNSTEJ4amM1RHJHUS03bTQ3Wk5Mb193dVVQaG1RRVJaN3FNcEItN2ZPUHFjZUVVZEJKN1BSWjFKbmlCZXZLV0tuc2ZqeU52dw": 1798893958.0050304,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE0zLXNtSnZaZ2dhWk8zOUpnakg4MGZQVTlJcFkwS05UcF9NRUhSOGRlV01waXpnWi04SXRfX3hpSUgzM3U5bmpxSVF0Z016RlFqOTlBeDdqWk1CWW1kZU5GWDlNT0QxT0QyOFlONkJSTFVJQQ": 1798893958.0050304
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4656,7 +4661,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433665935038918\"",
+      "etag": "W/\"134433674780439947\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4668,13 +4673,13 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "2814d27d131f8a3f8028dbb5a1eecf10",
+      "etag": "f7fb76ba09f897a865d62dd6bdd55216",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "6e70188bb936ae3372731ee82f453039",
+      "etag": "7835d0abbdc7a62ac6182d2f24cd986f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4712,13 +4717,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4742,7 +4747,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 2,
+      "errors": 0,
       "alerted": false
     }
   },
