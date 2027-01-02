@@ -4469,7 +4469,11 @@
     "https://vietnamnet.vn/nam-sinh-suyt-doi-so-dat-diem-tuyet-doi-dai-hoc-sau-3-lan-thi-2586840.html": 1798847171.952559,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nRDkzZ2JQcWpqMGk5dExLdWZOVl9IZUs5YmtyVzI4VFpJWDIyWDQtUDloM2VVYlpnU0hPWEh1bVg4SUtvdk1Mc256UE5HSEd4MGFKSjRjUkFvcnpQMmJNRWlxM3BRS09FZ08zUnQtcnNDNkxEUXc": 1798847171.952559,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mNF9hcnlHQzdPTzBGWWZQY2diMlBleERxTWV2OXJhUnNNQ19weTdEQmVGUXJlQ2NEQk1uWE5Xa2xVYVdraGhfQktWOTJPLWNFOTU2VTlNMVlBSjdfUkNqakI3b2xvV2x0Q3NiYXNyUE5qbDZSWGc": 1798847171.952559,
-    "https://vnexpress.net/bryan-vuong-hanh-trinh-tu-cau-be-me-game-den-nha-sang-lap-hai-startup-o-my-5144330.html": 1798848091.5865734
+    "https://vnexpress.net/bryan-vuong-hanh-trinh-tu-cau-be-me-game-den-nha-sang-lap-hai-startup-o-my-5144330.html": 1798848091.5865734,
+    "https://dantri.com.vn/giao-duc/pho-giao-su-duy-nhat-o-tphcm-duoc-vinh-danh-cong-dan-tieu-bieu-2026-la-ai-20270101000051943.htm": 1798848957.6629138,
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFBqNTI3T3ZqWGZKMko4RTZmSl9BeE1scC1jOXNuZTdIdmhBc2hyQUdGN1dQZVkwZjVUNGhjU3JMS1U1Nko5RXI1R29JSGltOU8wVE9EMXB6YkgyeFU2VGdLUmxhdUpUU0Zzck4zOVh4NXdBNnJGU25rZ1N3SF9fcDktOXVJQV9IekhZWk94Vko0b0c2aUNudUtPeTlxeUFQQmlQTXB4YkNscE43alhKdDJ6Q1JfM3Q4VVhqeDYxZ3J5QQ": 1798848957.6629138,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MlRMc2k0OFR4STBQM1M2ZzBaT0pNSGtZdWpKdkxFd1RfWjZGcklzdEhfTmRWbmo0Q2dzek1wcmJydHRvN09lQU9xT2lTNGhsbnhlblF4TkRBMzgzWUM1a1lEdVYtUjZTa3Y3bVZ0ME5ENlJYNnc": 1798848957.6629138,
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM081dFZqRlo4U2cxMHl3TEdvVkIyM08zcVkyLXJMZ1FRSzdHbGhrVVR3MXZQdnVDM19OODRsUEJ5RGNxaTBiN245dTlMQjVQcFFwMFhqbUQtN29vak5DYzlldEl5MUZFd2NjVW9XMVVwUUkzWGdaTlE4T1FBYkNYZGtONFZicTR6Z0FRUFgzMHRmSXZJcDdkaEE3RXpuRExxczRmUQ": 1798848957.6629138
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4491,25 +4495,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433216643493631\"",
+      "etag": "W/\"134433225342785422\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"7881b2a4a9add1:0\"",
-      "modified": "Fri, 01 Jan 2027 23:45:21 GMT",
+      "etag": "\"8ceb2424c9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 00:00:21 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "56fd07ee5bd400d9445327a53f1bbc50",
+      "etag": "86539587a52b92a728f4eee7779bcf21",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "41f4cfea944e3d474e36044162209951",
+      "etag": "c26097d647bc2e69a427e2087e6b9c2f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4547,7 +4551,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -4584,20 +4588,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798842703.021096,
   "recent_titles": [
-    {
-      "title": "Tuyển sinh các trường Y Dược 2027: Nhiều điểm mới về phương thức, chỉ tiêu",
-      "tokens": [
-        "2027",
-        "chi",
-        "diem",
-        "phuong",
-        "sinh",
-        "tieu",
-        "truong",
-        "tuyen"
-      ],
-      "ts": 1798675332.736362
-    },
     {
       "title": "[2027] Thông tin tuyển sinh trình độ Đại học chính quy năm 2027 - UIT",
       "tokens": [
