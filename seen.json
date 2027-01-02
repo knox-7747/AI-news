@@ -4651,13 +4651,14 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9jNklOU3dUcVBhc2c5QWZNWjdjbk1OY2ZRZ3hNMEhHR1VLdW9JX0RremlTZUFuQ0FMVV9uN0FYa0JUcHViM3QtOWNfUjVINGFIMDVKVnhFUzkzdkNMYkhLWkdwZG1fdHMwRmltVjh1OFpGdw": 1798897558.6284015,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBSaU80MHVidmRCVHZSY3kzRlo3aVVYQlVhMnRCdWRoUlROdGRUOWZ3Y3hqMTc0UExLVkVsNkdXb2NZR1BfY0RIcjZLMmlXaV90S2FnS25ZNmI4Y0tabTljM0p2WF9LWG9OVTBmdlZ4YUdKdw": 1798898491.394413,
     "https://vnexpress.net/gia-dinh-nao-giau-nhat-chau-a-5162857.html": 1798899372.832208,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5mQTVwaXBERk1kNmNTT0UzYjNyWi1zdmVTbElnYlFaREIzUTVWS3BlR0VLdDR0MW1EdzVxMEFQeVBPcExfeG5iYm9GLWVDSEVQR2dzdnp1bmlMdWg2aUczdUd4ZW1IMVdCSG1Bdkhrc09Ndw": 1798899372.832208
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5mQTVwaXBERk1kNmNTT0UzYjNyWi1zdmVTbElnYlFaREIzUTVWS3BlR0VLdDR0MW1EdzVxMEFQeVBPcExfeG5iYm9GLWVDSEVQR2dzdnp1bmlMdWg2aUczdUd4ZW1IMVdCSG1Bdkhrc09Ndw": 1798899372.832208,
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSWdTbnBBajd6TDZXTmFlekozY2N6cm5peG52VmYyRkdub01TcnN4LWl2bVpmajhVbHZqRTZHRG9UYXVjaXFKOGdyUlhPejRYOWZRQy0yU0ZvaUFZaGd5a2lzRHhFX0c2ZnV5R3Rkajd2TkVrcVVlcTY5SGxvdG5JUnBwdHd2N2lsU3pIVmJ2TnpsbUpjV2VlLUxnX2xnQjhXZTlueHNnanJUbmJ5N1lDUFpGa2p4R3JQUV9jcmNnVjlrUmJPaVAtRV9ySlZFSldPaGZxY19EbFNTVzBnWElvdWU5dVFVX1FlWDc3aU9YUlhvc3c": 1798900276.5850039
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4673,25 +4674,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433729467629751\"",
+      "etag": "W/\"134433738694120873\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3c41606fbd9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 13:30:29 GMT",
+      "etag": "\"be70f74bc29add1:0\"",
+      "modified": "Sat, 02 Jan 2027 14:05:17 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a3dbfc81b5dc95ab92e825ffba23c222",
+      "etag": "8202274b56a51a09645428ee4e3d4ab2",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "00525c5666594817cedcbac422fb6d7f",
+      "etag": "5c31a6e34c9487f2be4849c94b828550",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4766,40 +4767,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798886780.1343014,
   "recent_titles": [
-    {
-      "title": "Trường ĐH Giao thông vận tải dự kiến tuyển sinh năm 2027",
-      "tokens": [
-        "2027",
-        "dh",
-        "du",
-        "giao",
-        "kien",
-        "sinh",
-        "truong",
-        "tuyen",
-        "van"
-      ],
-      "ts": 1798726617.6756825
-    },
-    {
-      "title": "Trường ĐH Sư phạm TP.HCM bỏ hẳn điểm học bạ trong tuyển sinh năm 2027",
-      "tokens": [
-        "2027",
-        "ba",
-        "bo",
-        "dh",
-        "diem",
-        "han",
-        "hoc",
-        "pham",
-        "sinh",
-        "su",
-        "tphcm",
-        "truong",
-        "tuyen"
-      ],
-      "ts": 1798727516.5351353
-    },
     {
       "title": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
       "tokens": [
