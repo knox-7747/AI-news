@@ -4489,7 +4489,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ra2hmYTNBdjlxTUlMa0RXb2pTN0RXUVRLRFNoWHFMZExJb3hvY2ItcVREc0NLeExpc21zcnUtOVpYZ3JiYzJRVTBfYzVqYTR3YmFtU3lMOUIzcDBJd3VCV2dVZ1lSSjVMNmNWLVkwOU1YQQ": 1798857983.7173092,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UTzdSaGVIWjJoYkk4X2hrQ3R4WFZFTXN0LWFXbnF3bENHSzVVNlc4ZW9MN0Z4ajhqTG5hWm1pMDd6TmxWWXlGZkRXSEhTR09mczR1aGE0U2F3dm01dzY5TXpfeHZZcjVRSTB4WDR0NnNEVUJaMmc": 1798857983.7173092,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBhc3h3N2RjTzJCcEFYTVZkRXR0UUxJSW1Rb3lfNHU5d09fMkt4Z05obl9KTE9md0Q2ZHZfZnFRRHZubm5iMTdoYjVEYm53ZWRpUDl1V0pidjhqMVoxVFFvRUNzdHR0U2RBdjVYNVNET2lBQQ": 1798857983.7173092,
-    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-bat-dau-nhan-ho-so-tu-41-185270102085352977.htm": 1798858008.1754136
+    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-bat-dau-nhan-ho-so-tu-41-185270102085352977.htm": 1798858008.1754136,
+    "https://vietnamnet.vn/truong-cong-lap-khong-duoc-thu-chi-ho-tien-an-ban-tru-khi-thue-dich-vu-2590732.html": 1798858916.9969692,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE54SzhfM0d5OF94Nl9TdlNPdWgxWEtTSDVDaDJrX2pZTExOT29BdnlMME12YkxvNGN2eEFRT1lMM3dkbENsaEEyYTYxU2xURHNWNzZ6Y2pHUk9lWXJuelJNYkYtRTJqSUdLTGNiQzVVNGpkcnBsWmc": 1798858916.9969692
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4511,25 +4513,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433315370032211\"",
+      "etag": "W/\"134433324016387883\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"84fbe9e0619add1:0\"",
-      "modified": "Sat, 02 Jan 2027 02:35:06 GMT",
+      "etag": "\"f67f55c85f9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 02:20:06 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "3fd97974b68c6862b273f017089b8082",
+      "etag": "f1c86a9c5b1a262b808f4567b17428af",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "7ffe21d958fdfaf7335218c6cbd01ebd",
+      "etag": "6ee1c06beb11e855352651bd76b6bce6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4541,8 +4543,8 @@
       "alerted": true
     },
     "https://ulis.vnu.edu.vn/feed/": {
-      "etag": "\"33f0a3ef222cd09b1fd7e5250a6056b3-gzip\"",
-      "modified": "Fri, 01 Jan 2027 10:19:50 GMT",
+      "etag": "\"42b5e3d696fcf3aa5bdbb4fcc3199de7-gzip\"",
+      "modified": "Sat, 02 Jan 2027 02:51:35 GMT",
       "errors": 0,
       "alerted": false
     },
