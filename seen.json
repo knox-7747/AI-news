@@ -4619,25 +4619,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433558063715061\"",
+      "etag": "W/\"134433567149770083\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"cb807671989add1:0\"",
-      "modified": "Sat, 02 Jan 2027 09:05:42 GMT",
+      "etag": "\"b8cbb7789a9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 09:20:13 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a8a9e00b123a2f467c4d658f550ffc9d",
+      "etag": "dabbf396ef21ccdcda399295fecc7cd1",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "238f6114b2968f360d2261d299e9df4b",
+      "etag": "263141a822bdb0ec781a76f1f1ff7f1a",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4675,13 +4675,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4705,33 +4705,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798865181.796522,
   "recent_titles": [
-    {
-      "title": "Đại học Công nghệ Kỹ thuật TPHCM đưa ra 3 cách tính điểm xét tuyển năm 2027",
-      "tokens": [
-        "2027",
-        "cach",
-        "cong",
-        "dai",
-        "diem",
-        "dua",
-        "hoc",
-        "ky",
-        "nghe",
-        "thuat",
-        "tinh",
-        "tphcm",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798709515.5564654
-    },
     {
       "title": "Trường ĐH Giao thông vận tải tuyển 6.500 chỉ tiêu, quy đổi IELTS từ 5.0",
       "tokens": [
