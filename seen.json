@@ -4640,7 +4640,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE81Uy0wbXZXTWVFS3Z2V0hkUE9sMDdVQkJFeFJCMGFhdnhkdTI3QmhIZFZPUjJQN05teC12dHhGc0VCZmtOdFlnVzNjLUMzSlVvQ0RNSWYyVXZReFd6enVjbWRDbXBxaE4wZl9uYUtmdEdNUQ": 1798893958.0050304,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1YdVExTzN1bmplemdIT0lHSF9Kc3ZqSTZVd3c1cnFiZXVSMzNSTEJ4amM1RHJHUS03bTQ3Wk5Mb193dVVQaG1RRVJaN3FNcEItN2ZPUHFjZUVVZEJKN1BSWjFKbmlCZXZLV0tuc2ZqeU52dw": 1798893958.0050304,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE0zLXNtSnZaZ2dhWk8zOUpnakg4MGZQVTlJcFkwS05UcF9NRUhSOGRlV01waXpnWi04SXRfX3hpSUgzM3U5bmpxSVF0Z016RlFqOTlBeDdqWk1CWW1kZU5GWDlNT0QxT0QyOFlONkJSTFVJQQ": 1798893958.0050304,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9MQTRjTWVRd0hGNHZQTUdIU2Z0dDhLLWs4MmdrVC1BaFNOLVVlX0lkLVpnZlJGd0JtNzhfMGRtelAwdWxUeXBsTVpFRjlRNTJRWk5KWldXVGxZSnVaVDljcDFMNFkwNV9yQkRiazlXWUFQQQ": 1798894890.5453608
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9MQTRjTWVRd0hGNHZQTUdIU2Z0dDhLLWs4MmdrVC1BaFNOLVVlX0lkLVpnZlJGd0JtNzhfMGRtelAwdWxUeXBsTVpFRjlRNTJRWk5KWldXVGxZSnVaVDljcDFMNFkwNV9yQkRiazlXWUFQQQ": 1798894890.5453608,
+    "https://dantri.com.vn/giao-duc/nhung-nguoi-thay-tham-lang-gop-cong-dao-tao-bac-si-20270101001038691.htm": 1798895754.817552,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9aaDlEYmY0QkxyM3F2LVduQ0Z2ZWZtWEVwLWJxblF4bWtzajJrYk9xY3AzdTJNandFR3NLd1dJazFoZnVRVUg3VWc3amJJMGc3TlltZ2NsMmtQYzVZRk5WSVdDajRxMVd3Z0hYNTRlbndrZw": 1798895754.817552,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE8tT2ktZ05od2p3V1dfUEZOS0xDX3djSzJBSWZBM2xDTmVOMlY2T1VoTjA3cFVGdXJPOVROZ3ZCQ2toQnVSRVNING1McXVkeVNiNGl1TXFfbUVaYWJIeDVFWUJaQ0ZuRjRhbmpIOUwwTzQtQQ": 1798895754.817552,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE96ODQ4UzlYaGVuODRENnpNUkJtUHRaMzM4Q3FQRjRvYnRTMXRNbVdMR0NVcy1xb0hHRjNZRjF4TG1ad3BHbHF1RGZublZNS0lUUkdrSFlfekI2T2xTVHViTmtfVHNUb08xbUFWRUlLN09xdw": 1798895754.817552
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4662,25 +4666,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433684692443564\"",
+      "etag": "W/\"134433692521507255\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"ba844fb8b59add1:0\"",
-      "modified": "Sat, 02 Jan 2027 12:35:16 GMT",
+      "etag": "\"8e6be6fdb99add1:0\"",
+      "modified": "Sat, 02 Jan 2027 13:05:51 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "99ccce88706499b5951c96eb5a57d45a",
+      "etag": "e543003234f3ae3872ce9411e17f505b",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fc45c9857dd793a6cd608662ee1e685d",
+      "etag": "2e1a8cefda8c162886633c4c6f0d34ad",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4724,7 +4728,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4755,22 +4759,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798886780.1343014,
   "recent_titles": [
-    {
-      "title": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
-      "tokens": [
-        "bo",
-        "dai",
-        "doi",
-        "giao",
-        "hoc",
-        "ielts",
-        "lai",
-        "quy",
-        "tro",
-        "van"
-      ],
-      "ts": 1798722143.883485
-    },
     {
       "title": "Trường đại học Sư phạm TP.HCM tuyển sinh 5 phương thức, thêm đánh giá năng lực",
       "tokens": [
