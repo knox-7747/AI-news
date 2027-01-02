@@ -4523,7 +4523,8 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE02TUpUcU1XT1JOMzNuc0VrX1FkVzhKRExabVhFV25VX2RTTGtVOWlJdVBuaTRVSE1KU2dtVGdCUFFOVGl2QTdXanhLSjNEeUF2bG02LV9YVFJ6MTZNRm9uT3FIeExxcXpaZVlBZGJhTzZhZw": 1798865155.168206,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uc1VKZGhiLWpxV3dka0tXNEdpY0FKMXdlajBwMW00YlFjeDd3WXk1WlNpNWVPUjc0bmNFZkl6cUlhRElVTHlDRGg0cmNxYzIydVUtWXo0dUxCZjFJLXNvaUxlVmNEMmpOZE15MnJ4NlV6NXVISkE": 1798865155.168206,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9LdW5ELXZQTWtQOWVsdUtxVURnWk1Ja2JwNWJEY01fWHdtd3RiMWpfOEtWbkotV1VLOU83bDVTcjRsckQ1Q1BfaklUdzIzLVBadzJDY2huUkZIeThUcU02ZlBQWXJOTnBJclY4WEV0Zllpdw": 1798865155.168206,
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xSkV5REF1SjRNVlNNOTdwN2ZYVjViand5bjc0QkpTVUVhSnNOTkcwNThHUTdTc09VNXM4dDJZUXU2NFptWjVFSVByRVVQQkRMY1hsNXNSSlhTMXI0LW9fUXh1SUtGZw": 1798865155.168206
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xSkV5REF1SjRNVlNNOTdwN2ZYVjViand5bjc0QkpTVUVhSnNOTkcwNThHUTdTc09VNXM4dDJZUXU2NFptWjVFSVByRVVQQkRMY1hsNXNSSlhTMXI0LW9fUXh1SUtGZw": 1798865155.168206,
+    "https://thanhnien.vn/tuyen-sinh-2027-bat-ngo-diem-quy-doi-chung-chi-ielts-cua-truong-dh-hung-vuong-tphcm-185270102112934319.htm": 1798866118.0195436
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4545,25 +4546,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433387540848229\"",
+      "etag": "W/\"134433396019732422\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"1cbee9e46f9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 04:15:26 GMT",
+      "etag": "\"de5194a5729add1:0\"",
+      "modified": "Sat, 02 Jan 2027 04:35:08 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "7f62180ba62f7317c71c479263cf48f0",
+      "etag": "81ba8ed55aa952426e7b17a026a0c14f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "c7953f6cb8629c395bd616b1184301d6",
+      "etag": "62a9f548d7f01274be7313d69fa92e0e",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4601,7 +4602,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -5276,6 +5277,28 @@
         "quy"
       ],
       "ts": 1798864311.3810384
+    },
+    {
+      "title": "Tuyển sinh 2027: Bất ngờ điểm quy đổi chứng chỉ IELTS của Trường ĐH Hùng Vương TP.HCM",
+      "tokens": [
+        "2027",
+        "bat",
+        "chi",
+        "chung",
+        "dh",
+        "diem",
+        "doi",
+        "hung",
+        "ielts",
+        "ngo",
+        "quy",
+        "sinh",
+        "tphcm",
+        "truong",
+        "tuyen",
+        "vuong"
+      ],
+      "ts": 1798866118.0195436
     }
   ]
 }
