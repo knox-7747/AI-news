@@ -4570,7 +4570,11 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UlQ4dDZSN0VuR3diM3NUZXdRWlZiTUVoZ1MzMDNsMVFGZDhiT0Y0TWFTdkVCVktkSW9XTktxM0U3amtZa3diTFFjOHNWc2hhMlloaVA2WHNMb1ZvZUJSR2E2VzQ0UFp5ek5idEF2eGFWZw": 1798874160.5225506,
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEJZNVNyUlY2X2lPWnotakNWbzFGcFl3dzhYQjhSd1ZkbEppdTZTR2JlTkVtWWFtblNyUUROcV9aNmlBSnk4aFBiVXhjX1NPTnNrVjFhSUN5YTBJMG5rbFdERDBrT2VFNl94Mk9rNGYwU25HcDg1bUZ3MUE4dVk0WGIxQjM3ZnNS": 1798874160.5225506,
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sTTdycHkyVjU0SGs2ejFpZFE4akVnZG5Pd0tmcll5aXV5MEc4Wk11V0NCUVM5TlVzZnY0TGowOWRTeEp5SnctMERKVklONDVfZ1RCalBhT0ZfZEJDVktwdDRNRDBNQ3A2NURzaHlwZVM1SFE": 1798874160.5225506,
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzZWVjeFF0YU1oU3VkMUNvVmlNUTNQU2t3MnlrbXJfMHJQM01ZUnJVN2pNUHg1MjhQUkRvcFR6NDNsS3RjYU10UTRKWDVUOVlwSkpyM3Z5R2xla2xoV08zTkctQVk": 1798874160.5225506
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzZWVjeFF0YU1oU3VkMUNvVmlNUTNQU2t3MnlrbXJfMHJQM01ZUnJVN2pNUHg1MjhQUkRvcFR6NDNsS3RjYU10UTRKWDVUOVlwSkpyM3Z5R2xla2xoV08zTkctQVk": 1798874160.5225506,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBxU1lLaC16UEVLaks0Y1RPVXpMYnJJVzM1ZVY3SlcydmtSci1mTjF5RGpHRXExSFJhVUtmZU9IdXVrR0NMS1EzQXpQSzBMaU1EcE0yZ2VLT0pHQW5EVFRQY0hYekE3VG5LX0dvaGVNRWMwUQ": 1798875077.6517057,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE80X3UycUlLYkdEX3NrQW9ZYWxrM0tyak9MQTAyLUdZZlY4N2trN0lqRWlyRWY5QmROYnhJWXl2cjhSMUFvVEpMMnNQZEhOZDVLbXNUR2dCY3ljRE5ZT3BIT1llTmF3d3hyVkFQRkkzMFEwUQ": 1798875077.6517057,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9YVWRNa3dia1ZIbWNlSVVySkNDd29IM2FhRGQ5Z2V0ZmRkSW4xNFB5WGQ2NkNoQkhDenFMcGNwclk4eThCczdMRkRnMVBKdE1FclNtTHQ0ZnQ3R1UyUkYydXcwNVZnOUZMWUFsdTJfcmkzZw": 1798875077.6517057,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YNVRVaVdzSDFVMkg5eVN5R0hGQVVqMy1va3lLRWJhUnhpeERLaGZSZE5EZkk3STFaQnhSeTZVbTN4N205Nlc4bXlmNTQzQVJjSjRCMk1hOTRsX240cWl1VmhhQU0tWHN6SG1Bb3pNbTdLQ3ZES3c": 1798875077.6517057
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4592,25 +4596,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433476809896691\"",
+      "etag": "W/\"134433486603322411\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"6f9b91f3869add1:0\"",
-      "modified": "Sat, 02 Jan 2027 07:00:29 GMT",
+      "etag": "\"2ec88f92859add1:0\"",
+      "modified": "Sat, 02 Jan 2027 06:50:37 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "6732b93a7426788d037e0a310921c7fe",
+      "etag": "e63cdb20cdfa7dea7d9b7dfb09ad6466",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "62a5031cffdfc6cb8de95bb983396c0d",
+      "etag": "4fffd3528157eeb9dabf19ba684b6410",
       "modified": "",
       "errors": 0,
       "alerted": false
