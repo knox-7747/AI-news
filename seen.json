@@ -4653,25 +4653,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433638884640312\"",
+      "etag": "W/\"134433647531852199\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3f758e50ab9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 11:20:47 GMT",
+      "etag": "\"856f6969ad9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 11:35:47 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "82e0045a78747b5570798d3b53c5624a",
+      "etag": "e50b04beeffdb2f2906e8dcff289999a",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "fa28caa266d6da96f76414998814aaf9",
+      "etag": "9c40ef5553ff4f8fbd35058d51c4b9ee",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4746,23 +4746,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798886780.1343014,
   "recent_titles": [
-    {
-      "title": "Trường ĐH Giao thông vận tải tuyển 6.500 chỉ tiêu, quy đổi IELTS từ 5.0",
-      "tokens": [
-        "500",
-        "chi",
-        "dh",
-        "doi",
-        "giao",
-        "ielts",
-        "quy",
-        "tieu",
-        "truong",
-        "tuyen",
-        "van"
-      ],
-      "ts": 1798717591.563476
-    },
     {
       "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
       "tokens": [
