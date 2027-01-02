@@ -4484,7 +4484,12 @@
     "https://thanhnien.vn/tuong-lai-moi-cua-phong-mo-coi-dang-hoc-tai-dh-oxford-185270102073024626.htm": 1798856159.673513,
     "https://thanhnien.vn/chi-tieu-phuong-thuc-xet-tuyen-truong-dh-sai-gon-nam-2027-185270102084323901.htm": 1798856159.673513,
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnJKRk1ZZjlYRjh0aTNGaW40d19lZzdFU1dVR2FjWlpUdGEtRnlTMlhFdjhqVEZVTzFiNTlRbXUtS19ZYk1ua08xbFdGUlpaUE9LSTFGRElsRG02TVNpX3lnQ0RRYzNXV2tOSU5NeEVqZE13WW1kRk5ZbE1NV25taXFiMmw3X1lDVmVhYUFUdDBFZGIxU3ZXbVQ5QTlxamhoOF8xdXBIejdLVXV6bHZNNlhMU0VMZkVzMXVTOUJKaGtweXpmRnFHWjhR": 1798856159.673513,
-    "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm": 1798857077.5990763
+    "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm": 1798857077.5990763,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yNE9lVV9sMDM0TzlqdjZScVlBRnRlOGJvWDR3ZmFoclZ6eEMzbGd5TVQ4cU5IdnVqN1JGWUhkeXRFazBqVFcwbGR0WDVnMl81cmZDRzlqQjhUX1hXLUtEUldKRng0VmRQamdqZ0NNYkt1eTNOSHc": 1798857983.7173092,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ra2hmYTNBdjlxTUlMa0RXb2pTN0RXUVRLRFNoWHFMZExJb3hvY2ItcVREc0NLeExpc21zcnUtOVpYZ3JiYzJRVTBfYzVqYTR3YmFtU3lMOUIzcDBJd3VCV2dVZ1lSSjVMNmNWLVkwOU1YQQ": 1798857983.7173092,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UTzdSaGVIWjJoYkk4X2hrQ3R4WFZFTXN0LWFXbnF3bENHSzVVNlc4ZW9MN0Z4ajhqTG5hWm1pMDd6TmxWWXlGZkRXSEhTR09mczR1aGE0U2F3dm01dzY5TXpfeHZZcjVRSTB4WDR0NnNEVUJaMmc": 1798857983.7173092,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBhc3h3N2RjTzJCcEFYTVZkRXR0UUxJSW1Rb3lfNHU5d09fMkt4Z05obl9KTE9md0Q2ZHZfZnFRRHZubm5iMTdoYjVEYm53ZWRpUDl1V0pidjhqMVoxVFFvRUNzdHR0U2RBdjVYNVNET2lBQQ": 1798857983.7173092,
+    "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-bat-dau-nhan-ho-so-tu-41-185270102085352977.htm": 1798858008.1754136
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4506,25 +4511,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433306602049614\"",
+      "etag": "W/\"134433315370032211\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"8c35c2af5d9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 02:05:06 GMT",
+      "etag": "\"84fbe9e0619add1:0\"",
+      "modified": "Sat, 02 Jan 2027 02:35:06 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "8789f44d8ed13c541dea6607ff3085a9",
+      "etag": "3fd97974b68c6862b273f017089b8082",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "ffc512e2309560d0cca9a6e3ec08b065",
+      "etag": "7ffe21d958fdfaf7335218c6cbd01ebd",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -5258,6 +5263,25 @@
         "truong"
       ],
       "ts": 1798803101.1046925
+    },
+    {
+      "title": "Tuyển sinh 2027: Một trường đại học công lập bắt đầu nhận hồ sơ từ 4.1",
+      "tokens": [
+        "2027",
+        "bat",
+        "cong",
+        "dai",
+        "dau",
+        "ho",
+        "hoc",
+        "lap",
+        "nhan",
+        "sinh",
+        "so",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798858008.1754136
     }
   ]
 }
