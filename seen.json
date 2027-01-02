@@ -4545,7 +4545,9 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFBrdVI0bVp3ZldveDhYenB2N3lnODVGNTQ3bm5OWEpRZUwwNHFnaDRjQ1ZPazRkVzh5SVlHQkZYeWlJWVJlYWg2b01fT3FSU3FsVUZoRFE2WV9jNnNUb0hjdHRlZmdGQm9WSEgzVHhGcW5pQ1FTUFV5dnNCbEtIQ0lhcDl4c0xuUVFJZXRQRmlaeUZub0cwLWR3": 1798868755.5284925,
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBOM1VLSnVlOVh3MXI3bU1oNmhyU185TnpsZ3YxNi1jMnRHT1VMRnlxT0NSU25pR3JDMUdmM1dCY0ljQk4ycC0yMDBKcGE4UmU3c2xuQWppc0ZkSnVkdWF3SDdPazByc1d0UjlLS0E1Y3BXZw": 1798868755.5284925,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9sZnJwY3BkMHUzUGx3YlY2djhscGlIdm10aU41NERobWN6Z1ZoaW1kLS14aVctUzFQME1LOFE0U1JMcDR5TFd5WlJNcU16T0Jlcm9rWEljMmpON1Q2S2lFS21fQW5CXzRrbkxFQ0JtQ3FjQQ": 1798868755.5284925,
-    "https://tienphong.vn/tuyen-sinh-dai-hoc-2027-truong-top-dau-dieu-chinh-phuong-thuc-thi-sinh-can-luu-y-gi-post1908194.tpo": 1798868783.6601996
+    "https://tienphong.vn/tuyen-sinh-dai-hoc-2027-truong-top-dau-dieu-chinh-phuong-thuc-thi-sinh-can-luu-y-gi-post1908194.tpo": 1798868783.6601996,
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GT2hHR0JkUTFDSkZBUzZNNGdHaTR2SThPLUs1NXZHMTNnM0ZMLURpY3hyUXdvQVpzSl9neEIxc1V2MnZLV3Q2WUZGam4wb1BFLWdDRWxjUmFNR29ZZnNoeF82OXBWRkEtY0lHQjBvODlUblAtZHo5eHg2aXZtZw": 1798869429.2391732,
+    "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-11-phuong-thuc-xet-tuyen-dai-hoc-thi-sinh-luu-y-gi-100270102095547935.htm": 1798869456.8325868
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4567,14 +4569,14 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433422999880053\"",
+      "etag": "W/\"134433429694880935\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"f07057ef789add1:0\"",
-      "modified": "Sat, 02 Jan 2027 05:20:09 GMT",
+      "etag": "\"cce3d5167b9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 05:35:34 GMT",
       "errors": 0,
       "alerted": false
     },
@@ -4585,7 +4587,7 @@
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "884fe2097ba4ad20ba9ee4e573fdb3ba",
+      "etag": "b713c6c9d2510396dedf9c0e752a930b",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4660,39 +4662,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798865181.796522,
   "recent_titles": [
-    {
-      "title": "Trường Đại học Lâm nghiệp tuyển 4.860 chỉ tiêu năm 2027",
-      "tokens": [
-        "2027",
-        "860",
-        "chi",
-        "dai",
-        "hoc",
-        "lam",
-        "nghiep",
-        "tieu",
-        "truong",
-        "tuyen"
-      ],
-      "ts": 1798695998.828317
-    },
-    {
-      "title": "Trường công an đầu tiên công bố tổ hợp xét tuyển năm 2027",
-      "tokens": [
-        "2027",
-        "an",
-        "bo",
-        "cong",
-        "dau",
-        "hop",
-        "tien",
-        "to",
-        "truong",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798695998.828317
-    },
     {
       "title": "Bảng quy đổi IELTS của các trường đại học: Cùng 6.0, nơi tính 8,25 điểm, nơi cho 10 điểm",
       "tokens": [
@@ -5325,6 +5294,28 @@
         "tuyen"
       ],
       "ts": 1798868783.6601996
+    },
+    {
+      "title": "Bộ Giáo dục và Đào tạo chốt 11 phương thức xét tuyển đại học, thí sinh lưu ý gì?",
+      "tokens": [
+        "11",
+        "bo",
+        "chot",
+        "dai",
+        "dao",
+        "duc",
+        "gi",
+        "giao",
+        "hoc",
+        "luu",
+        "phuong",
+        "sinh",
+        "tao",
+        "thi",
+        "tuyen",
+        "xet"
+      ],
+      "ts": 1798869456.8325868
     }
   ]
 }
