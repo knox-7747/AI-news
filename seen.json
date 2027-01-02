@@ -4636,25 +4636,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433594385053808\"",
+      "etag": "W/\"134433602767568543\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"fce387d4a09add1:0\"",
-      "modified": "Sat, 02 Jan 2027 10:05:44 GMT",
+      "etag": "\"bb176033a29add1:0\"",
+      "modified": "Sat, 02 Jan 2027 10:15:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "01c446055b252ddb267b99f519aa4d5b",
+      "etag": "d117ef2dd1fdddb246c945641755265f",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "d27f5c6c20597c3f7fe374f42bc4e4ab",
+      "etag": "85bea2f13b05e2cc2f682a307c600300",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4698,7 +4698,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4727,7 +4727,7 @@
     }
   },
   "last_heartbeat": "2026-W53",
-  "last_idle_notify": 1798865181.796522,
+  "last_idle_notify": 1798886780.1343014,
   "recent_titles": [
     {
       "title": "Trường ĐH Giao thông vận tải tuyển 6.500 chỉ tiêu, quy đổi IELTS từ 5.0",
