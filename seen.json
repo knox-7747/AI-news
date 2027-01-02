@@ -4524,7 +4524,13 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uc1VKZGhiLWpxV3dka0tXNEdpY0FKMXdlajBwMW00YlFjeDd3WXk1WlNpNWVPUjc0bmNFZkl6cUlhRElVTHlDRGg0cmNxYzIydVUtWXo0dUxCZjFJLXNvaUxlVmNEMmpOZE15MnJ4NlV6NXVISkE": 1798865155.168206,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9LdW5ELXZQTWtQOWVsdUtxVURnWk1Ja2JwNWJEY01fWHdtd3RiMWpfOEtWbkotV1VLOU83bDVTcjRsckQ1Q1BfaklUdzIzLVBadzJDY2huUkZIeThUcU02ZlBQWXJOTnBJclY4WEV0Zllpdw": 1798865155.168206,
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xSkV5REF1SjRNVlNNOTdwN2ZYVjViand5bjc0QkpTVUVhSnNOTkcwNThHUTdTc09VNXM4dDJZUXU2NFptWjVFSVByRVVQQkRMY1hsNXNSSlhTMXI0LW9fUXh1SUtGZw": 1798865155.168206,
-    "https://thanhnien.vn/tuyen-sinh-2027-bat-ngo-diem-quy-doi-chung-chi-ielts-cua-truong-dh-hung-vuong-tphcm-185270102112934319.htm": 1798866118.0195436
+    "https://thanhnien.vn/tuyen-sinh-2027-bat-ngo-diem-quy-doi-chung-chi-ielts-cua-truong-dh-hung-vuong-tphcm-185270102112934319.htm": 1798866118.0195436,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1HQTJFNjROOGJkUGhFRGxucjIzaG9MMUFJQl8yVnF0MFFsc19NTmpsWVdUcDFqTU9ZdzVKOXdUUDY3NGZLS2drSW9NbTM2R2l6bF9uTklDZ0hYSlh0eTNsZ24wRE92ekV4YkJwYkw2SjNfZw": 1798866952.4417317,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJSlRCZlR5UVpnRGh4dkR6TnFrcUdocTlZZTBYX1hqNGg3aFU5U2NZWVVEQ3VuaEZsclB0cEVBbUwzalJJMTd1QmdhMl90dDNHM21JT21KWlNTckpqYk1MUm9GeXFnb2hGYXl4clN3RFIteUNKcmc": 1798866952.4417317,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5UYnctQ2syTjlCNnlOb0dCTGNQcmhOQUZPV3h6THJIbkJOR0hRNDhaSVZYWEd2cGpTQ0dfcG9XakFmLU1HODc1NG1VNV9lZnBSVnBJY3k2T2xOaUo2d1RZSVRIYi1zbndUOUpnU3BEOUFlZw": 1798866952.4417317,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZHJDNEZ1V2pGTHVWRmtlNGNYZk9WUHAwWmpRVnV2TEptRFI5SWZId1JTOWZ6aWdERi1GYjdnX0dvOUZ0WkU5RmlFdjVjNW9rZk14eFlud3dUSVBNWEl1SzZ0V21WR0pCN2V0a21zSVVqZw": 1798866952.4417317,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE52Rl9OZ2NVdldOcVpiNkZ4c0F1UEdCSS1yaVVOd01lblRnQjJqbnh6QVdMM2ZKYjhINVdZOHdMZTRObFpJTUVJMjBOR2p1Y09MUzUzWUtDQ01pQ19aS2NuXzc5aEpSWVViLVNoN29Kd0FCdw": 1798866952.4417317,
+    "https://vietnamnet.vn/phat-tien-den-30-trieu-dong-neu-gian-lan-khi-cham-thi-tot-nghiep-thpt-2590745.html": 1798866981.2805247
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4546,25 +4552,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433396019732422\"",
+      "etag": "W/\"134433405016998520\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"de5194a5729add1:0\"",
-      "modified": "Sat, 02 Jan 2027 04:35:08 GMT",
+      "etag": "\"f678dcc749add1:0\"",
+      "modified": "Sat, 02 Jan 2027 04:50:32 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "81ba8ed55aa952426e7b17a026a0c14f",
+      "etag": "7f8d1d9262383dd590ab2d538679f974",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "62a9f548d7f01274be7313d69fa92e0e",
+      "etag": "dc0bb96b0a0952da10ac6156c0266840",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4602,7 +4608,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -5299,6 +5305,25 @@
         "vuong"
       ],
       "ts": 1798866118.0195436
+    },
+    {
+      "title": "Phạt tiền đến 30 triệu đồng nếu gian lận khi chấm thi tốt nghiệp THPT",
+      "tokens": [
+        "30",
+        "cham",
+        "dong",
+        "gian",
+        "lan",
+        "neu",
+        "nghiep",
+        "phat",
+        "thi",
+        "thpt",
+        "tien",
+        "tot",
+        "trieu"
+      ],
+      "ts": 1798866981.2805247
     }
   ]
 }
