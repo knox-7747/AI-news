@@ -4492,7 +4492,13 @@
     "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-bat-dau-nhan-ho-so-tu-41-185270102085352977.htm": 1798858008.1754136,
     "https://vietnamnet.vn/truong-cong-lap-khong-duoc-thu-chi-ho-tien-an-ban-tru-khi-thue-dich-vu-2590732.html": 1798858916.9969692,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE54SzhfM0d5OF94Nl9TdlNPdWgxWEtTSDVDaDJrX2pZTExOT29BdnlMME12YkxvNGN2eEFRT1lMM3dkbENsaEEyYTYxU2xURHNWNzZ6Y2pHUk9lWXJuelJNYkYtRTJqSUdLTGNiQzVVNGpkcnBsWmc": 1798858916.9969692,
-    "https://thanhnien.vn/ep-hoc-sinh-hoc-them-se-bi-phat-toi-30-trieu-dong-185270102095414729.htm": 1798859757.0157712
+    "https://thanhnien.vn/ep-hoc-sinh-hoc-them-se-bi-phat-toi-30-trieu-dong-185270102095414729.htm": 1798859757.0157712,
+    "https://tienphong.vn/yeu-cau-truong-dai-hoc-chan-giang-vien-ao-post1908395.tpo": 1798860675.232331,
+    "https://tienphong.vn/hon-13000-suat-hoc-bong-tu-quy-hoc-bong-quoc-gia-post1908047.tpo": 1798860675.232331,
+    "https://tienphong.vn/tien-si-tot-nghiep-dai-hoc-nhat-ban-ve-bac-ninh-lam-giao-vien-huong-luong-250-post1908440.tpo": 1798860675.232331,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5fZEw3UlZVRlBFaHlhNjdISVpGamtDVG03cEwyQi0wcDhpWXNWVTE5akhBMmVaRGhHS2FDalJmbkZuWnhGd3ZvS1VLeW5Nd0ZjZnVabDZyY3BZMjJDalFsTDhBOS0ySnN6REo1YzZMRWV5Zw": 1798860675.232331,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTy1wemk1aUZVSkNnc3pwYVNlOFBFWWl4WVAzWHhlQmV5TzBSYkJxcnotT1dHZDMyM25pZjkwZXBiZnZmdlBDaW83REFlSmpUSHhnN21Wc0JLclRXYTJvdGVqc01yMVpIT281Ukk2ZUF3QTd5YVE": 1798860675.232331,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFByOTRacHB2djR5NkJaMmptS0dZQ2JCYnFiakNjVWlvUlZ6U04xS2VJbDlpcE1XWkhhT2FGaGdHWHJRY1JLVDJaNEhFZzBibHJmUzE3NWJXdlFMMURxS0gzcHYwckdiU05HQ1h0eGVGNjlJQzNPTFE": 1798860675.232331
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4514,25 +4520,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433333292567603\"",
+      "etag": "W/\"134433342514087101\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3fcbed69659add1:0\"",
-      "modified": "Sat, 02 Jan 2027 03:00:25 GMT",
+      "etag": "\"d2e8ae2a689add1:0\"",
+      "modified": "Sat, 02 Jan 2027 03:20:07 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e086b0bc6408bcd294c08786c58c8617",
+      "etag": "181de6714591be33ec39684811454bab",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "1d192e7a284ea4d771d8b4591d4e9340",
+      "etag": "07d529eb43a8b62878afba3cb6c3e2b7",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4570,7 +4576,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -4600,29 +4606,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798842703.021096,
   "recent_titles": [
-    {
-      "title": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
-      "tokens": [
-        "cong",
-        "dai",
-        "giam",
-        "hoc",
-        "hop",
-        "nghe",
-        "to",
-        "truong",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798686992.8957822
-    },
     {
       "title": "Trường ĐH Y khoa Phạm Ngọc Thạch lần đầu dùng tiếng Trung trong tổ hợp xét tuyển",
       "tokens": [
