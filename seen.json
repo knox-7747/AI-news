@@ -4513,13 +4513,17 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DbXdCTzhTWks0NjFDRUJ3eHVCNUcxVlpMM3Z0NGFTcUNuT3ROV2JhNHBCWHU0TjQ4ZFBZcUYyaGRGZ0cxMWxLcEc5d0daOHh5YWg3a1ZybXkzMzJGRUR6QVRaNXk": 1798862489.2938344,
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWNMYi16Tkh0VmUxTllOdHU4VXQ2RUp2eWswd05DRG12cFpuMnJBRUc1b2tPX0R5NlpGM2o5MG5xUldLVU01SDZJaUxCazBPVloybTRIZ2pXTmhyVDBQS0YxTkdub0VXdmw1NElPSTNmay00UFlPdjVqLXhZUkRLMXpoNE1pOXEwY1lFR3FVaC0tNVI1aFFDYmZrSlo2MHNKZ21PRU9Zbw": 1798863355.2427874,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5zTFZ1WUNmQVRlR0xtZExFOUJnTEU1SmZvMlhScEFEbXFQd25Ealg4d1hlX0JGaHRya1JpWU9NY1Z4QmhXNF8yeHE1VEZWVVlkVXJFcW9vSXU1dFRFeEl0WHBpMjd3RTNHSzF3WXVEX2NNUQ": 1798863355.2427874,
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84S0YwTE5Yc2FLbEJ6eGVGejBvX21DSXpEcGg5WEs0dDBSY3BNVmtGdjdyX2dobXpnejJxd1BicEZRR0IxNzY5TzJIdnYyQy02VktyVGdQV2ZTaXlCLTVNWHl1MFE": 1798863355.2427874
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84S0YwTE5Yc2FLbEJ6eGVGejBvX21DSXpEcGg5WEs0dDBSY3BNVmtGdjdyX2dobXpnejJxd1BicEZRR0IxNzY5TzJIdnYyQy02VktyVGdQV2ZTaXlCLTVNWHl1MFE": 1798863355.2427874,
+    "https://vnexpress.net/dai-hoc-kinh-te-luat-quy-doi-ielts-tu-5-0-5162453.html": 1798864279.891678,
+    "https://tuoitre.vn/bo-gd-dt-yeu-cau-dai-hoc-ra-soat-hoc-phi-va-lo-trinh-tang-hoc-phi-100270102090804074.htm": 1798864279.891678,
+    "https://dantri.com.vn/giao-duc/giao-su-pho-giao-su-chuyen-truong-co-phai-xet-bo-nhiem-lai-20261231110724042.htm": 1798864279.891678,
+    "https://tuoitre.vn/quy-doi-diem-ielts-can-cu-khoa-hoc-va-khung-chuan-nao-100270102093458457.htm": 1798864311.3810384
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4535,25 +4539,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433369682196162\"",
+      "etag": "W/\"134433378164179030\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3e7779556a9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 03:35:38 GMT",
+      "etag": "\"1cbee9e46f9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 04:15:26 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d8099e2d7708d7ff8d5b1c0af0193803",
+      "etag": "ce6af0864bd6dd189c34fbbf1264ce42",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "bd9c4ab6aabae6dfa3cedb89130f4d84",
+      "etag": "a8d38528e46c3e828d56fbbe462690a2",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4591,7 +4595,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -5269,6 +5273,23 @@
         "tuyen"
       ],
       "ts": 1798858008.1754136
+    },
+    {
+      "title": "Quy đổi điểm IELTS, căn cứ khoa học và khung chuẩn nào?",
+      "tokens": [
+        "can",
+        "chuan",
+        "cu",
+        "diem",
+        "doi",
+        "hoc",
+        "ielts",
+        "khoa",
+        "khung",
+        "nao",
+        "quy"
+      ],
+      "ts": 1798864311.3810384
     }
   ]
 }
