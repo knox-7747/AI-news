@@ -4540,7 +4540,12 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBPU0hwUktReEM2b0ZKRVhfVldmNVFROGd2STZ5UC1WYW1vbHlCS3pVaDVvc1Z1aEh3Smo0c2ZPbkVBaEkySWdzOWt1NVRYMkYydjdlZ0RoWHRxdE5FNE1rMTlRX2dSdTJvWTJmLUU2QW85QQ": 1798867879.5997355,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE91c2Y5TDZmQm1Bak9URWRZT296azN0aUkwU2RJWGZ3ZDdDVWVJLTR4cnl3dDEtd1UzYmI1QURFRXdmN2trZTVBMGFzbWNGVG0yRTRJWnZLTTR3MHVDYUtjcElkM3BDamh3a1k2Y1FOanRTQQ": 1798867879.5997355,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE50REdsSE5Ud2E3YnU5aWtqeGxtQmR4dnVlVjc1c2YxTy1HYUdFamcxOHdlQU9FOWw5SmFzV29iRElmWHBYRHhPVy0tUTJ1Rkp1cUdZeG53alJqU0ZKUllZcU00NFgwbWlUNUFIVjVFOUVOdw": 1798867879.5997355,
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ta1E0c1FzeWd3cjlSaXg1R21RcHBVMHRsZnNHM3h6SEZIaERvVFcySFdtX2ZiQ0k5Z1dMRzFxWG1feFotNVpmTFFzUHhBSUhWRDlmaXVhRXRyemlVR1hTSUhNd0lyZnRoMnpDaUhfa0dzQQ": 1798867879.5997355
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ta1E0c1FzeWd3cjlSaXg1R21RcHBVMHRsZnNHM3h6SEZIaERvVFcySFdtX2ZiQ0k5Z1dMRzFxWG1feFotNVpmTFFzUHhBSUhWRDlmaXVhRXRyemlVR1hTSUhNd0lyZnRoMnpDaUhfa0dzQQ": 1798867879.5997355,
+    "https://thanhnien.vn/tuyen-sinh-2027-yeu-cau-thi-sinh-co-vneid-muc-2-de-dang-ky-nguyen-vong-185270102113753038.htm": 1798868755.5284925,
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFBrdVI0bVp3ZldveDhYenB2N3lnODVGNTQ3bm5OWEpRZUwwNHFnaDRjQ1ZPazRkVzh5SVlHQkZYeWlJWVJlYWg2b01fT3FSU3FsVUZoRFE2WV9jNnNUb0hjdHRlZmdGQm9WSEgzVHhGcW5pQ1FTUFV5dnNCbEtIQ0lhcDl4c0xuUVFJZXRQRmlaeUZub0cwLWR3": 1798868755.5284925,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBOM1VLSnVlOVh3MXI3bU1oNmhyU185TnpsZ3YxNi1jMnRHT1VMRnlxT0NSU25pR3JDMUdmM1dCY0ljQk4ycC0yMDBKcGE4UmU3c2xuQWppc0ZkSnVkdWF3SDdPazByc1d0UjlLS0E1Y3BXZw": 1798868755.5284925,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9sZnJwY3BkMHUzUGx3YlY2djhscGlIdm10aU41NERobWN6Z1ZoaW1kLS14aVctUzFQME1LOFE0U1JMcDR5TFd5WlJNcU16T0Jlcm9rWEljMmpON1Q2S2lFS21fQW5CXzRrbkxFQ0JtQ3FjQQ": 1798868755.5284925,
+    "https://tienphong.vn/tuyen-sinh-dai-hoc-2027-truong-top-dau-dieu-chinh-phuong-thuc-thi-sinh-can-luu-y-gi-post1908194.tpo": 1798868783.6601996
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4562,25 +4567,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433414069564177\"",
+      "etag": "W/\"134433422999880053\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"15f416fe789add1:0\"",
-      "modified": "Sat, 02 Jan 2027 05:20:34 GMT",
+      "etag": "\"f07057ef789add1:0\"",
+      "modified": "Sat, 02 Jan 2027 05:20:09 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "1ac19740dabf55dd3194f097556ff1aa",
+      "etag": "d73c0742fb087c7f26c32f9120520992",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "930b0c015549ddda407ac7628b89f510",
+      "etag": "884fe2097ba4ad20ba9ee4e573fdb3ba",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4624,7 +4629,7 @@
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4655,23 +4660,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798865181.796522,
   "recent_titles": [
-    {
-      "title": "Những trường THPT có điểm chuẩn vào lớp 10 cao nhất TPHCM năm 2026",
-      "tokens": [
-        "10",
-        "2026",
-        "cao",
-        "chuan",
-        "co",
-        "diem",
-        "lop",
-        "nhat",
-        "thpt",
-        "tphcm",
-        "truong"
-      ],
-      "ts": 1798695114.984585
-    },
     {
       "title": "Trường Đại học Lâm nghiệp tuyển 4.860 chỉ tiêu năm 2027",
       "tokens": [
@@ -5317,6 +5305,26 @@
         "trieu"
       ],
       "ts": 1798866981.2805247
+    },
+    {
+      "title": "Tuyển sinh đại học 2027: Trường top đầu điều chỉnh phương thức, thí sinh cần lưu ý gì?",
+      "tokens": [
+        "2027",
+        "can",
+        "dai",
+        "dau",
+        "dieu",
+        "gi",
+        "hoc",
+        "luu",
+        "phuong",
+        "sinh",
+        "thi",
+        "top",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798868783.6601996
     }
   ]
 }
