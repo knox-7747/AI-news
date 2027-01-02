@@ -4547,7 +4547,9 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9sZnJwY3BkMHUzUGx3YlY2djhscGlIdm10aU41NERobWN6Z1ZoaW1kLS14aVctUzFQME1LOFE0U1JMcDR5TFd5WlJNcU16T0Jlcm9rWEljMmpON1Q2S2lFS21fQW5CXzRrbkxFQ0JtQ3FjQQ": 1798868755.5284925,
     "https://tienphong.vn/tuyen-sinh-dai-hoc-2027-truong-top-dau-dieu-chinh-phuong-thuc-thi-sinh-can-luu-y-gi-post1908194.tpo": 1798868783.6601996,
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GT2hHR0JkUTFDSkZBUzZNNGdHaTR2SThPLUs1NXZHMTNnM0ZMLURpY3hyUXdvQVpzSl9neEIxc1V2MnZLV3Q2WUZGam4wb1BFLWdDRWxjUmFNR29ZZnNoeF82OXBWRkEtY0lHQjBvODlUblAtZHo5eHg2aXZtZw": 1798869429.2391732,
-    "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-11-phuong-thuc-xet-tuyen-dai-hoc-thi-sinh-luu-y-gi-100270102095547935.htm": 1798869456.8325868
+    "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-11-phuong-thuc-xet-tuyen-dai-hoc-thi-sinh-luu-y-gi-100270102095547935.htm": 1798869456.8325868,
+    "https://vietnamnet.vn/loat-truong-xet-tuyen-bang-hoc-ba-trong-nam-2027-2590429.html": 1798869710.1717274,
+    "https://tienphong.vn/dai-hoc-top-dau-giam-chi-tieu-tang-hoc-phi-co-hoi-nao-cho-hoc-sinh-vung-kho-post1908393.tpo": 1798869731.0018055
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4569,7 +4571,7 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433429694880935\"",
+      "etag": "W/\"134433432029575646\"",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4581,7 +4583,7 @@
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "d73c0742fb087c7f26c32f9120520992",
+      "etag": "68074f5172f8627fe9b853009095921f",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4625,7 +4627,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -5316,6 +5318,27 @@
         "xet"
       ],
       "ts": 1798869456.8325868
+    },
+    {
+      "title": "Đại học tốp đầu giảm chỉ tiêu, tăng học phí: Cơ hội nào cho học sinh vùng khó?",
+      "tokens": [
+        "chi",
+        "co",
+        "dai",
+        "dau",
+        "giam",
+        "hoc",
+        "hoi",
+        "kho",
+        "nao",
+        "phi",
+        "sinh",
+        "tang",
+        "tieu",
+        "top",
+        "vung"
+      ],
+      "ts": 1798869731.0018055
     }
   ]
 }
