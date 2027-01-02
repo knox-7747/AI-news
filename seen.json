@@ -4552,7 +4552,12 @@
     "https://tienphong.vn/dai-hoc-top-dau-giam-chi-tieu-tang-hoc-phi-co-hoi-nao-cho-hoc-sinh-vung-kho-post1908393.tpo": 1798869731.0018055,
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9uV3pYUHYwWFZMOUVTaU1DSW5JcmtReHg5R2pSempaRXRFVllRM2RfajcwWDRRTzJwRGZzTzVrUFE3Uzc1OWthR0ZWZHlZY3dmSEpBQlA5WklMUUlWQk5LZ2QzanJKdVFEYkVlVzBRdjNSZw": 1798870555.6016867,
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2OHVfMEVTVzdTdGdwREtJSEZDVkdPOGIza2poVGwyZ2Rwb2Z2UHFfTm5rR1V4c0VrRVNlOENtaS1mcXRkSWJWSUQxRXhYYktDV29FcEpxS1FSaFQtSDloYld3VllUU3hqWTZreUEyakxuUXNVNVE": 1798870555.6016867,
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OalZWMlRUX19XYmpoNnA2SXBxY2c1VmN6dUlPU0xocGpaZFpDaHgtcWZwcnZsSEVXazlYUVYyTDdIQVAwTXJhZWRSc2lxQkZSWEViV0ZWUGsyQXZGUnB6RWw2WC1hMVJ0S2s3TFFfTm1lR2xvUlE": 1798870555.6016867
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OalZWMlRUX19XYmpoNnA2SXBxY2c1VmN6dUlPU0xocGpaZFpDaHgtcWZwcnZsSEVXazlYUVYyTDdIQVAwTXJhZWRSc2lxQkZSWEViV0ZWUGsyQXZGUnB6RWw2WC1hMVJ0S2s3TFFfTm1lR2xvUlE": 1798870555.6016867,
+    "https://tuoitre.vn/danh-sach-127-nganh-nghe-trong-diem-52-nganh-duoc-mien-hoc-phi-100270102004724443.htm": 1798871476.8010178,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE44V1ZDb0ZxZ0JMYk96ZDdRQ0RDbzQ0NzI1MjMtMFNwdmxDYUpqWDJlS1Qza014UjdtSGpIR3JPNmdESnhFamNObTdJaGxhM2VKbzFYSzU2Mm9NWkNXVms1R2NOdEY3aERvUnZjQVhOWkJlZw": 1798871476.8010178,
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxUy1JMU1XT0EtQk5VQXhxRjl1b0h2UmlDRk9RZno2eDdtcVJEYUlXbGJNdEZzSVo0SldqSXk2aFo5UWFiWWFjMjE0X3Nydk1TYlhJZWxYQVQ5d1dEWHU1S0xDd0dRWE80OEdZcVhnQ0Z1VE1Mb3c": 1798871476.8010178,
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1VdzY2TmUxZDhSMEowS2c1SjBlVjNXd0ZhdVRxN0VCQ0V4T3BYRTNnS1BnZkMwd0JoSWZUWjRsQXUxSU1VeTBpdDdJLW1ZckpLQTJsb1N0T3o0S0tnWjcxeUp6OTROVkJLR1N5QWRqWEdEQQ": 1798871476.8010178,
+    "https://dantri.com.vn/giao-duc/tuyen-sinh-2027-nganh-moi-tuyen-30-truong-khong-dat-bi-han-che-chi-tieu-20270101175223666.htm": 1798871505.530805
   },
   "feeds": {
     "https://vnexpress.net/rss/giao-duc.rss": {
@@ -4574,25 +4579,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433440594661435\"",
+      "etag": "W/\"134433450600778690\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"30e6962f7d9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 05:50:35 GMT",
+      "etag": "\"d9e15397f9add1:0\"",
+      "modified": "Sat, 02 Jan 2027 06:05:10 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "f9877ba8a6ea46bfee14ce88ab159e65",
+      "etag": "e8d8dd9491fc10ecd96dc749434f9279",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "992d3796f2e46289e484dce7238a8e72",
+      "etag": "674d65683049b4ee636e06032eb5aeb6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4660,7 +4665,7 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     }
   },
@@ -5323,6 +5328,24 @@
         "vung"
       ],
       "ts": 1798869731.0018055
+    },
+    {
+      "title": "Tuyển sinh 2027: Ngành mới tuyển 30%, trường không đạt bị hạn chế chỉ tiêu",
+      "tokens": [
+        "2027",
+        "30",
+        "che",
+        "chi",
+        "dat",
+        "han",
+        "khong",
+        "nganh",
+        "sinh",
+        "tieu",
+        "truong",
+        "tuyen"
+      ],
+      "ts": 1798871505.530805
     }
   ]
 }
