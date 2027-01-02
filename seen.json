@@ -4596,25 +4596,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433486603322411\"",
+      "etag": "W/\"134433495589390153\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"2ec88f92859add1:0\"",
-      "modified": "Sat, 02 Jan 2027 06:50:37 GMT",
+      "etag": "\"1e140b4899add1:0\"",
+      "modified": "Sat, 02 Jan 2027 07:20:11 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "e63cdb20cdfa7dea7d9b7dfb09ad6466",
+      "etag": "6d8fcfb544cfc0bf97788471534b6465",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "4fffd3528157eeb9dabf19ba684b6410",
+      "etag": "d0262806e0109b2477165ad260f568c5",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4652,7 +4652,7 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
@@ -4689,26 +4689,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798865181.796522,
   "recent_titles": [
-    {
-      "title": "Một trường đại học ở TPHCM đặt điều kiện điểm Toán thuộc top 20% cả nước",
-      "tokens": [
-        "20",
-        "ca",
-        "dai",
-        "dat",
-        "diem",
-        "dieu",
-        "hoc",
-        "kien",
-        "nuoc",
-        "thuoc",
-        "toan",
-        "top",
-        "tphcm",
-        "truong"
-      ],
-      "ts": 1798702320.5371032
-    },
     {
       "title": "Học viện Cảnh sát nhân dân công bố phương thức tuyển sinh năm 2027",
       "tokens": [
