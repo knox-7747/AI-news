@@ -4656,25 +4656,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433657315845422\"",
+      "etag": "W/\"134433665935038918\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"3f29efc6ae9add1:0\"",
-      "modified": "Sat, 02 Jan 2027 11:45:34 GMT",
+      "etag": "\"f85565f4b29add1:0\"",
+      "modified": "Sat, 02 Jan 2027 12:15:28 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "a843482a32855e21d720c8ee7c9e01e8",
+      "etag": "2814d27d131f8a3f8028dbb5a1eecf10",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "437d0f68e8f9f5935e42b56d2f2fb4d2",
+      "etag": "6e70188bb936ae3372731ee82f453039",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4712,13 +4712,13 @@
     "https://news.google.com/rss/search?q=(site:vnuhcm.edu.vn+OR+site:thinangluc.vnuhcm.edu.vn+OR+site:hcmut.edu.vn+OR+site:hcmus.edu.vn+OR+site:hcmussh.edu.vn+OR+site:uel.edu.vn+OR+site:uit.edu.vn+OR+site:hcmiu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://news.google.com/rss/search?q=(site:hust.edu.vn+OR+site:tsa.hust.edu.vn+OR+site:ftu.edu.vn+OR+site:ueh.edu.vn+OR+site:hnue.edu.vn+OR+site:hcmue.edu.vn+OR+site:hmu.edu.vn+OR+site:ump.edu.vn+OR+site:hlu.edu.vn+OR+site:ctu.edu.vn+OR+site:tdtu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 0,
+      "errors": 1,
       "alerted": false
     },
     "https://khaothi.vnu.edu.vn/": {
@@ -4742,48 +4742,13 @@
     "https://news.google.com/rss/search?q=(site:vnu.edu.vn+OR+site:khaothi.vnu.edu.vn+OR+site:iqa.vnu.edu.vn+OR+site:uet.vnu.edu.vn+OR+site:ussh.vnu.edu.vn+OR+site:hus.vnu.edu.vn+OR+site:ueb.vnu.edu.vn+OR+site:ump.vnu.edu.vn+OR+site:education.vnu.edu.vn+OR+site:ul.vnu.edu.vn)+when:1d&hl=vi&gl=VN&ceid=VN:vi": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 2,
       "alerted": false
     }
   },
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798886780.1343014,
   "recent_titles": [
-    {
-      "title": "Trường ĐH Kinh tế - Tài chính TPHCM công bố phương án tuyển sinh, mở 9 ngành mới",
-      "tokens": [
-        "an",
-        "bo",
-        "cong",
-        "dh",
-        "kinh",
-        "mo",
-        "nganh",
-        "phuong",
-        "sinh",
-        "te",
-        "tphcm",
-        "truong",
-        "tuyen"
-      ],
-      "ts": 1798719391.2464988
-    },
-    {
-      "title": "Đại học Khoa học Tự nhiên Hà Nội bỏ 8 tổ hợp xét tuyển",
-      "tokens": [
-        "bo",
-        "dai",
-        "hanoi",
-        "hoc",
-        "hop",
-        "khoa",
-        "nhien",
-        "to",
-        "tuyen",
-        "xet"
-      ],
-      "ts": 1798720307.2384932
-    },
     {
       "title": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
       "tokens": [
