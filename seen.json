@@ -4486,7 +4486,7 @@
     "https://vnexpress.net/rss/giao-duc.rss": {
       "etag": "",
       "modified": "",
-      "errors": 1,
+      "errors": 0,
       "alerted": false
     },
     "https://tuoitre.vn/rss/giao-duc.rss": {
@@ -4502,25 +4502,25 @@
       "alerted": false
     },
     "https://vietnamnet.vn/rss/giao-duc.rss": {
-      "etag": "W/\"134433270772032948\"",
+      "etag": "W/\"134433279039341203\"",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://dantri.com.vn/rss/giao-duc.rss": {
-      "etag": "\"45d9b5bd569add1:0\"",
-      "modified": "Sat, 02 Jan 2027 01:15:23 GMT",
+      "etag": "\"fe22b245539add1:0\"",
+      "modified": "Sat, 02 Jan 2027 00:50:33 GMT",
       "errors": 0,
       "alerted": false
     },
     "https://tienphong.vn/rss/giao-duc.rss": {
-      "etag": "708a2c07c95345fd82729e470b807d5e",
+      "etag": "aa9ab0fd8c6a0168d9e4eca7c6d6cf94",
       "modified": "",
       "errors": 0,
       "alerted": false
     },
     "https://giaoducthoidai.vn/rss/giao-duc.rss": {
-      "etag": "870973ff326364ca59e44078700bf9a2",
+      "etag": "84634971644ced8caf96aa743ce05dc6",
       "modified": "",
       "errors": 0,
       "alerted": false
@@ -4595,20 +4595,6 @@
   "last_heartbeat": "2026-W53",
   "last_idle_notify": 1798842703.021096,
   "recent_titles": [
-    {
-      "title": "[2027] Thông tin tuyển sinh trình độ Đại học chính quy năm 2027 - UIT",
-      "tokens": [
-        "2027",
-        "dai",
-        "hoc",
-        "quy",
-        "sinh",
-        "trinh",
-        "tuyen",
-        "uit"
-      ],
-      "ts": 1798681594.9965775
-    },
     {
       "title": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
       "tokens": [
